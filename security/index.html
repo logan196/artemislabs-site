@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Data and compliance | Artemis BioLabs</title>
+<meta name="description" content="How Artemis BioLabs handles research data today, and what we do not yet do."/>
+<link rel="icon" href="../favicon.ico"/>
+<style>
+:root{--ink:#07060b;--panel:#141322;--line:#ffffff1f;--snow:#f8fafc;--dim:#94a3b8;--teal:#14b8a6;--teal-deep:#0d9488}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:var(--snow);font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:var(--teal);text-decoration:none}a:hover{text-decoration:underline}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+header,footer,main{max-width:56rem;margin:0 auto;padding:0 1.5rem}
+header{display:flex;align-items:center;justify-content:space-between;padding-top:1.75rem;padding-bottom:1.25rem;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:.75rem;color:var(--snow);font-weight:600;letter-spacing:.18em;font-size:14px}
+.brand:hover{text-decoration:none}
+.brand img{height:2rem}
+.brand b{color:var(--teal);font-weight:500;letter-spacing:.3em;font-size:11px}
+.back{font-size:13px;color:var(--dim)}
+.eyebrow{margin-top:3.5rem;color:var(--teal);font-size:12px;letter-spacing:.3em;text-transform:uppercase}
+h1{font-size:clamp(2rem,5vw,3rem);line-height:1.1;margin:.6rem 0 1rem;font-weight:600}
+.lead{color:#cbd5e1;font-size:1.125rem;max-width:42rem;margin:0}
+h2{font-size:1.25rem;margin:3rem 0 .75rem;font-weight:600}
+p{margin:.5rem 0;color:#cbd5e1}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1rem;margin-top:2rem}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:1.1rem 1.25rem}
+.card h3{margin:0 0 .35rem;font-size:.8rem;letter-spacing:.2em;text-transform:uppercase;color:var(--teal);font-weight:500}
+.card p{margin:0;font-size:.95rem}
+.tag{display:inline-block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;padding:.1rem .5rem;border-radius:999px;border:1px solid var(--line);color:var(--dim);margin-right:.4rem}
+.tag.no{color:#f59e0b;border-color:#f59e0b66}
+ul{padding-left:1.15rem;margin:.5rem 0;color:#cbd5e1}li{margin:.35rem 0}
+.not{border-left:3px solid #f59e0b;background:#f59e0b12;padding:.9rem 1.1rem;border-radius:0 10px 10px 0;margin-top:1rem}
+.not p{margin:.3rem 0}
+.steps{counter-reset:s;list-style:none;padding:0}
+.steps li{counter-increment:s;display:flex;gap:.9rem;padding:.7rem 0;border-top:1px solid var(--line)}
+.steps li::before{content:counter(s);color:var(--teal);font-family:ui-monospace,Menlo,monospace;min-width:1.2rem}
+.steps b{color:var(--snow);font-weight:600}
+footer{margin-top:5rem;border-top:1px solid var(--line);padding-top:2rem;padding-bottom:2.5rem;display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;font-size:13px;color:var(--dim)}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="../"><img src="../artemis_mark.svg" alt=""/><span>ARTEMIS <b class="mono">BIOLABS</b></span></a>
+  <a class="back mono" href="../">Back to artemislabs.bio</a>
+</header>
+<main>
+  <p class="eyebrow mono">Data and compliance</p>
+  <h1>How we handle your data, stated plainly.</h1>
+  <p class="lead">This page says what Artemis BioLabs does with research data today and what we do not yet do. It is written for principal investigators, IRB and IT offices, and partners.</p>
+
+  <div class="cards">
+    <div class="card"><h3>Data we accept</h3><p>Public data and non-PHI research data.</p></div>
+    <div class="card"><h3>Data we do not accept</h3><p>Protected health information (PHI). No Business Associate Agreement is in force yet.</p></div>
+    <div class="card"><h3>Shared models</h3><p>We do not use client data to train shared or foundation models.</p></div>
+  </div>
+
+  <h2>What we do not claim</h2>
+  <div class="not">
+    <p><span class="tag no">Not held</span> SOC 2. Artemis has not had a SOC 2 examination and holds no SOC 2 report. Our controls are designed with reference to the AICPA Trust Services Criteria. That is a design statement, not an attestation.</p>
+    <p><span class="tag no">Not claimed</span> HIPAA compliance. HIPAA has no government certification, and we claim none.</p>
+    <p><span class="tag no">Not yet</span> PHI. We will not receive PHI until a BAA is signed with the client and with our cloud provider, and the safeguards for PHI are in place.</p>
+  </div>
+
+  <h2>How a project is handled</h2>
+  <ul>
+    <li><b>Encryption.</b> Data are encrypted in transit and at rest, configured for each project.</li>
+    <li><b>Separate boundary.</b> Each lab or study gets its own storage, access roles and compute environment. Client data are not mixed across projects.</li>
+    <li><b>Least access.</b> Named project staff only, with multi-factor sign-in and audit logging configured for the project.</li>
+    <li><b>Cloud AI is opt-in.</b> Cloud AI assistance is used only where the client opts in, in writing. Local inference, where prompts stay on the client's own machines, is available on request.</li>
+    <li><b>Deletion.</b> Project data are deleted at completion, or earlier on written request, unless the client asks for longer retention. We confirm deletion in writing.</li>
+    <li><b>Public demos.</b> Demonstrations on this website use public data only.</li>
+  </ul>
+
+  <h2>Project lifecycle</h2>
+  <ol class="steps">
+    <li><span><b>Scope.</b> Data class, permitted uses, named users, AI mode and retention are agreed in writing.</span></li>
+    <li><span><b>Ingest.</b> Data arrive by time-limited secure link, or we work in your environment. Checksums confirm integrity.</span></li>
+    <li><span><b>Analyze.</b> Work runs inside the project boundary in pinned software environments.</span></li>
+    <li><span><b>Deliver.</b> Report, figures and code go to you, and the portal opens to the people you approve.</span></li>
+    <li><span><b>Delete.</b> Data are purged at completion or on request.</span></li>
+  </ol>
+
+  <h2>Human subject and controlled-access data</h2>
+  <p>We ask for data to be de-identified at source. If a file still holds identifiers, work stops, the file is set aside and you are told. Human genomic data can carry re-identification risk even without direct identifiers, so we treat it as sensitive. We do not take data from controlled-access repositories until your institution confirms its environment meets the repository's terms.</p>
+
+  <h2>Before your data move</h2>
+  <ul>
+    <li>Send us your security questionnaire, data class, and any IRB or data use terms.</li>
+    <li>We return a control sheet for your project.</li>
+    <li>If PHI is involved, it does not move until the agreements and safeguards above are in place.</li>
+  </ul>
+  <p style="margin-top:1.5rem">Questions: <a href="mailto:bella@artemislabs.bio">bella@artemislabs.bio</a> or <a href="mailto:logan@artemislabs.bio">logan@artemislabs.bio</a></p>
+</main>
+<footer class="mono">
+  <span>(c) 2026 Artemis BioLabs</span>
+  <span><a href="https://briefinginbioinformatics.substack.com" target="_blank" rel="noopener">Briefing in Bioinformatics</a> · <a href="../">artemislabs.bio</a></span>
+</footer>
+</body>
+</html>
