@@ -1,0 +1,26 @@
+dipy 1.12.1 | 17 mice | test: cortex fibres should run radially (perpendicular to the brain surface)
+ag120213a (C57BL/6J) ribbon voxels  52877 | 0.478 0.533 0.391 0.482
+ag120214c (C57BL/6J) ribbon voxels  62204 | 0.462 0.558 0.404 0.471
+ag120215c (C57BL/6J) ribbon voxels  61303 | 0.468 0.584 0.417 0.470
+ag120307d (C57BL/6J) ribbon voxels  56014 | 0.443 0.580 0.424 0.462
+ag120309b (C57BL/6J) ribbon voxels  60251 | 0.459 0.543 0.399 0.470
+ag120313c (C57BL/6J) ribbon voxels  55939 | 0.432 0.562 0.416 0.457
+ag120329c (    BTBR) ribbon voxels  56464 | 0.432 0.566 0.445 0.479
+ag120330b (    BTBR) ribbon voxels  52922 | 0.434 0.546 0.478 0.492
+ag120402c (    BTBR) ribbon voxels  56738 | 0.426 0.566 0.430 0.486
+ag120403c (    BTBR) ribbon voxels  52859 | 0.421 0.578 0.447 0.470
+ag120404d (    BTBR) ribbon voxels  54469 | 0.452 0.566 0.447 0.486
+ag120405b (    BTBR) ribbon voxels  52801 | 0.416 0.556 0.471 0.470
+ag120410a (    BTBR) ribbon voxels  54995 | 0.423 0.581 0.448 0.468
+ag120411b (    BTBR) ribbon voxels  53765 | 0.428 0.591 0.428 0.485
+ag120412c (    BTBR) ribbon voxels  50589 | 0.417 0.598 0.423 0.488
+ag120416b (C57BL/6J) ribbon voxels  59386 | 0.428 0.560 0.395 0.459
+ag120417c (C57BL/6J) ribbon voxels  55249 | 0.431 0.580 0.429 0.466
+mean |v1 . surface normal| (0.5 = random, higher = more radial):
+  as stored (x,y,z)    0.438  wins 0/17
+  y<->z swapped        0.568  wins 17/17
+  x<->y swapped        0.429  wins 0/17
+  x<->z swapped        0.474  wins 0/17
+verdict: y<->z swapped -> colour FA green = stored ey (front-back), blue = stored ez (up-down)
+dipy color_fa(ag120215c, corrected) mean R,G,B in FA>0.3: [0.196, 0.261, 0.155]
+ROI recompute: CC and HC FA for 17 mice, max abs diff vs stats.json = 0.00e+00 PASS

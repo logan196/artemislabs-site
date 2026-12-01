@@ -1,0 +1,13 @@
+N E X T F L O W  ~  version 26.10.7
+Launching `main.nf` [hopeful_jones] - revision: 6217cca5fe
+
+Error main.nf:34:1: Statements cannot be mixed with script declarations -- move statements into a process, workflow, or function
+│  34 | workflow.onComplete {
+│     | ^^^^^^^^^^^^^^^^^^^^^
+│  35 |     log.info "Done: ${workflow.success ? 'OK' : 'FAILED'} · ${workflow
+╰  36 | }
+
+
+ERROR ~ Script compilation failed
+
+ -- Check '.nextflow.log' file for details

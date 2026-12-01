@@ -1,0 +1,348 @@
+Nov-25 02:56:25.035 [main] DEBUG nextflow.cli.Launcher - $> nextflow run main.nf -resume --source mirror
+Nov-25 02:56:25.165 [main] INFO  nextflow.cli.CmdRun - N E X T F L O W  ~  version 26.10.7
+Nov-25 02:56:25.195 [main] DEBUG nextflow.plugin.PluginsFacade - Setting up plugin manager > mode=prod; embedded=false; plugins-dir=/workspace/nxf-tools/.nxf/plugins; core-plugins: nf-agent-pi@0.6.0,nf-agent@0.2.0,nf-amazon@3.12.1,nf-azure@1.24.5,nf-cloudcache@0.6.2,nf-codecommit@0.6.1,nf-console@1.3.1,nf-google@1.29.1,nf-k8s@1.6.2,nf-seqera@0.26.3,nf-tower@1.32.2,nf-wave@1.22.7
+Nov-25 02:56:25.231 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Enabled plugins: []
+Nov-25 02:56:25.232 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Disabled plugins: []
+Nov-25 02:56:25.235 [main] INFO  org.pf4j.DefaultPluginManager - PF4J version 3.14.1 in 'deployment' mode
+Nov-25 02:56:25.264 [main] DEBUG nextflow.util.RetryConfig - Missing nextflow session - using default retry config
+Nov-25 02:56:25.448 [main] DEBUG nextflow.plugin.PluginUpdater - Using plugin repository: HttpPluginRepository [registry]; url=https://registry.nextflow.io/api
+Nov-25 02:56:25.456 [main] INFO  org.pf4j.AbstractPluginManager - No plugins
+Nov-25 02:56:25.492 [main] DEBUG nextflow.config.ConfigCmdAdapter - Found config local: /workspace/autism-dti-portal-v2/nextflow/nextflow.config
+Nov-25 02:56:25.494 [main] DEBUG nextflow.config.ConfigCmdAdapter - Parsing config file: /workspace/autism-dti-portal-v2/nextflow/nextflow.config
+Nov-25 02:56:25.499 [main] DEBUG nextflow.config.ConfigParserFactory - Using config parser v2
+Nov-25 02:56:25.517 [main] DEBUG nextflow.config.ConfigBuilder - Applying config profile: `standard`
+Nov-25 02:56:26.228 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins default=[]
+Nov-25 02:56:26.228 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins resolved requirement=[]
+Nov-25 02:56:26.252 [main] DEBUG n.secret.LocalSecretsProvider - Secrets store: /workspace/nxf-tools/.nxf/secrets/store.json
+Nov-25 02:56:26.259 [main] DEBUG nextflow.secret.SecretsLoader - Discovered secrets providers: [LocalSecretsProvider] - activable => LocalSecretsProvider
+Nov-25 02:56:26.278 [main] INFO  nextflow.cli.CmdRun - Launching `main.nf` [insane_stonebraker] - revision: 0009cdc63a
+Nov-25 02:56:26.448 [main] DEBUG nextflow.Session - Session UUID: bef8f20c-7f22-4d86-8168-0b7d3b4ae915
+Nov-25 02:56:26.449 [main] DEBUG nextflow.Session - Run name: insane_stonebraker
+Nov-25 02:56:26.449 [main] DEBUG nextflow.Session - Executor pool size: 8
+Nov-25 02:56:26.463 [main] DEBUG nextflow.file.FilePorter - File porter settings maxRetries=3; maxTransfers=50; pollTimeout=null
+Nov-25 02:56:26.477 [main] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'FileTransfer' minSize=10; maxSize=24; workQueue=LinkedBlockingQueue[-1]; allowCoreThreadTimeout=false
+Nov-25 02:56:26.509 [main] DEBUG nextflow.cli.CmdRun - 
+  Version: 26.10.7 build 15252
+  Created: 20-11-2026 17:50 UTC (12:50 EDT)
+  System: Linux 6.12.113+
+  Runtime: Groovy 4.0.33 on OpenJDK 64-Bit Server VM 21.0.13.1+2-LTS
+  Encoding: UTF-8 (UTF-8)
+  Process: 2371556@grok-bot-vm-413186943 [127.0.0.1]
+  CPUs: 8 - Mem: 15.6 GB (2.4 GB) - Swap: 0 (0)
+Nov-25 02:56:26.532 [main] DEBUG nextflow.cache.CacheFactory - Using Nextflow cache factory: nextflow.cache.DefaultCacheFactory
+Nov-25 02:56:26.539 [main] DEBUG nextflow.util.CustomThreadPool - Creating default thread pool > poolSize: 9; maxThreads: 1000
+Nov-25 02:56:26.712 [main] DEBUG nextflow.Session - Work-dir: /workspace/autism-dti-portal-v2/nextflow/work [ext2/ext3]
+Nov-25 02:56:26.768 [main] DEBUG nextflow.executor.ExecutorFactory - Extension executors providers=[K8sExecutor]
+Nov-25 02:56:26.785 [main] DEBUG nextflow.Session - Observer factory (v2): LinObserverFactory
+Nov-25 02:56:26.786 [main] DEBUG nextflow.Session - Observer factory (v2): DefaultObserverFactory
+Nov-25 02:56:26.835 [main] DEBUG nextflow.Session - Session start
+Nov-25 02:56:26.847 [main] DEBUG nextflow.trace.TraceFileObserver - Workflow started -- trace file: pipeline_info/trace.txt
+Nov-25 02:56:26.853 [main] DEBUG nextflow.script.ScriptLoaderFactory - Using script parser v2
+Nov-25 02:56:27.830 [main] DEBUG nextflow.script.ScriptRunner - > Launching execution
+Nov-25 02:56:28.317 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:small` matches labels `small` for process with name FETCH_DATA
+Nov-25 02:56:28.325 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: local
+Nov-25 02:56:28.325 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Nov-25 02:56:28.334 [main] DEBUG nextflow.executor.Executor - [warm up] executor > local
+Nov-25 02:56:28.348 [main] DEBUG n.processor.LocalPollingMonitor - Creating local task monitor for executor 'local' > cpus=8; memory=12 GB; capacity=8; pollInterval=100ms; dumpInterval=5m
+Nov-25 02:56:28.358 [main] DEBUG n.processor.TaskPollingMonitor - >>> barrier register (monitor: local)
+Nov-25 02:56:28.420 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'FETCH_DATA': maxForks=0; fair=false; array=0
+Nov-25 02:56:28.469 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:small` matches labels `small` for process with name QC_DWI
+Nov-25 02:56:28.470 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: local
+Nov-25 02:56:28.470 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Nov-25 02:56:28.471 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'QC_DWI': maxForks=0; fair=false; array=0
+Nov-25 02:56:28.492 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:medium` matches labels `medium` for process with name FIT_TENSOR
+Nov-25 02:56:28.493 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: local
+Nov-25 02:56:28.493 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Nov-25 02:56:28.494 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'FIT_TENSOR': maxForks=0; fair=false; array=0
+Nov-25 02:56:28.510 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:heavy` matches labels `heavy` for process with name REGISTER
+Nov-25 02:56:28.511 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: local
+Nov-25 02:56:28.511 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Nov-25 02:56:28.512 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'REGISTER': maxForks=0; fair=false; array=0
+Nov-25 02:56:28.522 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:small` matches labels `small` for process with name EXTRACT_ROI
+Nov-25 02:56:28.523 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: local
+Nov-25 02:56:28.523 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Nov-25 02:56:28.524 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'EXTRACT_ROI': maxForks=0; fair=false; array=0
+Nov-25 02:56:28.565 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:medium` matches labels `medium` for process with name VOXEL_PERMUTATION
+Nov-25 02:56:28.565 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: local
+Nov-25 02:56:28.565 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Nov-25 02:56:28.566 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'VOXEL_PERMUTATION': maxForks=0; fair=false; array=0
+Nov-25 02:56:28.584 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:small` matches labels `small` for process with name STATS_R
+Nov-25 02:56:28.584 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: local
+Nov-25 02:56:28.590 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Nov-25 02:56:28.590 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'STATS_R': maxForks=0; fair=false; array=0
+Nov-25 02:56:28.594 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:small` matches labels `small` for process with name FIGURES_R
+Nov-25 02:56:28.595 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: local
+Nov-25 02:56:28.595 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Nov-25 02:56:28.600 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'FIGURES_R': maxForks=0; fair=false; array=0
+Nov-25 02:56:28.605 [main] DEBUG nextflow.Session - Process names: REGISTER, EXTRACT_ROI, FIGURES_R, FIT_TENSOR, STATS_R, VOXEL_PERMUTATION, QC_DWI, FETCH_DATA
+Nov-25 02:56:28.610 [main] DEBUG nextflow.Session - Igniting dataflow network (9)
+Nov-25 02:56:28.622 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > FETCH_DATA
+Nov-25 02:56:28.624 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > QC_DWI
+Nov-25 02:56:28.624 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > FIT_TENSOR
+Nov-25 02:56:28.624 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > REGISTER
+Nov-25 02:56:28.624 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > EXTRACT_ROI
+Nov-25 02:56:28.624 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > VOXEL_PERMUTATION
+Nov-25 02:56:28.624 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > STATS_R
+Nov-25 02:56:28.624 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > FIGURES_R
+Nov-25 02:56:28.631 [main] DEBUG nextflow.script.ScriptRunner - Parsed script files:
+  _nf_script_5174b7a7853ccff1: /workspace/autism-dti-portal-v2/nextflow/modules/extract_roi.nf
+  _nf_script_b8449e741215500a: /workspace/autism-dti-portal-v2/nextflow/modules/figures_r.nf
+  _nf_script_0e12fb3028685e88: /workspace/autism-dti-portal-v2/nextflow/modules/fit_tensor.nf
+  _nf_script_63a2bd3f7337ea86: /workspace/autism-dti-portal-v2/nextflow/modules/fetch_data.nf
+  _nf_script_ffd1d8b5e2293353: /workspace/autism-dti-portal-v2/nextflow/modules/qc_dwi.nf
+  _nf_script_70d569823f3955fd: /workspace/autism-dti-portal-v2/nextflow/modules/voxel_permutation.nf
+  _nf_script_4a89c3676ba5e31c: /workspace/autism-dti-portal-v2/nextflow/modules/register.nf
+  _nf_script_ed6412cddcd87e82: /workspace/autism-dti-portal-v2/nextflow/modules/stats_r.nf
+  Main: /workspace/autism-dti-portal-v2/nextflow/main.nf
+Nov-25 02:56:28.631 [main] DEBUG nextflow.script.ScriptRunner - > Awaiting termination 
+Nov-25 02:56:28.631 [main] DEBUG nextflow.Session - Session await
+Nov-25 02:56:29.126 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Nov-25 02:56:29.132 [Task submitter] INFO  nextflow.Session - [3c/8dba50] Submitted process > FETCH_DATA (C57-02)
+Nov-25 02:56:29.161 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Nov-25 02:56:29.163 [Task submitter] INFO  nextflow.Session - [32/3fa99a] Submitted process > FETCH_DATA (C57-03)
+Nov-25 02:56:29.182 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Nov-25 02:56:29.187 [Task submitter] INFO  nextflow.Session - [63/360847] Submitted process > FETCH_DATA (BTBR-02)
+Nov-25 02:56:29.204 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Nov-25 02:56:29.205 [Task submitter] INFO  nextflow.Session - [65/1dd322] Submitted process > FETCH_DATA (C57-06)
+Nov-25 02:56:29.223 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Nov-25 02:56:29.227 [Task submitter] INFO  nextflow.Session - [32/83512d] Submitted process > FETCH_DATA (C57-01)
+Nov-25 02:56:29.237 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Nov-25 02:56:29.240 [Task submitter] INFO  nextflow.Session - [6f/9e2004] Submitted process > FETCH_DATA (C57-04)
+Nov-25 02:56:29.266 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Nov-25 02:56:29.272 [Task submitter] INFO  nextflow.Session - [90/81da04] Submitted process > FETCH_DATA (BTBR-01)
+Nov-25 02:56:29.279 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Nov-25 02:56:29.292 [Task submitter] INFO  nextflow.Session - [a9/179da7] Submitted process > FETCH_DATA (C57-05)
+Nov-25 02:56:29.497 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 2; name: FETCH_DATA (C57-02); status: COMPLETED; exit: 0; error: -; workDir: /workspace/autism-dti-portal-v2/nextflow/work/3c/8dba500babf7dd86599358e026bb28]
+Nov-25 02:56:29.498 [Task monitor] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'TaskFinalizer' minSize=10; maxSize=24; workQueue=LinkedBlockingQueue[-1]; allowCoreThreadTimeout=false
+Nov-25 02:56:29.526 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Nov-25 02:56:29.528 [Task submitter] INFO  nextflow.Session - [2e/c1a41e] Submitted process > FETCH_DATA (BTBR-03)
+Nov-25 02:56:29.528 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 6; name: FETCH_DATA (C57-06); status: COMPLETED; exit: 0; error: -; workDir: /workspace/autism-dti-portal-v2/nextflow/work/65/1dd32208e28e8cf6a2b9b9037a1854]
+Nov-25 02:56:29.541 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Nov-25 02:56:29.553 [Task submitter] INFO  nextflow.Session - [e5/b054d7] Submitted process > FETCH_DATA (C57-08)
+Nov-25 02:56:29.595 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 3; name: FETCH_DATA (C57-03); status: COMPLETED; exit: 0; error: -; workDir: /workspace/autism-dti-portal-v2/nextflow/work/32/3fa99a051edeed5845a932d057856e]
+Nov-25 02:56:29.596 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 8; name: FETCH_DATA (BTBR-02); status: COMPLETED; exit: 0; error: -; workDir: /workspace/autism-dti-portal-v2/nextflow/work/63/360847d3c78b4fa25ef15a1038fe73]
+Nov-25 02:56:29.602 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 1; name: FETCH_DATA (C57-01); status: COMPLETED; exit: 0; error: -; workDir: /workspace/autism-dti-portal-v2/nextflow/work/32/83512dad3251584cfe5354a5c36794]
+Nov-25 02:56:29.604 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 4; name: FETCH_DATA (C57-04); status: COMPLETED; exit: 0; error: -; workDir: /workspace/autism-dti-portal-v2/nextflow/work/6f/9e200443a435056b3560cb33a8b5a3]
+Nov-25 02:56:29.615 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Nov-25 02:56:29.615 [Task submitter] INFO  nextflow.Session - [1c/494d3f] Submitted process > FETCH_DATA (BTBR-04)
+Nov-25 02:56:29.628 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Nov-25 02:56:29.628 [Task submitter] INFO  nextflow.Session - [d0/9404ec] Submitted process > FETCH_DATA (BTBR-07)
+Nov-25 02:56:29.650 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Nov-25 02:56:29.650 [Task submitter] INFO  nextflow.Session - [51/f5287f] Submitted process > FETCH_DATA (BTBR-05)
+Nov-25 02:56:29.656 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 7; name: FETCH_DATA (BTBR-01); status: COMPLETED; exit: 0; error: -; workDir: /workspace/autism-dti-portal-v2/nextflow/work/90/81da04f5f4fe0c8c6d9dcf65a0a979]
+Nov-25 02:56:29.663 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Nov-25 02:56:29.666 [Task submitter] INFO  nextflow.Session - [f0/ccb0c9] Submitted process > FETCH_DATA (C57-07)
+Nov-25 02:56:29.683 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 5; name: FETCH_DATA (C57-05); status: COMPLETED; exit: 0; error: -; workDir: /workspace/autism-dti-portal-v2/nextflow/work/a9/179da76662451a7df3f66cbce5a1e3]
+Nov-25 02:56:29.678 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Nov-25 02:56:29.685 [Task submitter] INFO  nextflow.Session - [1c/759a59] Submitted process > FETCH_DATA (BTBR-06)
+Nov-25 02:56:29.703 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Nov-25 02:56:29.709 [Task submitter] INFO  nextflow.Session - [7d/d92107] Submitted process > FETCH_DATA (BTBR-08)
+Nov-25 02:56:29.848 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 17; name: FETCH_DATA (C57-08); status: COMPLETED; exit: 0; error: -; workDir: /workspace/autism-dti-portal-v2/nextflow/work/e5/b054d7b721bc53a87615a77cad4994]
+Nov-25 02:56:29.856 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 9; name: FETCH_DATA (BTBR-03); status: COMPLETED; exit: 0; error: -; workDir: /workspace/autism-dti-portal-v2/nextflow/work/2e/c1a41e380db75d5a34445903579762]
+Nov-25 02:56:29.871 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Nov-25 02:56:29.872 [Task submitter] INFO  nextflow.Session - [b8/ea5730] Submitted process > FETCH_DATA (BTBR-09)
+Nov-25 02:56:29.893 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Nov-25 02:56:29.896 [Task submitter] INFO  nextflow.Session - [7b/744581] Submitted process > QC_DWI (C57-02)
+Nov-25 02:56:29.972 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 13; name: FETCH_DATA (BTBR-07); status: COMPLETED; exit: 0; error: -; workDir: /workspace/autism-dti-portal-v2/nextflow/work/d0/9404ec9a41ff484bd5208791057ce2]
+Nov-25 02:56:29.976 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 10; name: FETCH_DATA (BTBR-04); status: COMPLETED; exit: 0; error: -; workDir: /workspace/autism-dti-portal-v2/nextflow/work/1c/494d3fcce2a272b6f9828ebbdfaefd]
+Nov-25 02:56:30.023 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 11; name: FETCH_DATA (BTBR-05); status: COMPLETED; exit: 0; error: -; workDir: /workspace/autism-dti-portal-v2/nextflow/work/51/f5287f686e4b07bae83d98384f6eff]
+Nov-25 02:56:30.036 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 16; name: FETCH_DATA (C57-07); status: COMPLETED; exit: 0; error: -; workDir: /workspace/autism-dti-portal-v2/nextflow/work/f0/ccb0c919101824fd533f435b561ebc]
+Nov-25 02:56:30.036 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 12; name: FETCH_DATA (BTBR-06); status: COMPLETED; exit: 0; error: -; workDir: /workspace/autism-dti-portal-v2/nextflow/work/1c/759a59f21f482eec9273f98e3d975c]
+Nov-25 02:56:30.036 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 14; name: FETCH_DATA (BTBR-08); status: COMPLETED; exit: 0; error: -; workDir: /workspace/autism-dti-portal-v2/nextflow/work/7d/d92107315f9169cf34e8636706448a]
+Nov-25 02:56:30.041 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Nov-25 02:56:30.041 [Task submitter] INFO  nextflow.Session - [81/47ae45] Submitted process > FIT_TENSOR (C57-06)
+Nov-25 02:56:30.060 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Nov-25 02:56:30.063 [Task submitter] INFO  nextflow.Session - [a7/d5bef2] Submitted process > FIT_TENSOR (C57-02)
+Nov-25 02:56:30.066 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Nov-25 02:56:30.067 [Task submitter] INFO  nextflow.Session - [81/b1c051] Submitted process > QC_DWI (C57-06)
+Nov-25 02:56:30.074 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Nov-25 02:56:30.075 [Task submitter] INFO  nextflow.Session - [cb/dbfec1] Submitted process > QC_DWI (C57-03)
+Nov-25 02:56:30.204 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 15; name: FETCH_DATA (BTBR-09); status: COMPLETED; exit: 0; error: -; workDir: /workspace/autism-dti-portal-v2/nextflow/work/b8/ea57304b20123e211cf48f8bc8d0aa]
+Nov-25 02:56:30.228 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Nov-25 02:56:30.229 [Task submitter] INFO  nextflow.Session - [8f/fda83d] Submitted process > QC_DWI (BTBR-02)
+Nov-25 02:56:30.476 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 18; name: QC_DWI (C57-02); status: COMPLETED; exit: 0; error: -; workDir: /workspace/autism-dti-portal-v2/nextflow/work/7b/74458125b647e8d72abeb2d272c0fb]
+Nov-25 02:56:30.481 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Nov-25 02:56:30.481 [Task submitter] INFO  nextflow.Session - [42/dd31c6] Submitted process > QC_DWI (C57-01)
+Nov-25 02:56:30.507 [TaskFinalizer-8] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'PublishDir' minSize=10; maxSize=24; workQueue=LinkedBlockingQueue[-1]; allowCoreThreadTimeout=false
+Nov-25 02:56:30.737 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 21; name: QC_DWI (C57-06); status: COMPLETED; exit: 0; error: -; workDir: /workspace/autism-dti-portal-v2/nextflow/work/81/b1c05196035a9720f07bde4ab5fec1]
+Nov-25 02:56:30.757 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Nov-25 02:56:30.757 [Task submitter] INFO  nextflow.Session - [fc/486d91] Submitted process > QC_DWI (C57-04)
+Nov-25 02:56:30.781 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 22; name: QC_DWI (C57-03); status: COMPLETED; exit: 0; error: -; workDir: /workspace/autism-dti-portal-v2/nextflow/work/cb/dbfec1d8c2c7eda54b36f3fb15754c]
+Nov-25 02:56:30.786 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Nov-25 02:56:30.786 [Task submitter] INFO  nextflow.Session - [51/ad5eba] Submitted process > QC_DWI (BTBR-01)
+Nov-25 02:56:30.912 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 25; name: QC_DWI (BTBR-02); status: COMPLETED; exit: 0; error: -; workDir: /workspace/autism-dti-portal-v2/nextflow/work/8f/fda83db182f8a548fafdc8ce329259]
+Nov-25 02:56:30.921 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Nov-25 02:56:30.935 [Task submitter] INFO  nextflow.Session - [4a/d6d87d] Submitted process > QC_DWI (C57-05)
+Nov-25 02:56:31.240 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 26; name: QC_DWI (C57-01); status: COMPLETED; exit: 0; error: -; workDir: /workspace/autism-dti-portal-v2/nextflow/work/42/dd31c695bdcbea8750860697cb4dd9]
+Nov-25 02:56:31.245 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Nov-25 02:56:31.245 [Task submitter] INFO  nextflow.Session - [cb/11def2] Submitted process > QC_DWI (BTBR-03)
+Nov-25 02:56:31.401 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 28; name: QC_DWI (C57-04); status: COMPLETED; exit: 0; error: -; workDir: /workspace/autism-dti-portal-v2/nextflow/work/fc/486d9105fc342daaf578eae6122e42]
+Nov-25 02:56:31.422 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Nov-25 02:56:31.422 [Task submitter] INFO  nextflow.Session - [db/d0fb47] Submitted process > QC_DWI (C57-08)
+Nov-25 02:56:31.496 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 31; name: QC_DWI (BTBR-01); status: COMPLETED; exit: 0; error: -; workDir: /workspace/autism-dti-portal-v2/nextflow/work/51/ad5ebad369ca524b4a1bb2129b5d62]
+Nov-25 02:56:31.503 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Nov-25 02:56:31.512 [Task submitter] INFO  nextflow.Session - [29/030689] Submitted process > QC_DWI (BTBR-04)
+Nov-25 02:56:31.700 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 32; name: QC_DWI (C57-05); status: COMPLETED; exit: 0; error: -; workDir: /workspace/autism-dti-portal-v2/nextflow/work/4a/d6d87d3552388dec83b2068328e1f5]
+Nov-25 02:56:31.725 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Nov-25 02:56:31.725 [Task submitter] INFO  nextflow.Session - [2a/76d2fa] Submitted process > QC_DWI (BTBR-07)
+Nov-25 02:56:31.819 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 20; name: FIT_TENSOR (C57-06); status: COMPLETED; exit: 0; error: -; workDir: /workspace/autism-dti-portal-v2/nextflow/work/81/47ae4520ab11b7d56ac676515f0944]
+Nov-25 02:56:31.829 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Nov-25 02:56:31.829 [Task submitter] INFO  nextflow.Session - [75/9179c8] Submitted process > FIT_TENSOR (C57-03)
+Nov-25 02:56:31.856 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 35; name: QC_DWI (BTBR-03); status: COMPLETED; exit: 0; error: -; workDir: /workspace/autism-dti-portal-v2/nextflow/work/cb/11def20eb12b7efbf9bd55da8b829b]
+Nov-25 02:56:31.866 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Nov-25 02:56:31.872 [Task submitter] INFO  nextflow.Session - [b7/330827] Submitted process > QC_DWI (BTBR-05)
+Nov-25 02:56:31.971 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 34; name: QC_DWI (C57-08); status: COMPLETED; exit: 0; error: -; workDir: /workspace/autism-dti-portal-v2/nextflow/work/db/d0fb47d4f9d249dbc3b860d93f5d6b]
+Nov-25 02:56:31.978 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Nov-25 02:56:31.983 [Task submitter] INFO  nextflow.Session - [91/e9766f] Submitted process > QC_DWI (C57-07)
+Nov-25 02:56:32.143 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 38; name: QC_DWI (BTBR-07); status: COMPLETED; exit: 0; error: -; workDir: /workspace/autism-dti-portal-v2/nextflow/work/2a/76d2fa3342a09e65213cf42c69653d]
+Nov-25 02:56:32.156 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Nov-25 02:56:32.156 [Task submitter] INFO  nextflow.Session - [46/226993] Submitted process > QC_DWI (BTBR-06)
+Nov-25 02:56:32.202 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 40; name: QC_DWI (BTBR-04); status: COMPLETED; exit: 0; error: -; workDir: /workspace/autism-dti-portal-v2/nextflow/work/29/0306891046bfda0617d32776d0a4f5]
+Nov-25 02:56:32.216 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Nov-25 02:56:32.216 [Task submitter] INFO  nextflow.Session - [38/9cae47] Submitted process > QC_DWI (BTBR-08)
+Nov-25 02:56:32.528 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 44; name: QC_DWI (BTBR-05); status: COMPLETED; exit: 0; error: -; workDir: /workspace/autism-dti-portal-v2/nextflow/work/b7/330827bef15e871457be1c2d06bb07]
+Nov-25 02:56:32.533 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Nov-25 02:56:32.533 [Task submitter] INFO  nextflow.Session - [b6/40b66e] Submitted process > QC_DWI (BTBR-09)
+Nov-25 02:56:32.581 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 45; name: QC_DWI (C57-07); status: COMPLETED; exit: 0; error: -; workDir: /workspace/autism-dti-portal-v2/nextflow/work/91/e9766f37d14a0b5df29a5fea0bd440]
+Nov-25 02:56:32.593 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 19; name: FIT_TENSOR (C57-02); status: COMPLETED; exit: 0; error: -; workDir: /workspace/autism-dti-portal-v2/nextflow/work/a7/d5bef2e1958e87449274b7528bb2e2]
+Nov-25 02:56:32.593 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Nov-25 02:56:32.595 [Task submitter] INFO  nextflow.Session - [94/e9d123] Submitted process > REGISTER (C57-06)
+Nov-25 02:56:32.633 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Nov-25 02:56:32.634 [Task submitter] INFO  nextflow.Session - [46/e31ac0] Submitted process > FIT_TENSOR (BTBR-02)
+Nov-25 02:56:32.788 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 46; name: QC_DWI (BTBR-06); status: COMPLETED; exit: 0; error: -; workDir: /workspace/autism-dti-portal-v2/nextflow/work/46/2269930d7fa4cad0f648181ae7f41d]
+Nov-25 02:56:32.794 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Nov-25 02:56:32.795 [Task submitter] INFO  nextflow.Session - [b6/7d8783] Submitted process > REGISTER (C57-02)
+Nov-25 02:56:32.890 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 48; name: QC_DWI (BTBR-08); status: COMPLETED; exit: 0; error: -; workDir: /workspace/autism-dti-portal-v2/nextflow/work/38/9cae470c54c91ce4a207c0fba93790]
+Nov-25 02:56:33.161 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 50; name: QC_DWI (BTBR-09); status: COMPLETED; exit: 0; error: -; workDir: /workspace/autism-dti-portal-v2/nextflow/work/b6/40b66e66931d9b423f7ed60731dfdf]
+Nov-25 02:56:33.535 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 23; name: FIT_TENSOR (C57-03); status: COMPLETED; exit: 0; error: -; workDir: /workspace/autism-dti-portal-v2/nextflow/work/75/9179c8deeae196310a6f32370a5f70]
+Nov-25 02:56:33.541 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Nov-25 02:56:33.542 [Task submitter] INFO  nextflow.Session - [b6/d64a22] Submitted process > FIT_TENSOR (C57-01)
+Nov-25 02:56:33.547 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Nov-25 02:56:33.551 [Task submitter] INFO  nextflow.Session - [fa/dca8cf] Submitted process > REGISTER (C57-03)
+Nov-25 02:56:34.201 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 24; name: FIT_TENSOR (BTBR-02); status: COMPLETED; exit: 0; error: -; workDir: /workspace/autism-dti-portal-v2/nextflow/work/46/e31ac0acc03a6156d39ab77a93bb8f]
+Nov-25 02:56:34.206 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Nov-25 02:56:34.206 [Task submitter] INFO  nextflow.Session - [53/0ab741] Submitted process > FIT_TENSOR (C57-04)
+Nov-25 02:56:35.052 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 52; name: REGISTER (C57-06); status: COMPLETED; exit: 1; error: -; workDir: /workspace/autism-dti-portal-v2/nextflow/work/94/e9d1230fa268df4bc5d836444e05d4]
+Nov-25 02:56:35.056 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Nov-25 02:56:35.059 [Task submitter] INFO  nextflow.Session - [67/3e9119] Submitted process > REGISTER (BTBR-02)
+Nov-25 02:56:35.065 [TaskFinalizer-9] DEBUG nextflow.processor.TaskProcessor - Handling unexpected condition for
+  task: name=REGISTER (C57-06); work-dir=/workspace/autism-dti-portal-v2/nextflow/work/94/e9d1230fa268df4bc5d836444e05d4
+  error [nextflow.exception.ProcessFailedException]: Process `REGISTER (C57-06)` terminated with an error exit status (1)
+Nov-25 02:56:35.089 [TaskFinalizer-9] ERROR nextflow.processor.TaskProcessor - Error executing process > 'REGISTER (C57-06)'
+
+Caused by:
+  Process `REGISTER (C57-06)` terminated with an error exit status (1)
+
+
+Command executed:
+
+  register.py ag120313c ag120313c_tensor.npz ag120313c_mask.nii.gz template_meandwi.npy template_affine4x4.npy brainmask_tmpl.npy rois_crop.nii.gz
+
+Command exit status:
+  1
+
+Command output:
+  (empty)
+
+Command error:
+    File "/home/box/.local/lib/python3.13/site-packages/dipy/core/optimize.py", line 164, in __init__
+      res = minimize(
+          fun,
+      ...<10 lines>...
+          options,
+      )
+    File "/home/box/.local/lib/python3.13/site-packages/scipy/optimize/_minimize.py", line 784, in minimize
+      res = _minimize_lbfgsb(fun, x0, args, jac, bounds,
+                             callback=callback, **options)
+    File "/home/box/.local/lib/python3.13/site-packages/scipy/optimize/_lbfgsb_py.py", line 413, in _minimize_lbfgsb
+      sf = _prepare_scalar_function(fun, x0, jac=jac, args=args, epsilon=eps,
+                                    bounds=bounds,
+                                    finite_diff_rel_step=finite_diff_rel_step,
+                                    workers=workers)
+    File "/home/box/.local/lib/python3.13/site-packages/scipy/optimize/_optimize.py", line 310, in _prepare_scalar_function
+      sf = ScalarFunction(fun, x0, args, grad, hess,
+                          finite_diff_rel_step, bounds, epsilon=epsilon,
+                          workers=workers)
+    File "/home/box/.local/lib/python3.13/site-packages/scipy/optimize/_differentiable_functions.py", line 274, in __init__
+      self._update_fun()
+      ~~~~~~~~~~~~~~~~^^
+    File "/home/box/.local/lib/python3.13/site-packages/scipy/optimize/_differentiable_functions.py", line 353, in _update_fun
+      fx = self._wrapped_fun(self.x)
+    File "/home/box/.local/lib/python3.13/site-packages/scipy/_lib/_util.py", line 590, in __call__
+      fx = self.f(np.copy(x), *self.args)
+    File "/home/box/.local/lib/python3.13/site-packages/scipy/optimize/_optimize.py", line 80, in __call__
+      self._compute_if_needed(x, *args)
+      ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+    File "/home/box/.local/lib/python3.13/site-packages/scipy/optimize/_optimize.py", line 74, in _compute_if_needed
+      fg = self.fun(x, *args)
+    File "/home/box/.local/lib/python3.13/site-packages/dipy/align/imaffine.py", line 888, in distance_and_gradient
+      self._update_mutual_information(params, update_gradient=True)
+      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    File "/home/box/.local/lib/python3.13/site-packages/dipy/testing/decorators.py", line 201, in wrapper
+      return convert_positional_to_keyword(func, args, kwargs)
+    File "/home/box/.local/lib/python3.13/site-packages/dipy/testing/decorators.py", line 192, in convert_positional_to_keyword
+      return func(*args, **kwargs)
+    File "/home/box/.local/lib/python3.13/site-packages/dipy/align/imaffine.py", line 782, in _update_mutual_information
+      mgrad, inside = vf.gradient(
+                      ~~~~~~~~~~~^
+          self.moving,
+          ^^^^^^^^^^^^
+      ...<3 lines>...
+          grid_to_world,
+          ^^^^^^^^^^^^^^
+      )
+      ^
+    File "dipy/align/vector_fields.pyx", line 2903, in dipy.align.vector_fields.gradient
+    File "dipy/align/vector_fields.pyx", line 25, in dipy.align.vector_fields.is_valid_affine
+  ValueError: Buffer dtype mismatch, expected 'double' but got 'float'
+
+Work dir:
+  /workspace/autism-dti-portal-v2/nextflow/work/94/e9d1230fa268df4bc5d836444e05d4
+
+Tip: view the complete command output by changing to the process work dir and entering the command `cat .command.out`
+Nov-25 02:56:35.097 [TaskFinalizer-9] DEBUG nextflow.Session - Session aborted -- Cause: Process `REGISTER (C57-06)` terminated with an error exit status (1)
+Nov-25 02:56:35.119 [Task monitor] DEBUG n.processor.TaskPollingMonitor - <<< barrier arrives (monitor: local) - terminating tasks monitor poll loop
+Nov-25 02:56:35.134 [TaskFinalizer-9] DEBUG nextflow.Session - The following nodes are still active:
+[process] REGISTER
+  status=ACTIVE
+  port 0: (queue) OPEN  ; channel: -
+  port 1: (value) bound ; channel: template
+  port 2: (value) bound ; channel: template_affine
+  port 3: (value) bound ; channel: brainmask
+  port 4: (value) bound ; channel: rois
+  port 5: (cntrl) -     ; channel: $
+
+[process] EXTRACT_ROI
+  status=ACTIVE
+  port 0: (queue) OPEN  ; channel: -
+  port 1: (value) bound ; channel: rois
+  port 2: (cntrl) -     ; channel: $
+
+[process] VOXEL_PERMUTATION
+  status=ACTIVE
+  port 0: (value) bound ; channel: groups
+  port 1: (value) OPEN  ; channel: warped
+  port 2: (cntrl) -     ; channel: $
+
+[process] STATS_R
+  status=ACTIVE
+  port 0: (value) OPEN  ; channel: csvs
+  port 1: (value) bound ; channel: original_stats
+  port 2: (cntrl) -     ; channel: $
+
+[process] FIGURES_R
+  status=ACTIVE
+  port 0: (value) OPEN  ; channel: csvs
+  port 1: (value) OPEN  ; channel: stats
+  port 2: (cntrl) -     ; channel: $
+
+Nov-25 02:56:35.148 [TaskFinalizer-9] INFO  nextflow.Nextflow - Done: FAILED · 8.3s · results in results
+Nov-25 02:56:35.161 [TaskFinalizer-9] WARN  n.processor.TaskPollingMonitor - Killing running tasks (5)
+Nov-25 02:56:35.215 [TaskFinalizer-9] DEBUG n.trace.WorkflowStatsObserver - Workflow completed > WorkflowStats[succeededCount=38; failedCount=1; ignoredCount=0; cachedCount=0; pendingCount=11; submittedCount=0; runningCount=0; retriesCount=0; abortedCount=5; succeedDuration=26.4s; failedDuration=2.4s; cachedDuration=0ms;loadCpus=0; loadMemory=0; peakRunning=9; peakCpus=9; peakMemory=12 GB; ]
+Nov-25 02:56:35.232 [TaskFinalizer-9] DEBUG nextflow.trace.ReportObserver - Workflow completed -- rendering execution report
+Nov-25 02:56:35.860 [TaskFinalizer-9] DEBUG nextflow.trace.TimelineObserver - Workflow completed -- rendering execution timeline
+Nov-25 02:56:35.985 [TaskFinalizer-9] DEBUG nextflow.trace.TraceFileObserver - Workflow completed -- saving trace file
+Nov-25 02:56:36.004 [main] DEBUG nextflow.Session - Session await > all processes finished
+Nov-25 02:56:36.004 [main] DEBUG nextflow.Session - Session await > all barriers passed
+Nov-25 02:56:36.020 [main] DEBUG nextflow.cache.CacheDB - Closing CacheDB done
+Nov-25 02:56:36.030 [main] DEBUG nextflow.script.ScriptRunner - > Execution complete -- Goodbye
