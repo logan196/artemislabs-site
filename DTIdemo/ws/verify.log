@@ -1,7 +1,0 @@
-$ Rscript R/verify.R
-cc_fa   group means from 17 per-mouse values 0.2798 / 0.1972 vs pipeline 0.2798 / 0.1972  PASS
-hc_fa   group means from 17 per-mouse values 0.3066 / 0.1669 vs pipeline 0.3066 / 0.1669  PASS
-cc_red  group means from 17 per-mouse values 0.1383 / 0.0801 vs pipeline 0.1383 / 0.0801  PASS
-python ROI recompute vs stats.json (17 mice x CC, HC)  PASS
-re-render fig_per_mouse.png is byte-identical (md5 0491c949a234)  PASS
-[exit 0]
