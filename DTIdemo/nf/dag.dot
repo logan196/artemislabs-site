@@ -1,0 +1,135 @@
+digraph "dag" {
+rankdir=TB;
+v0 [shape=point,label="",fixedsize=true,width=0.1,xlabel="channel.fromPath"];
+v1 [shape=circle,label="",fixedsize=true,width=0.1,xlabel="splitCsv"];
+v0 -> v1;
+
+v1 [shape=circle,label="",fixedsize=true,width=0.1,xlabel="splitCsv"];
+v2 [shape=circle,label="",fixedsize=true,width=0.1,xlabel="map"];
+v1 -> v2;
+
+v2 [shape=circle,label="",fixedsize=true,width=0.1,xlabel="map"];
+v3 [label="FETCH_DATA"];
+v2 -> v3 [label="mice"];
+
+v3 [label="FETCH_DATA"];
+v5 [label="QC_DWI"];
+v3 -> v5;
+
+v3 [label="FETCH_DATA"];
+v4 [shape=point];
+v3 -> v4;
+
+v5 [label="QC_DWI"];
+v6 [shape=point];
+v5 -> v6;
+
+v3 [label="FETCH_DATA"];
+v8 [label="FIT_TENSOR"];
+v3 -> v8;
+
+v7 [shape=point,label="",fixedsize=true,width=0.1];
+v8 [label="FIT_TENSOR"];
+v7 -> v8 [label="bvec"];
+
+v8 [label="FIT_TENSOR"];
+v14 [label="REGISTER"];
+v8 -> v14;
+
+v8 [label="FIT_TENSOR"];
+v9 [shape=point];
+v8 -> v9;
+
+v10 [shape=point,label="",fixedsize=true,width=0.1];
+v14 [label="REGISTER"];
+v10 -> v14 [label="template"];
+
+v11 [shape=point,label="",fixedsize=true,width=0.1];
+v14 [label="REGISTER"];
+v11 -> v14 [label="template_affine"];
+
+v12 [shape=point,label="",fixedsize=true,width=0.1];
+v14 [label="REGISTER"];
+v12 -> v14 [label="brainmask"];
+
+v13 [shape=point,label="",fixedsize=true,width=0.1];
+v14 [label="REGISTER"];
+v13 -> v14 [label="rois"];
+
+v14 [label="REGISTER"];
+v17 [label="EXTRACT_ROI"];
+v14 -> v17;
+
+v14 [label="REGISTER"];
+v15 [shape=point];
+v14 -> v15;
+
+v16 [shape=point,label="",fixedsize=true,width=0.1];
+v17 [label="EXTRACT_ROI"];
+v16 -> v17 [label="rois"];
+
+v17 [label="EXTRACT_ROI"];
+v25 [shape=circle,label="",fixedsize=true,width=0.1,xlabel="collect"];
+v17 -> v25;
+
+v2 [shape=circle,label="",fixedsize=true,width=0.1,xlabel="map"];
+v18 [shape=circle,label="",fixedsize=true,width=0.1,xlabel="map"];
+v2 -> v18 [label="mice"];
+
+v18 [shape=circle,label="",fixedsize=true,width=0.1,xlabel="map"];
+v19 [shape=circle,label="",fixedsize=true,width=0.1,xlabel="collect"];
+v18 -> v19;
+
+v19 [shape=circle,label="",fixedsize=true,width=0.1,xlabel="collect"];
+v20 [shape=circle,label="",fixedsize=true,width=0.1,xlabel="map"];
+v19 -> v20;
+
+v20 [shape=circle,label="",fixedsize=true,width=0.1,xlabel="map"];
+v23 [label="VOXEL_PERMUTATION"];
+v20 -> v23 [label="groups"];
+
+v14 [label="REGISTER"];
+v21 [shape=circle,label="",fixedsize=true,width=0.1,xlabel="map"];
+v14 -> v21;
+
+v21 [shape=circle,label="",fixedsize=true,width=0.1,xlabel="map"];
+v22 [shape=circle,label="",fixedsize=true,width=0.1,xlabel="collect"];
+v21 -> v22;
+
+v22 [shape=circle,label="",fixedsize=true,width=0.1,xlabel="collect"];
+v23 [label="VOXEL_PERMUTATION"];
+v22 -> v23;
+
+v23 [label="VOXEL_PERMUTATION"];
+v24 [shape=point];
+v23 -> v24;
+
+v25 [shape=circle,label="",fixedsize=true,width=0.1,xlabel="collect"];
+v27 [label="STATS_R"];
+v25 -> v27;
+
+v26 [shape=point,label="",fixedsize=true,width=0.1];
+v27 [label="STATS_R"];
+v26 -> v27 [label="original_stats"];
+
+v27 [label="STATS_R"];
+v30 [label="FIGURES_R"];
+v27 -> v30;
+
+v27 [label="STATS_R"];
+v28 [shape=point];
+v27 -> v28;
+
+v17 [label="EXTRACT_ROI"];
+v29 [shape=circle,label="",fixedsize=true,width=0.1,xlabel="collect"];
+v17 -> v29;
+
+v29 [shape=circle,label="",fixedsize=true,width=0.1,xlabel="collect"];
+v30 [label="FIGURES_R"];
+v29 -> v30;
+
+v30 [label="FIGURES_R"];
+v31 [shape=point];
+v30 -> v31;
+
+}
