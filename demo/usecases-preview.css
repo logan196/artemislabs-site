@@ -1,0 +1,9 @@
+/* Demo section only: real portal previews, leave the rest of the page alone. */
+#usecases article.demo-card { align-items: center; }
+@media (min-width: 768px) {
+  #usecases article.demo-card {
+    grid-template-columns: minmax(240px, 36%) 1fr;
+  }
+}
+#usecases a.demo-portal-shot:hover { opacity: 0.92; }
+#usecases a.demo-portal-shot img { display: block; }
