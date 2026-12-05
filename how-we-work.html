@@ -33,8 +33,8 @@ section{position:relative;padding:5rem 0}@media(min-width:768px){section{padding
 @media(min-width:900px){.tag{margin-left:0}}
 /* hero */
 .hero{padding:0;min-height:min(46rem,92vh);display:flex;align-items:flex-end;overflow:hidden;background:#02070d}
-.hero .bg{position:absolute;inset:0;background:url(assets/how/jelly.jpg) center 35%/cover no-repeat;opacity:0;transform:scale(1.08);transition:opacity 2.4s ease,transform 9s cubic-bezier(.2,.6,.2,1)}
-.hero.on .bg{opacity:.78;transform:scale(1)}
+.hero .bg{position:absolute;inset:0;background:radial-gradient(70% 80% at 65% 40%,#0b2a4a 0,#0a1626 50%,#1e1e1e00 100%),linear-gradient(180deg,#0a0f1a,#10151f);opacity:0;transition:opacity 1.6s ease}
+.hero.on .bg{opacity:1}
 .hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#07060b99 0,#07060b00 28%,#07060bcc 78%,#07060b 100%),radial-gradient(60% 60% at 30% 70%,#07060b99,#0000)}
 .hero canvas{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}
 .hero .in{position:relative;z-index:2;padding-top:7rem;padding-bottom:3.5rem;width:100%}
@@ -139,16 +139,16 @@ dialog .x{position:absolute;right:1.25rem;top:1rem;font-size:1.6rem;background:n
 </div></header>
 
 <section class="hero" id="top" aria-label="Artemis: the bioinformatics design engine">
-<div class="bg" role="img" aria-label="Underwater concept art of a glowing jellyfish above a dark seabed"></div>
-<canvas id="sea" aria-hidden="true"></canvas>
+<div class="bg"></div>
+<canvas id="sea" role="img" aria-label="Animated illustration: a school of jellyfish drawn from lines of code swims across the screen"></canvas>
 <div class="wrap in">
 <p class="kick">Artemis: the bioinformatics design engine</p>
 <p class="eyebrow" style="margin-bottom:1.25rem">01 / A signal in the dark</p>
 <h1>Bring us a question. <span>We’ll hunt for the signal.</span></h1>
-<p class="sub">A jellyfish gave scientists a new way to see inside living cells. Now the signal your lab is looking for may already be in a public dataset.</p>
+<p class="sub" style="margin-bottom:.9rem"><span style="display:block;font-family:var(--mono);font-size:.85rem;color:#4fc1ff;margin-bottom:.8rem">// hunting through marine biology for the next GFP</span>A jellyfish gave scientists a new way to see inside living cells. Now the signal your lab is looking for may already be in a public dataset.</p>
 <div class="btns"><a class="btn pri" href="#analysis">See the first analysis ↘</a><a class="btn" href="#light">Follow the first signal ↓</a><button class="btn" id="replayJ" type="button">Replay the jellyfish</button></div>
 </div>
-<div class="cap">UNDERWATER CONCEPT ART · NOT A MICROGRAPH</div>
+<div class="cap">CODE-DRAWN CONCEPT ART · NOT A MICROGRAPH</div>
 </section>
 
 <section id="light" aria-labelledby="h-light"><div class="wrap">
@@ -292,21 +292,54 @@ new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting
 var bw=document.getElementById('bw'),btn=document.querySelectorAll('.lv button');
 btn.forEach(function(b){function on(){bw.dataset.l=b.dataset.l;btn.forEach(function(x){x.classList.toggle('on',x===b)})}b.addEventListener('click',on);b.addEventListener('mouseenter',on);b.addEventListener('focus',on)});
 document.getElementById('replayB').addEventListener('click',function(){bw.classList.add('rep');void bw.offsetWidth;bw.classList.remove('rep');bw.dataset.l='';btn.forEach(function(x){x.classList.remove('on')})});
-/* hero */
-var hero=document.getElementById('top'),cv=document.getElementById('sea'),cx=cv.getContext('2d'),P=[],raf,t0;
+/* hero: a school of code-built jellyfish */
+var hero=document.getElementById('top'),cv=document.getElementById('sea'),cx=cv.getContext('2d'),raf,t0,last,J=[],P=[];
 var rm=window.matchMedia('(prefers-reduced-motion:reduce)').matches;
+var CODE=("def hunt(genome): for read in reads: if read.align(ref) > 0.9: keep(read) else: drop(read) import scanpy as sc import numpy as np adata = sc.read_h5ad(path) sc.pp.normalize_total(adata) sc.tl.leiden(adata) markers = rank_genes(adata) const signal = await search(species, tissue, assay) return fig.save(trace) # not validation { } [ ] => && || ").replace(/\s+/g,' ');
+var SEQ='ATGAGTAAAGGAGAAGAACTTTTCACTGGAGTTGTCCCAATTCTTGTTGAATTAGATGGTGATGTTAATGGGCACAAATTTTCTGTCAGTGGAGAGGGTGAAGGTGATGCAACATACGGAAAACTTACCCTTAAATTTATTTGCACTACTGGAAAACTACCTGTTCC';
 function size(){var r=hero.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,2);cv.width=r.width*d;cv.height=r.height*d;cx.setTransform(d,0,0,d,0,0)}
-function seed(){P=[];var n=70;for(var i=0;i<n;i++)P.push({x:Math.random(),y:Math.random(),r:Math.random()*2.2+.4,s:Math.random()*.04+.01,p:Math.random()*6.28})}
-function draw(ts){var w=cv.clientWidth,hh=cv.clientHeight;cx.clearRect(0,0,w,hh);var el=(ts-t0)/1000;
-cx.globalCompositeOperation='lighter';
-P.forEach(function(q){q.y-=q.s*.004;if(q.y<-.02)q.y=1.02;var a=(.25+.25*Math.sin(el*1.4+q.p))*Math.min(1,el/2.5);var x=(q.x+Math.sin(el*.3+q.p)*.012)*w,y=q.y*hh;
-var gr=cx.createRadialGradient(x,y,0,x,y,q.r*5);gr.addColorStop(0,'rgba(94,234,212,'+a+')');gr.addColorStop(1,'rgba(94,234,212,0)');cx.fillStyle=gr;cx.beginPath();cx.arc(x,y,q.r*5,0,6.28);cx.fill()});
-/* pulse */
-var pr=(el%6)/6,px=w*.30,py=hh*.38;cx.strokeStyle='rgba(94,234,212,'+(.35*(1-pr))*Math.min(1,el/1.5)+')';cx.lineWidth=1.5;cx.beginPath();cx.arc(px,py,pr*Math.min(w,hh)*.5,0,6.28);cx.stroke();
-raf=requestAnimationFrame(draw)}
-function play(){cancelAnimationFrame(raf);hero.classList.remove('on');void hero.offsetWidth;size();seed();t0=performance.now();setTimeout(function(){hero.classList.add('on')},60);if(!rm)raf=requestAnimationFrame(draw)}
+function mk(i,w,hh,fresh){var g=i===0,far=Math.random();var r=g?.75:(.55+Math.random()*.75);
+ return{g:g,r:r,dir:g?1:(Math.random()<.78?1:-1),x:fresh?(-.25*w):(Math.random()*1.3-.15)*w,y:(g?.3:.12+Math.random()*.55)*hh,v:(g?34:(26+Math.random()*34))*(.7+r*.4),ph:Math.random()*6.28,sp:.8+Math.random()*.35,off:Math.floor(Math.random()*CODE.length),a:g?1:(.25+r*.3),wob:Math.random()*6.28}}
+function seed(){var w=cv.clientWidth,hh=cv.clientHeight;J=[];var n=w<700?6:9;for(var i=0;i<n;i++)J.push(mk(i,w,hh,false));P=[];for(var i=0;i<40;i++)P.push({x:Math.random(),y:Math.random(),s:Math.random()*.02+.006,p:Math.random()*6.28})}
+function pulse(p){return p<.28?Math.sin(p/.28*Math.PI/2):Math.cos((p-.28)/.72*Math.PI/2)}
+var COLS=['#75BEFF','#3794FF','#4FC1FF','#9CDCFE','#007ACC'];
+function jelly(j,el,w,hh){
+ var base=Math.min(w,hh)*(w<700?.16:.15),R=base*j.r,fs=Math.max(8,R*.17),cw=fs*.62,lh=fs*1.05;
+ var p=((el*j.sp*.9+j.ph)%6.2832)/6.2832,c=pulse(p),pp=pulse((((el*j.sp*.9+j.ph-.4)%6.2832)+6.2832)%6.2832/6.2832);
+ var x=j.x,y=j.y+Math.sin(el*.25+j.wob)*hh*.04-c*R*.2,bw=R*(1.1-.22*c),bh=R*(.8+.2*c);
+ cx.save();cx.translate(x,y);cx.scale(j.dir,1);cx.rotate(Math.sin(el*.35+j.wob)*.1);cx.globalAlpha=j.a;
+ cx.shadowBlur=0;cx.beginPath();cx.moveTo(-bw,0);for(var th=Math.PI;th<=Math.PI*2+.001;th+=Math.PI/36)cx.lineTo(Math.cos(th)*bw,Math.sin(th)*bh);cx.quadraticCurveTo(bw*.5,bh*(.4-.2*c),0,bh*(.28-.1*c));cx.quadraticCurveTo(-bw*.5,bh*(.4-.2*c),-bw,0);cx.closePath();
+ cx.fillStyle=j.g?'rgba(74,222,128,.14)':'rgba(0,122,204,.2)';cx.fill();cx.strokeStyle=j.g?'rgba(124,255,178,.7)':'rgba(117,190,255,.55)';cx.lineWidth=1.2;cx.stroke();
+ cx.font=fs+'px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace';cx.textBaseline='middle';cx.textAlign='center';
+ var col=j.g?'#7CFFB2':COLS[(j.off)%COLS.length],txt=j.g?SEQ:CODE,len=txt.length,k=j.off;
+ cx.shadowColor=j.g?'#4ade80':'#3794FF';cx.shadowBlur=j.g?14:6;
+ /* bell: rows of characters filling a half-ellipse */
+ for(var ry=-bh;ry<=0;ry+=lh){var u=ry/bh,half=bw*Math.sqrt(Math.max(0,1-u*u)),n=Math.max(1,Math.floor(half*2/cw));
+  for(var i=0;i<n;i++){var cxp=-half+(i+.5)*(half*2/n),edge=(i===0||i===n-1||ry<-bh+lh)?1:0,ch=txt[(k++)%len];
+   cx.globalAlpha=j.a*(edge?1:.5+.25*Math.sin(el*2+i+ry));cx.fillStyle=col;cx.fillText(ch,cxp,ry)}}
+ /* rim */
+ for(var i=0;i<14;i++){var f=i/13*2-1;cx.globalAlpha=j.a;cx.fillStyle=col;cx.fillText(txt[(k++)%len],f*bw,(1-Math.abs(f))*bh*.12+lh*.2-c*lh*.4)}
+ /* tentacles: columns of code that stream down and wave */
+ var T=Math.max(5,Math.floor(bw*2/(cw*2.2)));
+ for(var t=0;t<T;t++){var u=(t/(T-1))*2-1,sx=u*bw*.9,L=Math.floor(R*(j.g?2.4:2.8)/lh);
+  for(var s=1;s<=L;s++){var f=s/L,xx=sx+Math.sin(f*5-el*2.6*j.sp+t*.9)*R*.16*f*(1+pp*.6)+u*R*.15*f,yy=lh*.6+s*lh*(1+.1*(1-pp));
+   cx.globalAlpha=j.a*(1-f)*.85;cx.fillStyle=(t%3===0)?'#9CDCFE':col;cx.fillText(txt[(k+s*7+t*13)%len],xx,yy)}}
+ /* oral arms: thicker */
+ cx.font='bold '+fs*1.1+'px ui-monospace,Menlo,monospace';
+ for(var a=0;a<3;a++){var u2=(a-1)*.3;for(var s=1;s<=Math.floor(R*1.5/lh);s++){var f=s*lh/(R*1.5),xx=u2*bw+Math.sin(f*4-el*2.1*j.sp+a*1.6)*R*.18*f,yy=lh*.4+s*lh;
+   cx.globalAlpha=j.a*(1-f)*.95;cx.fillStyle='#CFE8FF';cx.fillText(txt[(k+s*3+a*29)%len],xx,yy)}}
+ cx.restore()}
+function frame(el,dt){var w=cv.clientWidth,hh=cv.clientHeight;cx.clearRect(0,0,w,hh);
+ cx.globalAlpha=1;cx.shadowBlur=0;
+ P.forEach(function(q){q.y-=q.s*dt;if(q.y<-.02)q.y=1.02;cx.globalAlpha=.25+.2*Math.sin(el*1.2+q.p);cx.fillStyle='#75BEFF';cx.fillRect(q.x*w,q.y*hh,1.6,1.6)});
+ J.sort(function(a,b){return a.r-b.r});
+ for(var i=0;i<J.length;i++){var j=J[i];j.x+=j.dir*j.v*dt*(0.55+0.45*pulse(((el*j.sp*.9+j.ph)%6.2832)/6.2832)*1.8);
+  var R=Math.min(w,hh)*.15*j.r;if(j.dir>0&&j.x>w+R*2.5)Object.assign(j,mk(j.g?0:1,w,hh,true),{x:-R*2.5,g:j.g});else if(j.dir<0&&j.x<-R*2.5){j.x=w+R*2.5;j.y=(.12+Math.random()*.6)*hh}
+  jelly(j,el,w,hh)}}
+function draw(ts){var el=(ts-t0)/1000,dt=Math.min(.05,(ts-last)/1000||.016);last=ts;frame(el+3,dt);raf=requestAnimationFrame(draw)}
+function play(){cancelAnimationFrame(raf);hero.classList.remove('on');void hero.offsetWidth;size();seed();t0=last=performance.now();setTimeout(function(){hero.classList.add('on')},60);if(rm)frame(3,0);else raf=requestAnimationFrame(draw)}
 document.getElementById('replayJ').addEventListener('click',play);
-addEventListener('resize',function(){size()});
+addEventListener('resize',function(){size();if(rm)frame(3,0)});
 play();
 })();
 </script>
