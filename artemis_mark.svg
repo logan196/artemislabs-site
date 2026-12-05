@@ -1,8 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1.78 -1.78 3.56 3.56" width="200" height="200" role="img" aria-label="Artemis BioLabs">
-  <path d="M -0.438,1.634 L 0.671,1.358 L -0.391,1.457 L -1.183,0.553 L -1.261,0.839 Z" fill="#c6d3cc" stroke="#55808a" stroke-width="0.05" stroke-linejoin="round"/>
-  <path d="M 0.438,-1.634 L -0.671,-1.358 L 1.261,-0.839 L 1.721,-0.171 L 0.391,-1.457 Z" fill="#f2f4f0" stroke="#55808a" stroke-width="0.05" stroke-linejoin="round"/>
-  <path d="M 0.748,1.071 L 0.659,-0.072 L -0.391,1.457 L -0.438,1.634 L 1.404,1.009 Z" fill="#e4e9e4" stroke="#55808a" stroke-width="0.05" stroke-linejoin="round"/>
-  <path d="M -1.404,-1.009 L -1.183,0.553 L -0.535,-0.392 L 0.438,-1.634 L -0.671,-1.358 Z" fill="#e4e9e4" stroke="#55808a" stroke-width="0.05" stroke-linejoin="round"/>
-  <path d="M -0.391,1.457 L 0.659,-0.072 L -0.535,-0.392 L -1.721,0.171 L -1.183,0.553 Z" fill="#e4e9e4" stroke="#55808a" stroke-width="0.05" stroke-linejoin="round"/>
-  <path d="M 1.261,-0.839 L -0.671,-1.358 L -0.535,-0.392 L 0.748,1.071 L 0.659,-0.072 Z" fill="#f2f4f0" stroke="#55808a" stroke-width="0.05" stroke-linejoin="round"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0.996 0.996 42.2 44.64" width="200" height="211" role="img" aria-label="Artemis BioLabs"><defs><clipPath id="clip_1">
+<path transform="matrix(1.34457,0,0,-1.34457,.996,45.636)" d="M0 0H31.386V33.2H0Z"/>
+</clipPath></defs><g clip-path="url(#clip_1)">
+<path transform="matrix(1.34457,0,0,-1.34457,22.096339,23.31614)" stroke-width=".24907" stroke-linecap="butt" stroke-dasharray=".79701,.79701" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#bcd4d7" d="M-10.80002-10.82857-8.90076-2.60776"/>
+<path transform="matrix(1.34457,0,0,-1.34457,22.096339,23.31614)" stroke-width=".24907" stroke-linecap="butt" stroke-dasharray=".79701,.79701" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#bcd4d7" d="M-11.48041 7.59708-8.90076-2.60776"/>
+<path transform="matrix(1.34457,0,0,-1.34457,22.096339,23.31614)" stroke-width=".24907" stroke-linecap="butt" stroke-dasharray=".79701,.79701" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#bcd4d7" d="M-11.48041 7.59708-14.99565 5.6978"/>
+<path transform="matrix(1.34457,0,0,-1.34457,22.096339,23.31614)" stroke-width=".24907" stroke-linecap="butt" stroke-dasharray=".79701,.79701" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#bcd4d7" d="M-11.48041 7.59708-1.81404 13.9182"/>
+<path transform="matrix(1.34457,0,0,-1.34457,22.096339,23.31614)" stroke-width=".24907" stroke-linecap="butt" stroke-dasharray=".79701,.79701" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#bcd4d7" d="M7.48376-10.82857 2.3811-2.60776"/>
+<path transform="matrix(1.34457,0,0,-1.34457,22.096339,23.31614)" stroke-width=".24907" stroke-linecap="butt" stroke-dasharray=".79701,.79701" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#bcd4d7" d="M6.77483 7.59708-1.81404 13.9182"/>
+<path transform="matrix(1.34457,0,0,-1.34457,22.096339,23.31614)" stroke-width=".24907" stroke-linecap="butt" stroke-dasharray=".79701,.79701" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#bcd4d7" d="M6.77483 7.59708 2.3811-2.60776"/>
+<path transform="matrix(1.34457,0,0,-1.34457,22.096339,23.31614)" stroke-width=".24907" stroke-linecap="butt" stroke-dasharray=".79701,.79701" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#bcd4d7" d="M6.77483 7.59708 14.54192 5.6978"/>
+<path transform="matrix(1.34457,0,0,-1.34457,22.096339,23.31614)" stroke-width=".24907" stroke-linecap="butt" stroke-dasharray=".79701,.79701" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#bcd4d7" d="M.68037 15.90268-1.81404 13.9182"/>
+<path transform="matrix(1.34457,0,0,-1.34457,22.096339,23.31614)" stroke-width=".24907" stroke-linecap="butt" stroke-dasharray=".79701,.79701" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#bcd4d7" d="M-8.90076-2.60776H2.3811"/>
+<path transform="matrix(1.34457,0,0,-1.34457,22.096339,23.31614)" d="M-6.77483-7.59708 1.81404-13.9182 11.48041-7.59708 8.90076 2.60776H-2.3811Z" fill="#e4eeef"/>
+<path transform="matrix(1.34457,0,0,-1.34457,22.096339,23.31614)" d="M-14.54192-5.6978-6.77483-7.59708-2.3811 2.60776-7.48376 10.82857-14.99565 5.6978Z" fill="#c7dbdd"/>
+<path transform="matrix(1.34457,0,0,-1.34457,22.096339,23.31614)" d="M-10.80002-10.82857-.68037-15.90268 1.81404-13.9182-6.77483-7.59708-14.54192-5.6978Z" fill="#f6f9fa"/>
+<path transform="matrix(1.34457,0,0,-1.34457,22.096339,23.31614)" d="M-2.3811 2.60776H8.90076L10.80002 10.82857 .68037 15.90268-7.48376 10.82857Z" fill="#c7dbdd"/>
+<path transform="matrix(1.34457,0,0,-1.34457,22.096339,23.31614)" d="M1.81404-13.9182-.68037-15.90268 7.48376-10.82857 14.99565-5.6978 11.48041-7.59708Z" fill="#f6f9fa"/>
+<path transform="matrix(1.34457,0,0,-1.34457,22.096339,23.31614)" d="M11.48041-7.59708 14.99565-5.6978 14.54192 5.6978 10.80002 10.82857 8.90076 2.60776Z" fill="#f6f9fa"/>
+<path transform="matrix(1.34457,0,0,-1.34457,22.096339,23.31614)" stroke-width=".3985" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#1f6f78" d="M11.48041-7.59708 8.90076 2.60776"/>
+<path transform="matrix(1.34457,0,0,-1.34457,22.096339,23.31614)" stroke-width=".3985" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#1f6f78" d="M10.80002 10.82857 14.54192 5.6978"/>
+<path transform="matrix(1.34457,0,0,-1.34457,22.096339,23.31614)" stroke-width=".3985" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#1f6f78" d="M-6.77483-7.59708 1.81404-13.9182"/>
+<path transform="matrix(1.34457,0,0,-1.34457,22.096339,23.31614)" stroke-width=".3985" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#1f6f78" d="M-7.48376 10.82857-2.3811 2.60776"/>
+<path transform="matrix(1.34457,0,0,-1.34457,22.096339,23.31614)" stroke-width=".3985" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#1f6f78" d="M-10.80002-10.82857-.68037-15.90268"/>
+<path transform="matrix(1.34457,0,0,-1.34457,22.096339,23.31614)" stroke-width=".3985" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#1f6f78" d="M7.48376-10.82857-.68037-15.90268"/>
+<path transform="matrix(1.34457,0,0,-1.34457,22.096339,23.31614)" stroke-width=".3985" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#1f6f78" d="M11.48041-7.59708 1.81404-13.9182"/>
+<path transform="matrix(1.34457,0,0,-1.34457,22.096339,23.31614)" stroke-width=".3985" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#1f6f78" d="M10.80002 10.82857 8.90076 2.60776"/>
+<path transform="matrix(1.34457,0,0,-1.34457,22.096339,23.31614)" stroke-width=".3985" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#1f6f78" d="M1.81404-13.9182-.68037-15.90268"/>
+<path transform="matrix(1.34457,0,0,-1.34457,22.096339,23.31614)" stroke-width=".3985" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#1f6f78" d="M-6.77483-7.59708-14.54192-5.6978"/>
+<path transform="matrix(1.34457,0,0,-1.34457,22.096339,23.31614)" stroke-width=".3985" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#1f6f78" d="M-7.48376 10.82857 .68037 15.90268"/>
+<path transform="matrix(1.34457,0,0,-1.34457,22.096339,23.31614)" stroke-width=".3985" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#1f6f78" d="M-10.80002-10.82857-14.54192-5.6978"/>
+<path transform="matrix(1.34457,0,0,-1.34457,22.096339,23.31614)" stroke-width=".3985" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#1f6f78" d="M14.99565-5.6978 14.54192 5.6978"/>
+<path transform="matrix(1.34457,0,0,-1.34457,22.096339,23.31614)" stroke-width=".3985" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#1f6f78" d="M7.48376-10.82857 14.99565-5.6978"/>
+<path transform="matrix(1.34457,0,0,-1.34457,22.096339,23.31614)" stroke-width=".3985" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#1f6f78" d="M10.80002 10.82857 .68037 15.90268"/>
+<path transform="matrix(1.34457,0,0,-1.34457,22.096339,23.31614)" stroke-width=".3985" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#1f6f78" d="M11.48041-7.59708 14.99565-5.6978"/>
+<path transform="matrix(1.34457,0,0,-1.34457,22.096339,23.31614)" stroke-width=".3985" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#1f6f78" d="M-6.77483-7.59708-2.3811 2.60776"/>
+<path transform="matrix(1.34457,0,0,-1.34457,22.096339,23.31614)" stroke-width=".3985" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#1f6f78" d="M-2.3811 2.60776H8.90076"/>
+<path transform="matrix(1.34457,0,0,-1.34457,22.096339,23.31614)" stroke-width=".3985" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#1f6f78" d="M-14.54192-5.6978-14.99565 5.6978"/>
+<path transform="matrix(1.34457,0,0,-1.34457,22.096339,23.31614)" stroke-width=".3985" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#1f6f78" d="M-7.48376 10.82857-14.99565 5.6978"/>
+</g></svg>
