@@ -116,6 +116,18 @@ figure.fig{margin:0}figure.fig img{display:block;width:100%;height:auto;border-r
 .u h3{font-size:1.28rem;letter-spacing:-.02em;line-height:1.15;margin:.2rem 0}
 .u p{margin:0;color:var(--soft);font-size:.92rem}
 .u .src{margin-top:auto;padding-top:.7rem;font-family:var(--mono);font-size:.7rem}
+/* alive */
+.alive{padding:0;background:linear-gradient(180deg,#07060b 0,#020812 14%,#01030a 100%);overflow:hidden;border-top:1px solid var(--line)}
+.alive .stage{position:relative;height:min(46rem,86vh);min-height:30rem}
+.alive .stage:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(100deg,#0000 0 90px,#1a6fb00e 90px 140px,#0000 140px 260px),radial-gradient(80% 60% at 50% 0,#0a2a4a55,#0000 70%)}
+.alive canvas{position:absolute;inset:0;width:100%;height:100%}
+.alive .say{position:absolute;left:0;right:0;bottom:3.2rem;text-align:center;pointer-events:none;padding:0 1.5rem}
+.alive .say h2{font-size:clamp(2rem,5.4vw,4.4rem);margin:0;opacity:0;transform:translateY(16px);transition:opacity 1.6s ease,transform 1.6s ease;text-shadow:0 0 40px #01030a,0 0 12px #01030a}
+.alive .say h2 em{display:block}
+.alive.live .say h2{opacity:1;transform:none}
+.alive .ctl{position:absolute;right:1.5rem;top:1.25rem;z-index:2}
+.alive .lab{max-width:62%;position:absolute;left:1.5rem;top:1.4rem;z-index:2;font-family:var(--mono);font-size:.62rem;letter-spacing:.18em;color:#cbd5e1b3}
+@media(prefers-reduced-motion:reduce){.alive .say h2{opacity:1;transform:none;transition:none}}
 /* cta */
 .cta{text-align:left;border-top:1px solid var(--line);background:radial-gradient(60% 100% at 20% 0,#0f766e22,#0000)}
 .cta h2{max-width:16ch}
@@ -242,6 +254,13 @@ dialog .x{position:absolute;right:1.25rem;top:1rem;font-size:1.6rem;background:n
 <p class="note rv" style="margin-top:1.75rem">Images carry their paper, panel and license. Crops keep the relevant original colors and labels. Click or tap a figure to enlarge it.</p>
 </div></section>
 
+<section class="alive" id="alive" aria-label="Artemis, bringing your biology to life"><div class="stage">
+<canvas id="pond" role="img" aria-label="Animated illustration: an axolotl and a frog drawn from lines of code swim, each regrowing a limb, one fully and one only to a spike"></canvas>
+<span class="lab">CODE-DRAWN ILLUSTRATION · NOT DATA · INSPIRED BY COMPARATIVE REGENERATION STUDIES</span>
+<div class="ctl"><button class="btn" id="replayA" type="button">Replay</button></div>
+<div class="say"><h2>Artemis. <em>Bringing your biology to life.</em></h2></div>
+</div></section>
+
 <section class="cta" aria-labelledby="h-cta"><div class="wrap">
 <p class="eyebrow rv">Start with the decision</p>
 <h2 id="h-cta" class="rv">The right dataset is worth more than the biggest one.</h2>
@@ -341,5 +360,6 @@ addEventListener('resize',function(){size();if(rm)frame(5,0)});
 play();
 })();
 </script>
+<script src="assets/alive.js"></script>
 </body>
 </html>
