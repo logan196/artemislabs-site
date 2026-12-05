@@ -12,24 +12,26 @@
   '#us-in-action figure img{display:block;width:100%;height:100%;object-fit:cover;transform:scale(1.05);transition:transform 1.6s cubic-bezier(.2,.7,.2,1)}',
   '#us-in-action figure.in img{transform:scale(1)}',
   '#us-in-action figure:hover img{transform:scale(1.04)}',
-  '#us-in-action .f3{grid-column:1/5;grid-row:1/3}',
+  '#us-in-action .f1{grid-column:1/5;grid-row:1/3}',
   '#us-in-action .f2{grid-column:5/9;grid-row:1}',
-  '#us-in-action .f1{grid-column:5/9;grid-row:2}',
-  '#us-in-action .f5{grid-column:9/13;grid-row:1/3}',
-  '#us-in-action .f4{grid-column:1/7;grid-row:3}',
-  '#us-in-action .f4 img{object-position:50% 46%}',
-  '#us-in-action .f6{grid-column:7/10;grid-row:3}',
-  '#us-in-action .f7{grid-column:10/13;grid-row:3}',
-  '#us-in-action .f1 img{object-position:50% 70%}',
+  '#us-in-action .f3{grid-column:5/9;grid-row:2}',
+  '#us-in-action .f3 img{object-position:50% 70%}',
+  '#us-in-action .f4{grid-column:9/13;grid-row:1/3}',
+  '#us-in-action .f5{grid-column:1/9;grid-row:3}',
+  '#us-in-action .f5 img{object-position:50% 46%}',
+  '#us-in-action .f6{grid-column:9/13;grid-row:3}',
+  '#us-in-action .f7{grid-column:1/5;grid-row:4}',
+  '#us-in-action .f8{grid-column:5/9;grid-row:4}',
+  '#us-in-action .f9{grid-column:9/13;grid-row:4}',
   '#us-in-action .uia-cap{font-family:var(--font-jetbrains),ui-monospace,monospace;font-size:.75rem;color:#94a3b8;margin:1rem 0 0}',
-  '@media(max-width:899px){#us-in-action .uia-grid{grid-template-columns:repeat(2,1fr);grid-auto-rows:auto;gap:8px}#us-in-action figure{grid-column:auto!important;grid-row:auto!important;aspect-ratio:3/4}#us-in-action .f3,#us-in-action .f4,#us-in-action .f7{grid-column:1/3!important;aspect-ratio:3/2!important}}',
+  '@media(max-width:899px){#us-in-action .uia-grid{grid-template-columns:repeat(2,1fr);grid-auto-rows:auto;gap:8px}#us-in-action figure{grid-column:auto!important;grid-row:auto!important;aspect-ratio:3/4}#us-in-action .f1,#us-in-action .f4,#us-in-action .f5{grid-column:1/3!important;aspect-ratio:3/2!important}}',
   '@media(prefers-reduced-motion:reduce){#us-in-action figure,#us-in-action figure img{transition:none;opacity:1;transform:none}}'
   ].join('');
   function build(){
     var s=document.createElement('section');
     s.id='us-in-action'; s.setAttribute('aria-label','Us in action');
     var figs='';
-    for(var k=1;k<=7;k++) figs+='<figure class="f'+k+'"><img src="assets/us/p'+k+'.jpg" alt="Photo from a lab visit" loading="lazy" decoding="async"></figure>';
+    for(var k=1;k<=9;k++) figs+='<figure class="f'+k+'"><img src="assets/us/p'+k+'.jpg" alt="Photo from a lab visit" loading="lazy" decoding="async"></figure>';
     s.innerHTML='<style>'+CSS+'</style>'+
       '<p class="uia-eyebrow">Us in action</p><h2>Us in action</h2>'+
       '<p class="uia-lede">Our goal is to use data to help wet labs move faster and reach publication sooner. We also value meeting in person. We would love to tour your lab, and we offer in-person consultations and monthly visits so we can learn firsthand where your data comes from.</p>'+
