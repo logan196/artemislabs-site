@@ -31,3 +31,11 @@
 .ml-bsub{font:400 clamp(16px,2vw,24px)/1.5 ui-sans-serif,system-ui,sans-serif;color:#94a3b8;margin:28px auto 0;max-width:46rem}
 .ml-bsub b{color:#f1f5f9;font-weight:500}
 @media(prefers-reduced-motion:reduce){.ml-caret{animation:none}}
+
+@media(max-width:640px){
+#pipeline .sticky>div:first-child{padding-top:18px}
+#pipeline .sticky>div:first-child h2{font-size:24px;line-height:1.1}
+#pipeline .sticky>div:first-child p.mt-3{font-size:13px;line-height:1.4;margin-top:8px}
+#pipeline .sticky>div.relative>div:nth-child(1)>div{transform:scale(.8)}
+#pipeline .sticky>div.relative>div:nth-child(2)>div{transform:scale(.66)}
+}
