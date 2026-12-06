@@ -4,14 +4,14 @@ var RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a)return;var t=document.getElementById(a.getAttribute('href').slice(1));if(t){e.preventDefault();e.stopPropagation();t.scrollIntoView({behavior:RM?'auto':'smooth'})}},true);
 function start(){
 /* dock */
-var items=[['bigthesis','Thesis'],['umap-interrogated','Spatial'],['pipeline','Portal'],['whatwedo','What we do'],['copilot','Co-scientist'],['founders','Team'],['contact','Book']];
+var items=[['thesis','Thesis'],['umap-interrogated','Spatial'],['pipeline','Portal'],['whatwedo','What we do'],['copilot','Co-scientist'],['founders','Team'],['bigthesis','Built for'],['contact','Book']];
 
 /* injected sections: the hunt, the people behind it */
 function mk(html,before,id){var el=document.createElement('section');el.id=id;el.className='ml-sec';el.innerHTML=html;var ref=document.getElementById(before);if(ref&&ref.parentNode)ref.parentNode.insertBefore(el,ref);return el}
 var hunt=mk('<div class="ml-wrap"><p class="ml-eye">The hunt</p><h2 class="ml-h">The data is the forest. <span>The discovery is the quarry.</span></h2><p class="ml-sub">We read your data, and public data beside it, across</p><div class="ml-morph" id="ml-morph" role="status" aria-label="Spatial"><span class="ml-w" id="ml-ga" aria-hidden="true">Spatial</span><span class="ml-w" id="ml-gb" aria-hidden="true"></span></div><p class="ml-sub">Every result ships as a figure plus the script that made it.</p></div>','umap-interrogated','hunt');
 var ppl=mk('<div class="ml-wrap"><p class="ml-eye">The people behind it</p><p class="ml-scr" id="ml-scr" role="status" aria-live="off"><span id="ml-st"></span><span class="ml-caret" aria-hidden="true"></span></p><p class="ml-sub"><b>Bella Germano</b>, Co-Founder and COO, and <b>Logan Beharry</b>, Co-Founder and CEO. Both Caltech B.S. Artemis is backed by Bill Gross, founder of Idealab and a fellow Caltech alum.</p></div>','founders','people');
 
-var big=mk('<div class="ml-bigwrap"><p class="ml-eye">Our thesis</p><h2 class="ml-big">Computational biology, built for <span class="ml-bigw" id="ml-bw" role="status" aria-label="your public data"><span class="ml-bww" id="ml-ba">your public data</span><span class="ml-bww" id="ml-bb" aria-hidden="true"></span></span></h2><p class="ml-bsub">A computational biology firm. <b>The in-house comp bio team a lab does not have, without the hire.</b></p></div>','thesis','bigthesis');big.className='ml-sec ml-bigsec';
+var big=mk('<div class="ml-bigwrap"><p class="ml-eye">Built for</p><h2 class="ml-big">Computational biology, built for <span class="ml-bigw" id="ml-bw" role="status" aria-label="your public data"><span class="ml-bww" id="ml-ba">your public data</span><span class="ml-bww" id="ml-bb" aria-hidden="true"></span></span></h2><p class="ml-bsub">A computational biology firm. <b>The in-house comp bio team a lab does not have, without the hire.</b></p></div>','contact','bigthesis');big.className='ml-sec ml-bigsec';
 (function(){var W=['your public data','your lab','PIs without a bioinformatician','the next paper'],A=document.getElementById('ml-ba'),B=document.getElementById('ml-bb'),box=document.getElementById('ml-bw'),cur=0,busy=0;
 function look(el,f){el.style.filter=f>=1?'none':'blur('+Math.min(8/f-8,60).toFixed(1)+'px)';el.style.opacity=Math.pow(f,.4).toFixed(3)}
 function go(){if(busy)return;busy=1;var n=(cur+1)%W.length;B.textContent=W[n];if(RM){A.textContent=W[n];B.textContent='';cur=n;busy=0;return}var t0=performance.now();(function f(t){var x=Math.min(1,(t-t0)/1000),e=x*x*(3-2*x);look(A,1-e);look(B,e);if(x<1)requestAnimationFrame(f);else{A.textContent=W[n];B.textContent='';A.style.filter='none';A.style.opacity=1;B.style.opacity=0;cur=n;busy=0;box.setAttribute('aria-label',W[n])}})(t0)}
@@ -32,7 +32,7 @@ function dec(txt){if(RM){tx.textContent=txt;return}var t0=performance.now(),at=[
 new IntersectionObserver(function(es){on=es[0].isIntersecting;if(on)dec(P[idx])}).observe(line);
 setInterval(function(){if(!on)return;idx=(idx+1)%P.length;line.setAttribute('aria-label',P[idx]);dec(P[idx])},3800);line.onpointerenter=function(){dec(P[idx])}})();
 items.splice(1,0,['hunt','The hunt']);items=items.filter(function(i){return i[0]!=='founders'});items.splice(items.length-2,0,['people','People']);
-if(innerWidth<600)items=items.filter(function(i){return ['bigthesis','hunt','copilot','people','contact'].indexOf(i[0])>-1});
+if(innerWidth<600)items=items.filter(function(i){return ['thesis','hunt','copilot','people','contact'].indexOf(i[0])>-1});
 var d=document.createElement('nav');d.id='ml-dock';d.setAttribute('aria-label','Sections');
 items.forEach(function(i){if(!document.getElementById(i[0]))return;var a=document.createElement('a');a.href='#'+i[0];a.textContent=i[1];a.dataset.t=i[0];a.onclick=function(e){e.preventDefault();document.getElementById(i[0]).scrollIntoView({behavior:RM?'auto':'smooth'})};d.appendChild(a)});
 document.body.appendChild(d);
