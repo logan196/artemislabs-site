@@ -4,8 +4,10 @@ var RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a)return;var t=document.getElementById(a.getAttribute('href').slice(1));if(t){e.preventDefault();e.stopPropagation();t.scrollIntoView({behavior:RM?'auto':'smooth'})}},true);
 function start(){
 /* dock */
-var items=[['thesis','Thesis'],['umap-interrogated','Demo'],['pipeline','Method'],['whatwedo','What we do'],['founders','Team'],['portal','Portal'],['contact','Book']];
+var items=[['thesis','Thesis'],['umap-interrogated','Spatial'],['pipeline','Portal'],['whatwedo','What we do'],['founders','Team'],['contact','Book']];
 
+/* use cases section is hidden by css; close the numbering gap */
+[].forEach.call(document.querySelectorAll('section p,section span,section div'),function(e){if(e.children.length)return;var m=/^0([5-9]) \u00b7 /.exec(e.textContent);if(m)e.textContent=e.textContent.replace(/^0[5-9]/,'0'+(m[1]-1))});
 /* injected sections: the hunt, the people behind it */
 function mk(html,before,id){var el=document.createElement('section');el.id=id;el.className='ml-sec';el.innerHTML=html;var ref=document.getElementById(before);if(ref&&ref.parentNode)ref.parentNode.insertBefore(el,ref);return el}
 var hunt=mk('<div class="ml-wrap"><p class="ml-eye">The hunt</p><h2 class="ml-h">The data is the forest. <span>The discovery is the quarry.</span></h2><p class="ml-sub">We read your data, and public data beside it, across</p><div class="ml-morph" id="ml-morph" role="status" aria-label="Spatial"><span class="ml-w" id="ml-ga" aria-hidden="true">Spatial</span><span class="ml-w" id="ml-gb" aria-hidden="true"></span></div><p class="ml-sub">Every result ships as a figure plus the script that made it.</p></div>','umap-interrogated','hunt');
