@@ -21,7 +21,7 @@ function look(el,f){el.style.filter=f>=1?'none':'blur('+Math.min(8/f-8,60).toFix
 function go(){if(busy)return;busy=1;var n=(cur+1)%W.length;B.textContent=W[n];if(RM){A.textContent=W[n];B.textContent='';cur=n;busy=0;return}var t0=performance.now();(function f(t){var x=Math.min(1,(t-t0)/1000),e=x*x*(3-2*x);look(A,1-e);look(B,e);if(x<1)requestAnimationFrame(f);else{A.textContent=W[n];B.textContent='';A.style.filter='none';A.style.opacity=1;B.style.opacity=0;cur=n;busy=0;box.setAttribute('aria-label',W[n])}})(t0)}
 var on=false;new IntersectionObserver(function(es){on=es[0].isIntersecting}).observe(box);setInterval(function(){if(on)go()},2800);box.onclick=go})();
 /* use cases: tighter copy, same cards */
-(function(){var u=document.getElementById('usecases');if(!u)return;var h=u.querySelector('h2');if(h){h.innerHTML='Three public datasets, <span class="text-violet">read end to end.</span>';}
+(function(){var u=document.getElementById('usecases');if(!u)return;var h=u.querySelector('h2');if(h){h.innerHTML='Four public datasets, <span class="text-violet">read end to end.</span>';}
 var p=u.querySelector('h2 + p');if(p)p.textContent='Each one is a live portal. Pan the sections, pick a gene, check the numbers behind the figure.'})();
 var di=[['hunt','The hunt'],['people','People']];
 /* goo word morph */
