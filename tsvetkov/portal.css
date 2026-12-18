@@ -1,0 +1,32 @@
+/* Perveen portal extras on top of wow.css */
+.findings{display:flex;flex-direction:column;gap:28px;margin-top:18px}
+.finding{display:grid;grid-template-columns:1.1fr 1fr;gap:22px;align-items:center;padding:18px;border:1px solid var(--line);border-radius:10px;background:var(--panel,var(--card,#151a1f))}
+.finding.flip{direction:rtl}.finding.flip>*{direction:ltr}
+.finding .num{font:650 11px var(--mono,ui-monospace);letter-spacing:.14em;color:var(--teal,#1F6F78)}
+.finding .stat b{font:700 28px Inter,sans-serif;color:var(--ink,#0B1F2A)}
+.finding .badge{display:inline-block;margin-top:6px;padding:2px 8px;border-radius:999px;background:#E8F3F4;color:#1F6F78;font:650 10.5px Inter,sans-serif}
+.finding .take{margin-top:10px}
+.finding figure{margin:0}
+.finding img{width:100%;border-radius:6px;border:1px solid var(--line)}
+.finding figcaption{font-size:12px;color:var(--ink2,#56646C);margin-top:6px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.card.dl{display:block;text-decoration:none;color:inherit;padding:16px 18px;border:1px solid var(--line);border-radius:10px;background:var(--panel,var(--card,#151a1f))}
+.card.dl:hover{border-color:var(--teal,#1F6F78)}
+.card.dl b{display:block;margin-bottom:4px}
+.card.dl span{font-size:13px;color:var(--ink2,#56646C)}
+details{border:1px solid var(--line);border-radius:8px;padding:10px 14px;margin:8px 0;background:var(--panel,var(--card,#151a1f))}
+details summary{cursor:pointer;font-weight:650}
+#ap-quote{transition:opacity .6s}
+.figs{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.figs .fig{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--panel,var(--card,#151a1f))}
+.figs .fig img{width:100%;display:block}
+.figs .cap{padding:10px 12px;font-size:13px}
+.figs .cap b{display:block;margin-bottom:4px}
+.figs .badge{display:inline-block;margin-top:6px;padding:2px 8px;border-radius:999px;background:#E8F3F4;color:#1F6F78;font:650 10.5px Inter,sans-serif}
+@media(max-width:900px){.finding,.figs,.grid2{grid-template-columns:1fr}}
+
+#cv-gen-h{display:none}
+.finding{color:var(--ink)}
+.finding h3{color:var(--ink)}
+.finding p{color:var(--ink2)}
+.finding figcaption{color:var(--dim)}

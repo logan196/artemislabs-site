@@ -1,0 +1,21 @@
+.seg{display:inline-flex;border:1px solid var(--line2);border-radius:999px;overflow:hidden;margin:0 10px 10px 0}
+.seg button{background:transparent;border:0;color:var(--ink2);padding:7px 14px;font:600 12.5px Inter,sans-serif;cursor:pointer}
+.seg button.on{background:var(--teal,#1F6F78);color:#fff}
+#um-cv{width:100%;display:block;background:var(--panel);border:1px solid var(--line);border-radius:12px}
+.legend{display:flex;flex-wrap:wrap;gap:8px 16px;margin:10px 0;font-size:13px;color:var(--ink2)}
+.legend .lg i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+.exgrid{display:grid;grid-template-columns:1.15fr 1fr;gap:22px;align-items:start}
+@media(max-width:1000px){.exgrid{grid-template-columns:1fr}}
+#hm{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:8px;overflow:auto}
+#hm rect:hover{stroke:#0B1F2A;stroke-width:1.2}
+.readout{font-size:13px;color:var(--ink2);min-height:20px;margin:8px 0}
+.ixtext{font:700 15px Inter,sans-serif;color:#E4EEF0;letter-spacing:.02em;white-space:nowrap}
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:14px}.cmp>div{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+@media(max-width:800px){.cmp{grid-template-columns:1fr}}
+
+/* tool logo chips (real logos, clean chips) */
+.toolstrip{margin:14px 0 18px}
+.toolstrip h4{font-size:12px;letter-spacing:.08em;text-transform:uppercase;opacity:.7;margin:0 0 8px}
+.toolchips{display:flex;flex-wrap:wrap;gap:8px}
+.toolchip{display:inline-flex;align-items:center;gap:7px;padding:6px 11px 6px 8px;border-radius:999px;background:#fff;border:1px solid rgba(11,31,42,.12);font-size:12.5px;color:#0B1F2A;box-shadow:0 1px 2px rgba(11,31,42,.05)}
+.toolchip img{height:18px;width:auto;max-width:44px;object-fit:contain}

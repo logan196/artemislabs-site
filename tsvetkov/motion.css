@@ -1,0 +1,31 @@
+/* Artemis portal motion. Dependency-free. Pair with motion.js.
+   Teal paper style. Animations run once; honor prefers-reduced-motion. */
+.ap-counting{font-variant-numeric:tabular-nums}
+.ap-js:not(.ap-reduced) .hero .eyebrow,.ap-js:not(.ap-reduced) .hero h1,.ap-js:not(.ap-reduced) .hero .lede,.ap-js:not(.ap-reduced) .hero .sub,.ap-js:not(.ap-reduced) .hero a.btn,.ap-js:not(.ap-reduced) .hero .btn{transition:opacity .8s cubic-bezier(.2,.7,.2,1) var(--ap-d,0ms),transform .9s cubic-bezier(.2,.7,.2,1) var(--ap-d,0ms)}
+.ap-js:not(.ap-reduced) body:not(.ap-hero-in) .hero .eyebrow,.ap-js:not(.ap-reduced) body:not(.ap-hero-in) .hero h1,.ap-js:not(.ap-reduced) body:not(.ap-hero-in) .hero .lede,.ap-js:not(.ap-reduced) body:not(.ap-hero-in) .hero .sub,.ap-js:not(.ap-reduced) body:not(.ap-hero-in) .hero a.btn,.ap-js:not(.ap-reduced) body:not(.ap-hero-in) .hero .btn{opacity:0;transform:translate3d(0,16px,0)}
+.ap-rv{opacity:0;transform:translate3d(0,22px,0);transition:opacity .75s cubic-bezier(.2,.7,.2,1) var(--ap-d,0ms),transform .85s cubic-bezier(.2,.7,.2,1) var(--ap-d,0ms)}
+.ap-rv.ap-in{opacity:1;transform:none}
+.ap-js:not(.ap-reduced) .btn{transition:transform .25s cubic-bezier(.2,.7,.2,1),box-shadow .25s,background-color .2s,color .2s,border-color .2s}
+.ap-js:not(.ap-reduced) .btn:hover{transform:translate3d(0,-2px,0);box-shadow:0 10px 24px -12px rgba(11,31,42,.45)}
+.ap-js:not(.ap-reduced) .btn:active{transform:translate3d(0,0,0) scale(.97);box-shadow:none}
+.ap-rippling{overflow:hidden;isolation:isolate}
+.ap-ripple{position:absolute;border-radius:50%;pointer-events:none;background:radial-gradient(circle,rgba(60,192,173,.45),rgba(60,192,173,0) 65%);transform:scale(0);animation:ap-rip .65s cubic-bezier(.2,.7,.2,1) forwards;z-index:-1}
+@keyframes ap-rip{to{transform:scale(1);opacity:0}}
+@keyframes ap-hl{0%{box-shadow:0 0 0 2px rgba(60,192,173,.8)}100%{box-shadow:0 0 0 0 transparent}}
+.ap-hl{animation:ap-hl 1.2s cubic-bezier(.2,.7,.2,1)}
+.ap-js:not(.ap-reduced) svg.ap-drawin rect[data-ap-bar],.ap-js:not(.ap-reduced) svg.ap-drawin circle[data-ap-dot]{transform-box:fill-box;transition:transform .7s cubic-bezier(.2,.7,.2,1) var(--ap-d,0ms)}
+.ap-js:not(.ap-reduced) svg.ap-drawin rect[data-ap-bar]{transform-origin:left center}
+.ap-js:not(.ap-reduced) svg.ap-drawin circle[data-ap-dot]{transform-origin:center}
+.ap-js:not(.ap-reduced) svg.ap-drawin:not(.ap-drawn) rect[data-ap-bar]{transform:scaleX(0)}
+.ap-js:not(.ap-reduced) svg.ap-drawin:not(.ap-drawn) circle[data-ap-dot]{transform:scale(0)}
+.ap-js:not(.ap-reduced) svg.ap-drawin.ap-drawn rect[data-ap-bar]{transform:scaleX(1)}
+.ap-js:not(.ap-reduced) svg.ap-drawin.ap-drawn circle[data-ap-dot]{transform:scale(1)}
+.ap-js:not(.ap-reduced) .ap-barin b{transform-origin:left center;transition:transform .7s cubic-bezier(.2,.7,.2,1) var(--ap-d,0ms)}
+.ap-js:not(.ap-reduced) .ap-barin:not(.ap-drawn) b{transform:scaleX(0)}
+.ap-js:not(.ap-reduced) .ap-barin.ap-drawn b{transform:scaleX(1)}
+@media (prefers-reduced-motion:reduce){
+  .ap-rv,.ap-h{opacity:1;transform:none;transition:none}
+  .ap-ripple{display:none}
+  .ap-hl{animation:none;outline:2px solid rgba(60,192,173,.7);outline-offset:3px}
+  html{scroll-behavior:auto}
+}
