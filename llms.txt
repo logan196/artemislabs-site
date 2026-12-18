@@ -1,0 +1,37 @@
+# Artemis BioLabs
+
+> Artemis BioLabs is an embedded computational biology and bioinformatics team founded by Caltech scientists Logan Beharry (Co-founder & CEO) and Bella Germano (Co-founder & COO). We deliver reproducible spatial transcriptomics, single-cell, sequencing, imaging, and biostatistics analyses — complete with code, publication-grade figures, A4 reports, and zero-install interactive browser portals — for academic research labs, core facilities, and biotechnology teams.
+
+## Core Services
+
+- [Services Overview](https://artemislabs.bio/services/): Full breakdown of all eight computational biology cores, deliverables, statistical standards, and scoping options.
+- **Single-cell RNA-seq & iPSC benchmarking**: QC, ambient RNA/doublet handling, batch integration, cell-state annotation, donor-level pseudobulk differential expression, ligand-receptor inference, and developmental/lineage benchmarking.
+- **Spatial transcriptomics**: End-to-end analysis of 10x Visium, Visium HD, 10x Xenium, MERFISH, seqFISH+, and multiplex imaging (IMC/CODEX), including cell segmentation checks, spatial niche calling, neighborhood enrichment, and interactive Vitessce/web portals.
+- **CUT&Tag, ATAC-seq & chromatin**: Peak calling, genomic tracks, differential binding, and transcription-factor footprinting.
+- **Long-read sequencing**: Oxford Nanopore and PacBio isoform quantification, structural variant calling, and methylation profiling.
+- **Radiomics & biomedical imaging**: Quantitative segmentation, feature extraction, and outcome modeling.
+- **Calcium imaging**: Automated wave detection and quantitative trace scoring without hand annotation.
+- **Clinical data & biostatistics**: Cohort modeling, survival analysis, mixed-effects donor/patient-level statistics, and power analysis.
+- **Custom scientific apps & pipelines**: DNA Studio (SnapGene/GenBank plasmid viewers), automated GEO submission preparation, and bespoke web portals.
+- **Additional assays**: Bulk RNA-seq, variant calling, proteomics, metabolomics, flow/mass cytometry, and microbiome analysis.
+
+## Statistical & Delivery Standards
+
+- **Biological replicate unit first**: Differential expression and spatial comparisons are modeled at the donor, patient, or animal level rather than inflated cell/spot pseudoreplicates.
+- **Full reproducibility**: Every project ships with runnable Python/R code, pinned software versions, SHA-256 input checksums, publication figures (300 DPI PNG + vector PDF/SVG), an A4 written report, and an interactive browser explorer.
+- **Research use only**: Analyses support preclinical discovery, translational biomarker work, and manuscript/grant preparation.
+
+## Live Public Portals & Demos
+
+- [Artemis BioLabs Homepage](https://artemislabs.bio/): Platform overview, live morphing spatial-to-UMAP demo, and team background.
+- [Human Skin 10x Xenium Explorer (Gudjonsson Lab public data)](https://huggingface.co/spaces/logan-9726/artemis-gudjonsson-skin-xenium): 19,383-cell interactive Vitessce spatial workbench with linked lasso selection.
+- [Mouse Brain Aging & LPS MERFISH Portal (Allen et al., Cell 2023)](https://logan-9726-artemis-dulac-brain-merfish.static.hf.space/): 724,852 cells across 20 mice on a 374-gene panel modeled per mouse.
+- [Interactive seqFISH+ Spatial Portal](https://artemislabs.bio/live/seqfish/portal.html): Browser-based multi-plane spatial transcriptomics explorer.
+- [Artemis Workbench Demo](https://artemislabs.bio/live/workbench/): Linked UMAP and spatial coordinate workbench.
+
+## Leadership & Contact
+
+- **Logan Beharry** — Co-founder & CEO (`logan@artemislabs.bio`), Caltech (Shapiro and Zernicka-Goetz labs), previously A2 Biotherapeutics (CAR-T process development) and Pfizer Medical Affairs.
+- **Bella Germano** — Co-founder & COO (`bella@artemislabs.bio`), Caltech, Johns Hopkins (regenerative & stem cell technologies), Cedars-Sinai research.
+- **Book a 30-minute scoping call**: https://calendar.app.google/Gcn7m6neU3P3ktQA8
+- **Website**: https://artemislabs.bio/

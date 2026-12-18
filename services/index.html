@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Services · Artemis BioLabs — Computational Biology &amp; Spatial Transcriptomics Core</title>
+  <meta name="description" content="Embedded computational biology services for academic labs and biotech teams: spatial transcriptomics (Visium, Xenium, MERFISH), single-cell RNA-seq, CUT&amp;Tag, long-read sequencing, imaging, biostatistics, and reproducible interactive portals." />
+  <link rel="canonical" href="https://artemislabs.bio/services/" />
+  <meta name="robots" content="index, follow" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Artemis BioLabs" />
+  <meta property="og:title" content="Services · Artemis BioLabs — Computational Biology Core" />
+  <meta property="og:description" content="Eight computational biology cores for academic labs and biotech teams. Code-backed spatial transcriptomics, single-cell RNA-seq, multi-omics, publication figures, and interactive browser portals." />
+  <meta property="og:url" content="https://artemislabs.bio/services/" />
+  <meta property="og:image" content="https://artemislabs.bio/artemis-social-card-v3.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Services · Artemis BioLabs" />
+  <meta name="twitter:description" content="Reproducible spatial transcriptomics, single-cell RNA-seq, multi-omics, and biostatistics with code, A4 reports, and zero-install browser portals." />
+  <meta name="twitter:image" content="https://artemislabs.bio/artemis-social-card-v3.png" />
+
+  <link rel="icon" href="/favicon.ico" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://artemislabs.bio/#organization",
+        "name": "Artemis BioLabs",
+        "url": "https://artemislabs.bio/",
+        "logo": "https://artemislabs.bio/artemis_lockup.svg",
+        "description": "Embedded computational biology and bioinformatics team delivering reproducible spatial transcriptomics, single-cell RNA-seq, multi-omics, imaging, and biostatistics for research labs and biotechnology companies.",
+        "email": "logan@artemislabs.bio",
+        "founder": [
+          {
+            "@type": "Person",
+            "name": "Logan Beharry",
+            "jobTitle": "Co-founder & CEO",
+            "email": "logan@artemislabs.bio"
+          },
+          {
+            "@type": "Person",
+            "name": "Bella Germano",
+            "jobTitle": "Co-founder & COO",
+            "email": "bella@artemislabs.bio"
+          }
+        ],
+        "sameAs": [
+          "https://artemislabs.bio/llms.txt",
+          "https://huggingface.co/spaces/logan-9726/artemis-gudjonsson-skin-xenium"
+        ]
+      },
+      {
+        "@type": "ProfessionalService",
+        "@id": "https://artemislabs.bio/services/#service",
+        "name": "Artemis BioLabs Computational Biology Services",
+        "provider": { "@id": "https://artemislabs.bio/#organization" },
+        "url": "https://artemislabs.bio/services/",
+        "serviceType": [
+          "Spatial Transcriptomics Analysis",
+          "Single-Cell RNA-seq Analysis",
+          "Bioinformatics Consulting",
+          "Multi-Omics Data Reanalysis",
+          "Biostatistics and Clinical Cohort Modeling",
+          "CUT&Tag and Chromatin Profiling",
+          "Long-Read Sequencing Analysis",
+          "Biomedical Imaging and Radiomics"
+        ],
+        "areaServed": "Worldwide",
+        "audience": {
+          "@type": "Audience",
+          "audienceType": "Academic Biology Labs, Core Facilities, Biotechnology and Pharmaceutical R&D Teams"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://artemislabs.bio/services/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What does every Artemis BioLabs analysis deliverable include?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Every project ships with runnable Python or R code, pinned environment specifications, SHA-256 input checksums, publication-grade 300 DPI PNG and vector PDF/SVG figures, an A4 written methods and results report, and a zero-install interactive browser portal for exploring your cells, tissue coordinates, and markers."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does Artemis BioLabs handle biological replicates and pseudoreplication?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "All group comparisons, differential expression tests, and spatial neighborhood shifts are evaluated at the true biological replicate unit — donor, patient, or animal — using pseudobulk or mixed-effects models rather than cell-level or spot-level pseudoreplicates."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which spatial transcriptomics and single-cell platforms do you support?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We support 10x Genomics Visium, Visium HD, 10x Xenium, Vizgen MERFISH, seqFISH+, IMC/CODEX multiplex imaging, and standard 10x Chromium or plate-based single-cell and single-nucleus RNA-seq, as well as bulk RNA-seq, CUT&Tag, ATAC-seq, long-read sequencing, proteomics, and metabolomics."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How can a lab or biotech team start working with Artemis BioLabs?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Teams can book a 30-minute scoping call at https://calendar.app.google/Gcn7m6neU3P3ktQA8 or email logan@artemislabs.bio. We typically start with a scoped single-dataset reanalysis pilot before moving to project-based or embedded whole-lab support."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #0e0e10;
+      --surface: #141416;
+      --card: #18181b;
+      --card-hover: #202024;
+      --border: #27272a;
+      --border-strong: #3f3f46;
+      --text: #f4f4f5;
+      --muted: #a1a1aa;
+      --dim: #71717a;
+      --accent: #2bb5a0;
+      --accent-deep: #0b4f5c;
+      --accent-soft: rgba(43, 181, 160, 0.12);
+    }
+    * { box-sizing: border-box; }
+    html { background: var(--bg); color: var(--text); scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
+
+    /* Header */
+    header {
+      position: sticky; top: 0; z-index: 40;
+      background: rgba(14, 14, 16, 0.88);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav {
+      display: flex; align-items: center; justify-content: space-between;
+      height: 68px; gap: 16px;
+    }
+    .brand { display: inline-flex; align-items: center; gap: 10px; color: var(--text); font-weight: 600; letter-spacing: 0.04em; font-size: 14px; text-transform: uppercase; }
+    .brand:hover { text-decoration: none; }
+    .brand img { height: 26px; width: auto; display: block; }
+    .nav-links { display: flex; align-items: center; gap: 22px; font-size: 14px; }
+    .nav-links a { color: var(--muted); }
+    .nav-links a:hover, .nav-links a.active { color: var(--text); text-decoration: none; }
+    .nav-links a.btn-primary, .nav-links a.btn-primary:hover { color: #06181a; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 10px 18px; border-radius: 8px; font-size: 14px; font-weight: 600;
+      transition: background 150ms ease, border-color 150ms ease, transform 150ms ease;
+      cursor: pointer; white-space: nowrap;
+    }
+    .btn-primary { background: var(--accent); color: #06181a; border: 1px solid var(--accent); }
+    .btn-primary:hover { background: #36c9b3; text-decoration: none; }
+    .btn-ghost { background: transparent; color: var(--text); border: 1px solid var(--border-strong); }
+    .btn-ghost:hover { background: var(--card-hover); text-decoration: none; }
+
+    /* Hero */
+    .hero { padding: 72px 0 56px; border-bottom: 1px solid var(--border); }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-family: "JetBrains Mono", monospace; font-size: 12px; letter-spacing: 0.08em;
+      text-transform: uppercase; color: var(--accent);
+      background: var(--accent-soft); border: 1px solid rgba(43, 181, 160, 0.28);
+      padding: 5px 11px; border-radius: 999px; margin-bottom: 20px;
+    }
+    h1 {
+      font-family: "Source Serif 4", Georgia, serif;
+      font-size: clamp(34px, 5vw, 54px); font-weight: 600; line-height: 1.08;
+      letter-spacing: -0.02em; margin: 0 0 20px; max-width: 820px;
+    }
+    .lead {
+      font-size: 18px; color: var(--muted); max-width: 720px; margin: 0 0 32px; line-height: 1.65;
+    }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+    .proof-strip {
+      display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px;
+      margin-top: 44px; padding-top: 28px; border-top: 1px solid var(--border);
+    }
+    .proof-item .k { font-family: "JetBrains Mono", monospace; font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--dim); margin-bottom: 4px; }
+    .proof-item .v { font-size: 15px; font-weight: 600; color: var(--text); }
+
+    /* Sections */
+    section { padding: 64px 0; border-bottom: 1px solid var(--border); }
+    .sec-label {
+      font-family: "JetBrains Mono", monospace; font-size: 12px; letter-spacing: 0.1em;
+      text-transform: uppercase; color: var(--accent); margin-bottom: 10px;
+    }
+    h2 {
+      font-family: "Source Serif 4", Georgia, serif;
+      font-size: clamp(26px, 3.4vw, 36px); font-weight: 600; line-height: 1.18;
+      letter-spacing: -0.015em; margin: 0 0 12px;
+    }
+    .sec-sub { color: var(--muted); max-width: 700px; margin: 0 0 36px; font-size: 16px; }
+
+    /* 8-core grid */
+    .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+    .card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+      padding: 24px; transition: border-color 150ms ease, background 150ms ease;
+    }
+    .card:hover { border-color: var(--border-strong); background: var(--card-hover); }
+    .card-num { font-family: "JetBrains Mono", monospace; font-size: 11px; color: var(--dim); letter-spacing: 0.08em; margin-bottom: 8px; }
+    .card h3 { font-size: 18px; font-weight: 600; margin: 0 0 8px; color: var(--text); }
+    .card p { font-size: 14.5px; color: var(--muted); margin: 0 0 14px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 6px; }
+    .tag {
+      font-family: "JetBrains Mono", monospace; font-size: 11.5px; color: var(--muted);
+      background: var(--surface); border: 1px solid var(--border);
+      padding: 3px 8px; border-radius: 6px;
+    }
+
+    /* Additional assays bar */
+    .more-bar {
+      margin-top: 20px; padding: 16px 20px; border-radius: 10px;
+      background: var(--surface); border: 1px solid var(--border);
+      font-size: 14px; color: var(--muted);
+    }
+    .more-bar strong { color: var(--text); }
+
+    /* Deliverables list */
+    .deliv-list { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+    .deliv-list li {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 18px 20px;
+    }
+    .deliv-list strong { display: block; font-size: 15px; color: var(--text); margin-bottom: 4px; }
+    .deliv-list span { font-size: 14px; color: var(--muted); }
+
+    /* Portals */
+    .portal-card { display: flex; flex-direction: column; justify-content: space-between; }
+    .portal-meta { font-family: "JetBrains Mono", monospace; font-size: 11.5px; color: var(--accent); margin-bottom: 8px; text-transform: uppercase; letter-spacing: 0.06em; }
+    .portal-link { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; font-size: 14px; margin-top: 6px; }
+
+    /* FAQ */
+    .faq-list { display: grid; gap: 14px; max-width: 860px; }
+    .faq-item { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 20px 22px; }
+    .faq-item h3 { font-size: 16px; font-weight: 600; margin: 0 0 8px; color: var(--text); }
+    .faq-item p { font-size: 14.5px; color: var(--muted); margin: 0; }
+
+    /* Footer */
+    footer { padding: 44px 0 56px; color: var(--dim); font-size: 13.5px; }
+    .foot-grid { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 18px; }
+    .foot-links { display: flex; flex-wrap: wrap; gap: 18px; }
+    .foot-links a { color: var(--muted); }
+
+    @media (max-width: 820px) {
+      .grid-2, .grid-3, .deliv-list, .proof-strip { grid-template-columns: 1fr; }
+      .nav-links a.hide-sm { display: none; }
+      .brand { font-size: 12.5px; white-space: nowrap; }
+      .nav .btn-primary { padding: 8px 12px; font-size: 12.5px; }
+      .hero { padding: 48px 0 40px; }
+      section { padding: 48px 0; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="/">
+        <img src="/artemis_mark.svg" alt="Artemis BioLabs mark" />
+        <span>Artemis BioLabs</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a class="hide-sm" href="/">Home</a>
+        <a class="active hide-sm" href="/services/">Services</a>
+        <a class="hide-sm" href="#deliverables">Deliverables</a>
+        <a class="hide-sm" href="#portals">Live Portals</a>
+        <a class="hide-sm" href="#faq">FAQ</a>
+        <a class="btn btn-primary" href="https://calendar.app.google/Gcn7m6neU3P3ktQA8" target="_blank" rel="noopener noreferrer">Book a scoping call</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <div class="eyebrow">Computational Biology Core · Research Use Only</div>
+        <h1>Every core service your lab needs. Reproducible code, figures, and live portals.</h1>
+        <p class="lead">
+          Artemis BioLabs embeds directly with academic labs, core facilities, and lean biotech R&amp;D teams to turn raw spatial, single-cell, sequencing, imaging, and cohort data into decision-ready biology — modeled at the true biological replicate unit with zero black-box hand-waving.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://calendar.app.google/Gcn7m6neU3P3ktQA8" target="_blank" rel="noopener noreferrer">Book a 30-min scoping call</a>
+          <a class="btn btn-ghost" href="mailto:logan@artemislabs.bio?subject=Artemis%20BioLabs%20%E2%80%94%20Analysis%20Inquiry">Email logan@artemislabs.bio</a>
+          <a class="btn btn-ghost" href="/llms.txt">Read llms.txt</a>
+        </div>
+
+        <div class="proof-strip">
+          <div class="proof-item">
+            <div class="k">Statistical unit</div>
+            <div class="v">Donor, patient &amp; animal level</div>
+          </div>
+          <div class="proof-item">
+            <div class="k">Code &amp; provenance</div>
+            <div class="v">Runnable Python/R + SHA-256</div>
+          </div>
+          <div class="proof-item">
+            <div class="k">Interactive output</div>
+            <div class="v">Zero-install browser portal</div>
+          </div>
+          <div class="proof-item">
+            <div class="k">Founding team</div>
+            <div class="v">Caltech · Cedars-Sinai · Pharma</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="cores">
+      <div class="wrap">
+        <div class="sec-label">01 · Eight Computational Biology Cores</div>
+        <h2>Scoped to your assay, question, and next experiment.</h2>
+        <p class="sec-sub">
+          From raw FASTQ or spatial segmentation files to publication-ready figures, reviewer-proof statistics, and interactive data explorers.
+        </p>
+
+        <div class="grid-2">
+          <article class="card">
+            <div class="card-num">CORE 01</div>
+            <h3>Single-Cell &amp; Single-Nucleus RNA-seq</h3>
+            <p>End-to-end QC, ambient RNA and doublet removal, multi-batch integration, cell-state annotation, iPSC maturation benchmarking, donor-level pseudobulk DE, and ligand-receptor interaction testing.</p>
+            <div class="tags">
+              <span class="tag">10x Chromium</span>
+              <span class="tag">Scanpy / AnnData</span>
+              <span class="tag">Pseudobulk DE</span>
+              <span class="tag">LIANA+ / NicheNet</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-num">CORE 02</div>
+            <h3>Spatial Transcriptomics &amp; Multiplex Imaging</h3>
+            <p>Every cell mapped on tissue: segmentation auditing, spatial domain and niche calling, cell-cell neighborhood enrichment, cross-platform validation, and linked tissue-to-UMAP web portals.</p>
+            <div class="tags">
+              <span class="tag">10x Visium &amp; HD</span>
+              <span class="tag">10x Xenium</span>
+              <span class="tag">MERFISH / seqFISH+</span>
+              <span class="tag">IMC / CODEX</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-num">CORE 03</div>
+            <h3>CUT&amp;Tag, ATAC-seq &amp; Chromatin Profiling</h3>
+            <p>Alignment, blacklist and fragment-size QC, consensus peak calling, normalized genomic browser tracks, differential binding, motif enrichment, and TF regulatory network inference.</p>
+            <div class="tags">
+              <span class="tag">CUT&amp;Tag / CUT&amp;RUN</span>
+              <span class="tag">ATAC-seq</span>
+              <span class="tag">DiffBind / DESeq2</span>
+              <span class="tag">TF Activity</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-num">CORE 04</div>
+            <h3>Long-Read Sequencing</h3>
+            <p>Full-length isoform discovery and quantification, structural variant calling, phased haplotype analysis, and native 5mC/5hmC methylation profiling on Nanopore and PacBio datasets.</p>
+            <div class="tags">
+              <span class="tag">Oxford Nanopore</span>
+              <span class="tag">PacBio HiFi</span>
+              <span class="tag">Isoforms &amp; SVs</span>
+              <span class="tag">Methylation</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-num">CORE 05</div>
+            <h3>Radiomics &amp; Biomedical Imaging</h3>
+            <p>Reproducible tissue and lesion segmentation, quantitative morphology and texture feature extraction, batch harmonization, and leak-free cross-validated outcome models.</p>
+            <div class="tags">
+              <span class="tag">Histology / H&amp;E</span>
+              <span class="tag">Segmentation</span>
+              <span class="tag">Feature Extraction</span>
+              <span class="tag">Outcome Models</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-num">CORE 06</div>
+            <h3>Calcium Imaging &amp; Functional Traces</h3>
+            <p>Automated cell ROI registration, baseline drift correction, wave and spike event detection, and quantitative synchrony metrics without manual hand-scoring.</p>
+            <div class="tags">
+              <span class="tag">Trace Extraction</span>
+              <span class="tag">Wave Detection</span>
+              <span class="tag">Synchrony Metrics</span>
+              <span class="tag">Batch QC</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-num">CORE 07</div>
+            <h3>Clinical Data &amp; Biostatistics</h3>
+            <p>Translational cohort integration, mixed-effects donor/patient modeling, survival and time-to-event analysis, biomarker stratification, and prospective power calculations.</p>
+            <div class="tags">
+              <span class="tag">Mixed-Effects Models</span>
+              <span class="tag">Survival / Cox</span>
+              <span class="tag">Biomarker Panels</span>
+              <span class="tag">Power Analysis</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-num">CORE 08</div>
+            <h3>Custom Scientific Apps &amp; Lab Automation</h3>
+            <p>Interactive plasmid map and sequence browsers (DNA Studio for SnapGene and GenBank files), automated GEO/SRA submission packaging, and reusable pipelines for recurring lab assays.</p>
+            <div class="tags">
+              <span class="tag">DNA Studio</span>
+              <span class="tag">GEO Submission</span>
+              <span class="tag">Vitessce Portals</span>
+              <span class="tag">Workflow Automation</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="more-bar">
+          <strong>Also supported:</strong> Bulk RNA-seq, somatic and germline variant calling, mass-spectrometry proteomics, metabolomics, flow and mass cytometry, and shotgun/16S microbiome profiling.
+        </div>
+      </div>
+    </section>
+
+    <section id="deliverables">
+      <div class="wrap">
+        <div class="sec-label">02 · Deliverables &amp; Rigor</div>
+        <h2>Built to survive peer review, partner diligence, and handoff.</h2>
+        <p class="sec-sub">
+          You own the outputs, code, and figures outright. Every claim is tied to exact file checksums, exact sample counts, and transparent negative or contrary controls.
+        </p>
+
+        <ul class="deliv-list">
+          <li>
+            <strong>Runnable Code &amp; Pinned Environment</strong>
+            <span>Clean Python and/or R scripts with locked package versions and SHA-256 input checksums so any team member or reviewer can rerun every figure from scratch.</span>
+          </li>
+          <li>
+            <strong>Donor- &amp; Animal-Level Statistics</strong>
+            <span>Group effects tested across independent biological replicates (pseudobulk, mixed models, and leave-one-donor-out checks) alongside explicit power and limitation notes.</span>
+          </li>
+          <li>
+            <strong>Publication-Grade A4 Report &amp; Vector Figures</strong>
+            <span>Structured executive abstract, full methods, 300 DPI PNG and vector PDF/SVG panels using colorblind-safe palettes ready for manuscripts, grants, and board decks.</span>
+          </li>
+          <li>
+            <strong>Zero-Install Interactive Browser Portal</strong>
+            <span>Linked spatial tissue coordinates, UMAP embeddings, heatmaps, and marker tables your entire wet-lab team can inspect in Chrome or Safari without installing Python or R.</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="portals">
+      <div class="wrap">
+        <div class="sec-label">03 · Public Reanalyses &amp; Live Portals</div>
+        <h2>Inspect live analyses straight in your browser.</h2>
+        <p class="sec-sub">
+          Independent reanalyses of public datasets built end to end by Artemis BioLabs (research use only).
+        </p>
+
+        <div class="grid-3">
+          <article class="card portal-card">
+            <div>
+              <div class="portal-meta">10x Xenium · Human Skin</div>
+              <h3>Gudjonsson Lab Spatial Explorer</h3>
+              <p>19,383 single cells from human morbilliform drug eruption profiled on 10x Xenium. Lasso any tissue region to link spatial coordinates, UMAP, heatmap, and marker genes.</p>
+            </div>
+            <a class="portal-link" href="https://huggingface.co/spaces/logan-9726/artemis-gudjonsson-skin-xenium" target="_blank" rel="noopener noreferrer">Open Xenium portal →</a>
+          </article>
+
+          <article class="card portal-card">
+            <div>
+              <div class="portal-meta">MERFISH · Mouse Brain Aging</div>
+              <h3>Aging &amp; LPS Glial Reanalysis</h3>
+              <p>724,852 cells across 20 mice on a 374-gene panel (Allen et al., Cell 2023), modeled strictly per mouse replicate with spatial viewer, clustered heatmaps, and gene explorer.</p>
+            </div>
+            <a class="portal-link" href="https://logan-9726-artemis-dulac-brain-merfish.static.hf.space/" target="_blank" rel="noopener noreferrer">Open MERFISH portal →</a>
+          </article>
+
+          <article class="card portal-card">
+            <div>
+              <div class="portal-meta">seqFISH+ · Multi-Plane Cortex</div>
+              <h3>Interactive seqFISH+ Spatial Viewer</h3>
+              <p>Browser-native spatial transcriptomics viewer linking tissue fields, optical planes, and cell-state expression without server installation.</p>
+            </div>
+            <a class="portal-link" href="/live/seqfish/portal.html">Open seqFISH+ portal →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="engagement">
+      <div class="wrap">
+        <div class="sec-label">04 · How Teams Work With Us</div>
+        <h2>Start with one concrete dataset, not a six-month contract.</h2>
+        <p class="sec-sub">
+          Whether you are preparing a manuscript revision, evaluating a translational biomarker for a Phase 1/2 program, or clearing a core-facility backlog.
+        </p>
+
+        <div class="grid-3">
+          <article class="card">
+            <div class="card-num">OPTION A</div>
+            <h3>Single-Dataset Reanalysis Pilot</h3>
+            <p>Scope one specific question on a public or internal dataset. Fast turnaround with verified statistics, publication figures, runnable code, and an interactive portal.</p>
+          </article>
+          <article class="card">
+            <div class="card-num">OPTION B</div>
+            <h3>Project &amp; Manuscript Core</h3>
+            <p>End-to-end analysis for a grant submission, major paper revision, or preclinical milestone — including reviewer response analyses and GEO/SRA data deposition.</p>
+          </article>
+          <article class="card">
+            <div class="card-num">OPTION C</div>
+            <h3>Embedded Biotech &amp; Lab Support</h3>
+            <p>Ongoing computational biology partnership with a dedicated team, recurring pipeline automation, custom portals, and rapid turnaround across active programs.</p>
+          </article>
+        </div>
+
+        <div class="cta-row" style="margin-top: 32px;">
+          <a class="btn btn-primary" href="https://calendar.app.google/Gcn7m6neU3P3ktQA8" target="_blank" rel="noopener noreferrer">Book a 30-min scoping call</a>
+          <a class="btn btn-ghost" href="mailto:logan@artemislabs.bio">logan@artemislabs.bio</a>
+          <a class="btn btn-ghost" href="mailto:bella@artemislabs.bio">bella@artemislabs.bio</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="wrap">
+        <div class="sec-label">05 · Frequently Asked Questions</div>
+        <h2>Key details before we start.</h2>
+        <div class="faq-list" style="margin-top: 24px;">
+          <div class="faq-item">
+            <h3>What does every Artemis BioLabs deliverable include?</h3>
+            <p>Runnable Python or R code, pinned package versions, SHA-256 checksums for input files, 300 DPI PNG and vector PDF/SVG figures, an A4 written methods and results report, and a zero-install interactive browser portal.</p>
+          </div>
+          <div class="faq-item">
+            <h3>How do you avoid pseudoreplication in single-cell and spatial studies?</h3>
+            <p>We treat donors, patients, or animals — not individual cells or Visium spots — as the independent statistical unit using pseudobulk aggregation, mixed-effects models, and leave-one-donor-out sensitivity checks.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Can you work with both academic labs and lean biotech companies?</h3>
+            <p>Yes. We support academic PIs preparing manuscripts, revisions, and NIH/ARPA-H grants as well as seed-to-clinical biotech teams needing fast translational biomarker and multi-omics analysis without hiring a full internal department.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Are these analyses for clinical diagnosis?</h3>
+            <p>No. All Artemis BioLabs software, portals, and analyses are strictly for research use only and preclinical or translational discovery.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot-grid">
+      <div>© 2026 Artemis BioLabs · Founded by Logan Beharry &amp; Bella Germano · Research use only.</div>
+      <div class="foot-links">
+        <a href="/">Home</a>
+        <a href="/services/">Services</a>
+        <a href="/llms.txt">llms.txt</a>
+        <a href="/sitemap.xml">sitemap.xml</a>
+        <a href="mailto:logan@artemislabs.bio">logan@artemislabs.bio</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
