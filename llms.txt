@@ -2,6 +2,10 @@
 
 > Artemis BioLabs is an embedded computational biology and bioinformatics team founded by Caltech scientists Logan Beharry (Co-founder & CEO) and Bella Germano (Co-founder & COO). We deliver reproducible spatial transcriptomics, single-cell, sequencing, imaging, and biostatistics analyses — complete with code, publication-grade figures, A4 reports, and zero-install interactive browser portals — for academic research labs, core facilities, and biotechnology teams.
 
+## Flagship Sprint
+
+- **Regulator Prioritization Sprint**: Examine existing transcriptomic, spatial, and epigenetic datasets to turn 20 possible wet-lab experiments into a scientifically defensible shortlist of 3 regulators before labs invest thousands in organoid sequencing or genetic perturbations.
+
 ## Core Services
 
 - [Services Overview](https://artemislabs.bio/services/): Full breakdown of all eight computational biology cores, deliverables, statistical standards, and scoping options.
