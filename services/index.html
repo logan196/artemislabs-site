@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Services · Artemis BioLabs — Computational Biology &amp; Spatial Transcriptomics Core</title>
-  <meta name="description" content="Embedded computational biology services for academic labs and biotech teams: spatial transcriptomics (Visium, Xenium, MERFISH), single-cell RNA-seq, CUT&amp;Tag, long-read sequencing, imaging, biostatistics, and reproducible interactive portals." />
+  <meta name="description" content="Embedded computational biology services for academic labs and biotech teams: spatial transcriptomics (Visium, Xenium, MERFISH), single-cell RNA-seq, CUT&amp;Tag, Hi-C/3C/4C 3D chromatin conformation, metabolomics, long-read sequencing, imaging, biostatistics, and reproducible interactive portals." />
   <link rel="canonical" href="https://artemislabs.bio/services/" />
   <meta name="robots" content="index, follow" />
 
@@ -69,7 +69,8 @@
           "Bioinformatics Consulting",
           "Multi-Omics Data Reanalysis",
           "Biostatistics and Clinical Cohort Modeling",
-          "CUT&Tag and Chromatin Profiling",
+          "CUT&Tag, Hi-C, 3C, 4C and 3D Chromatin Profiling",
+          "Metabolomics and Multi-Omics Analysis",
           "Long-Read Sequencing Analysis",
           "Biomedical Imaging and Radiomics"
         ],
@@ -104,7 +105,7 @@
             "name": "Which spatial transcriptomics and single-cell platforms do you support?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We support 10x Genomics Visium, Visium HD, 10x Xenium, Vizgen MERFISH, seqFISH+, IMC/CODEX multiplex imaging, and standard 10x Chromium or plate-based single-cell and single-nucleus RNA-seq, as well as bulk RNA-seq, CUT&Tag, ATAC-seq, long-read sequencing, proteomics, and metabolomics."
+              "text": "We support 10x Genomics Visium, Visium HD, 10x Xenium, Vizgen MERFISH, seqFISH+, IMC/CODEX multiplex imaging, and standard 10x Chromium or plate-based single-cell and single-nucleus RNA-seq, as well as bulk RNA-seq, CUT&Tag, ATAC-seq, Hi-C, 3C, 4C chromatin conformation capture, long-read sequencing, proteomics, and untargeted/targeted metabolomics."
             }
           },
           {
@@ -333,7 +334,7 @@
 
     <section id="cores">
       <div class="wrap">
-        <div class="sec-label">01 · Eight Computational Biology Cores</div>
+        <div class="sec-label">01 · Core Computational Biology Services</div>
         <h2>Scoped to your assay, question, and next experiment.</h2>
         <p class="sec-sub">
           From raw FASTQ or spatial segmentation files to publication-ready figures, reviewer-proof statistics, and interactive data explorers.
@@ -366,12 +367,12 @@
 
           <article class="card">
             <div class="card-num">CORE 03</div>
-            <h3>CUT&amp;Tag, ATAC-seq &amp; Chromatin Profiling</h3>
-            <p>Alignment, blacklist and fragment-size QC, consensus peak calling, normalized genomic browser tracks, differential binding, motif enrichment, and TF regulatory network inference.</p>
+            <h3>CUT&amp;Tag, ATAC-seq &amp; 3D Chromatin (Hi-C / 3C / 4C)</h3>
+            <p>Peak calling, differential binding, and TF footprinting alongside 3D chromosome conformation capture (Hi-C, 3C, 4C-seq): contact matrices, A/B compartments, TAD boundaries, enhancer-promoter loops, and differential interaction testing.</p>
             <div class="tags">
-              <span class="tag">CUT&amp;Tag / CUT&amp;RUN</span>
-              <span class="tag">ATAC-seq</span>
-              <span class="tag">DiffBind / DESeq2</span>
+              <span class="tag">Hi-C / 3C / 4C</span>
+              <span class="tag">TADs &amp; Loops</span>
+              <span class="tag">CUT&amp;Tag / ATAC-seq</span>
               <span class="tag">TF Activity</span>
             </div>
           </article>
@@ -435,10 +436,22 @@
               <span class="tag">Workflow Automation</span>
             </div>
           </article>
+
+          <article class="card" style="grid-column: 1 / -1;">
+            <div class="card-num">CORE 09</div>
+            <h3>Metabolomics &amp; Lipidomics</h3>
+            <p>Untargeted and targeted LC-MS/GC-MS preprocessing, batch and drift normalization, peak annotation, donor- or animal-level differential abundance, pathway and flux enrichment, and joint multi-omics integration with RNA-seq, spatial, or proteomics cohorts.</p>
+            <div class="tags">
+              <span class="tag">LC-MS / GC-MS</span>
+              <span class="tag">Untargeted &amp; Targeted</span>
+              <span class="tag">Lipidomics</span>
+              <span class="tag">Pathway &amp; Multi-Omics</span>
+            </div>
+          </article>
         </div>
 
         <div class="more-bar">
-          <strong>Also supported:</strong> Bulk RNA-seq, somatic and germline variant calling, mass-spectrometry proteomics, metabolomics, flow and mass cytometry, and shotgun/16S microbiome profiling.
+          <strong>Also supported:</strong> Bulk RNA-seq, somatic and germline variant calling, mass-spectrometry proteomics, flow and mass cytometry, and shotgun/16S microbiome profiling.
         </div>
       </div>
     </section>

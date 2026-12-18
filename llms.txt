@@ -7,13 +7,14 @@
 - [Services Overview](https://artemislabs.bio/services/): Full breakdown of all eight computational biology cores, deliverables, statistical standards, and scoping options.
 - **Single-cell RNA-seq & iPSC benchmarking**: QC, ambient RNA/doublet handling, batch integration, cell-state annotation, donor-level pseudobulk differential expression, ligand-receptor inference, and developmental/lineage benchmarking.
 - **Spatial transcriptomics**: End-to-end analysis of 10x Visium, Visium HD, 10x Xenium, MERFISH, seqFISH+, and multiplex imaging (IMC/CODEX), including cell segmentation checks, spatial niche calling, neighborhood enrichment, and interactive Vitessce/web portals.
-- **CUT&Tag, ATAC-seq & chromatin**: Peak calling, genomic tracks, differential binding, and transcription-factor footprinting.
+- **CUT&Tag, ATAC-seq & 3D chromatin (Hi-C, 3C, 4C)**: Peak calling, genomic tracks, differential binding, TF footprinting, and 3D genome conformation capture (Hi-C, 3C, 4C-seq contact matrices, A/B compartments, TADs, and enhancer-promoter loops).
 - **Long-read sequencing**: Oxford Nanopore and PacBio isoform quantification, structural variant calling, and methylation profiling.
 - **Radiomics & biomedical imaging**: Quantitative segmentation, feature extraction, and outcome modeling.
 - **Calcium imaging**: Automated wave detection and quantitative trace scoring without hand annotation.
 - **Clinical data & biostatistics**: Cohort modeling, survival analysis, mixed-effects donor/patient-level statistics, and power analysis.
 - **Custom scientific apps & pipelines**: DNA Studio (SnapGene/GenBank plasmid viewers), automated GEO submission preparation, and bespoke web portals.
-- **Additional assays**: Bulk RNA-seq, variant calling, proteomics, metabolomics, flow/mass cytometry, and microbiome analysis.
+- **Metabolomics & lipidomics**: Untargeted and targeted LC-MS/GC-MS normalization, differential abundance at the biological replicate unit, pathway enrichment, and multi-omics integration with transcriptomics or spatial data.
+- **Additional assays**: Bulk RNA-seq, variant calling, proteomics, flow/mass cytometry, and microbiome analysis.
 
 ## Statistical & Delivery Standards
 
