@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Artemis Biolabs x Tsvetkov Lab | Astrocyte Aging G4 & ATAC-seq Walkthrough</title><meta name="description" content="Technical walkthrough portal: accessibility-conditional G4 modeling, donor robustness, motif vulnerability, and DDX5 perturbation integration in aging human astrocytes (PMC13825591)."><meta name="robots" content="noindex,nofollow"><script>(function(){try{var d=document.documentElement,q=new URLSearchParams(location.search),r=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches,seen=sessionStorage.getItem('artemis_tsvetkov_intro');if(r||seen||q.has('skip')){d.classList.add('nointro')}else{d.classList.add('intro-on')}}catch(e){document.documentElement.classList.add('nointro')}})();</script><link rel="icon" href="assets/artemis_mark.svg"><link rel="stylesheet" href="wow.css"><link rel="stylesheet" href="intro_inside.css"><link rel="stylesheet" href="motion.css"><link rel="stylesheet" href="portal.css"><link rel="stylesheet" href="gu.css"><script>document.documentElement.classList.add("ap-js");if(matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("ap-reduced");</script>
+<link rel="canonical" href="https://artemislabs.bio/tsvetkov/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Artemis Biolabs">
+<meta property="og:title" content="Artemis Biolabs x Tsvetkov Lab | Astrocyte Aging G4 &amp; ATAC-seq Walkthrough">
+<meta property="og:description" content="97.2% of closing, G4-gaining astrocyte loci retain G4 gain after per-locus ATAC conditioning across 8 human donors (GSE307272-74), with a 1.5x batch shift and GC-rich TF motif loss (NRF1, SP/KLF, EGR1).">
+<meta property="og:url" content="https://artemislabs.bio/tsvetkov/">
+<meta property="og:image" content="https://artemislabs.bio/tsvetkov/og-preview.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Artemis Biolabs x Tsvetkov Lab interactive walkthrough portal: G4 accumulation in closing astrocyte chromatin across 8 human donors.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Artemis Biolabs x Tsvetkov Lab | Astrocyte Aging G4 &amp; ATAC-seq Walkthrough">
+<meta name="twitter:description" content="97.2% of closing, G4-gaining astrocyte loci survive per-locus ATAC conditioning across 8 human donors, with 1.5x batch shift detection and GC-rich TF motif loss.">
+<meta name="twitter:image" content="https://artemislabs.bio/tsvetkov/og-preview.png">
+</head><body><div id="intro" class="ix" role="dialog" aria-label="Welcome">
+ <button class="skip" id="skip" type="button">Skip intro</button>
+ <div class="ix-stage">
+  <svg class="ix-dodec" viewBox="-17 -18 34 36" aria-hidden="true"><g class="glow"><line class="h" x1="-10.80" y1="10.83" x2="-8.90" y2="2.61" style="animation-delay:0.15s"/><line class="h" x1="-11.48" y1="-7.60" x2="-8.90" y2="2.61" style="animation-delay:0.20s"/><line class="h" x1="-11.48" y1="-7.60" x2="-14.99" y2="-5.70" style="animation-delay:0.25s"/><line class="h" x1="-11.48" y1="-7.60" x2="-1.81" y2="-13.92" style="animation-delay:0.30s"/><line class="h" x1="7.48" y1="10.83" x2="2.38" y2="2.61" style="animation-delay:0.35s"/><line class="h" x1="6.77" y1="-7.60" x2="-1.81" y2="-13.92" style="animation-delay:0.40s"/><line class="h" x1="6.77" y1="-7.60" x2="2.38" y2="2.61" style="animation-delay:0.45s"/><line class="h" x1="6.77" y1="-7.60" x2="14.54" y2="-5.70" style="animation-delay:0.50s"/><line class="h" x1="0.68" y1="-15.90" x2="-1.81" y2="-13.92" style="animation-delay:0.55s"/><line class="h" x1="-8.90" y1="2.61" x2="2.38" y2="2.61" style="animation-delay:0.60s"/><line class="v" x1="11.48" y1="7.60" x2="8.90" y2="-2.61" pathLength="1" style="animation-delay:0.200s"/><line class="v" x1="10.80" y1="-10.83" x2="14.54" y2="-5.70" pathLength="1" style="animation-delay:0.255s"/><line class="v" x1="-6.78" y1="7.60" x2="1.81" y2="13.92" pathLength="1" style="animation-delay:0.310s"/><line class="v" x1="-7.48" y1="-10.83" x2="-2.38" y2="-2.61" pathLength="1" style="animation-delay:0.365s"/><line class="v" x1="-10.80" y1="10.83" x2="-0.68" y2="15.90" pathLength="1" style="animation-delay:0.420s"/><line class="v" x1="7.48" y1="10.83" x2="-0.68" y2="15.90" pathLength="1" style="animation-delay:0.475s"/><line class="v" x1="11.48" y1="7.60" x2="1.81" y2="13.92" pathLength="1" style="animation-delay:0.530s"/><line class="v" x1="10.80" y1="-10.83" x2="8.90" y2="-2.61" pathLength="1" style="animation-delay:0.585s"/><line class="v" x1="1.81" y1="13.92" x2="-0.68" y2="15.90" pathLength="1" style="animation-delay:0.640s"/><line class="v" x1="-6.78" y1="7.60" x2="-14.54" y2="5.70" pathLength="1" style="animation-delay:0.695s"/><line class="v" x1="-7.48" y1="-10.83" x2="0.68" y2="-15.90" pathLength="1" style="animation-delay:0.750s"/><line class="v" x1="-10.80" y1="10.83" x2="-14.54" y2="5.70" pathLength="1" style="animation-delay:0.805s"/><line class="v" x1="15.00" y1="5.70" x2="14.54" y2="-5.70" pathLength="1" style="animation-delay:0.860s"/><line class="v" x1="7.48" y1="10.83" x2="15.00" y2="5.70" pathLength="1" style="animation-delay:0.915s"/><line class="v" x1="10.80" y1="-10.83" x2="0.68" y2="-15.90" pathLength="1" style="animation-delay:0.970s"/><line class="v" x1="11.48" y1="7.60" x2="15.00" y2="5.70" pathLength="1" style="animation-delay:1.025s"/><line class="v" x1="-6.78" y1="7.60" x2="-2.38" y2="-2.61" pathLength="1" style="animation-delay:1.080s"/><line class="v" x1="-2.38" y1="-2.61" x2="8.90" y2="-2.61" pathLength="1" style="animation-delay:1.135s"/><line class="v" x1="-14.54" y1="5.70" x2="-14.99" y2="-5.70" pathLength="1" style="animation-delay:1.190s"/><line class="v" x1="-7.48" y1="-10.83" x2="-14.99" y2="-5.70" pathLength="1" style="animation-delay:1.245s"/></g></svg>
+  <svg class="ix-pts" viewBox="-17 -18 34 36" aria-hidden="true"><circle r="0.55" style="--x:-14.99px;--y:-5.70px;animation-delay:0.85s;fill:#1F6F78"/><circle r="0.55" style="--x:-14.54px;--y:5.70px;animation-delay:0.89s;fill:#A8328E"/><circle r="0.55" style="--x:-11.48px;--y:-7.60px;animation-delay:0.92s;fill:#7FB8BE"/><circle r="0.55" style="--x:-10.80px;--y:10.83px;animation-delay:0.95s;fill:#E69F00"/><circle r="0.55" style="--x:-8.90px;--y:2.61px;animation-delay:0.99s;fill:#3cc0ad"/><circle r="0.55" style="--x:-7.48px;--y:-10.83px;animation-delay:1.02s;fill:#1F6F78"/><circle r="0.55" style="--x:-6.78px;--y:7.60px;animation-delay:1.06s;fill:#A8328E"/><circle r="0.55" style="--x:-2.38px;--y:-2.61px;animation-delay:1.09s;fill:#7FB8BE"/><circle r="0.55" style="--x:-1.81px;--y:-13.92px;animation-delay:1.13s;fill:#E69F00"/><circle r="0.55" style="--x:-0.68px;--y:15.90px;animation-delay:1.17s;fill:#3cc0ad"/><circle r="0.55" style="--x:0.68px;--y:-15.90px;animation-delay:1.20s;fill:#1F6F78"/><circle r="0.55" style="--x:1.81px;--y:13.92px;animation-delay:1.23s;fill:#A8328E"/><circle r="0.55" style="--x:2.38px;--y:2.61px;animation-delay:1.27s;fill:#7FB8BE"/><circle r="0.55" style="--x:6.77px;--y:-7.60px;animation-delay:1.31s;fill:#E69F00"/><circle r="0.55" style="--x:7.48px;--y:10.83px;animation-delay:1.34s;fill:#3cc0ad"/><circle r="0.55" style="--x:8.90px;--y:-2.61px;animation-delay:1.38s;fill:#1F6F78"/><circle r="0.55" style="--x:10.80px;--y:-10.83px;animation-delay:1.41s;fill:#A8328E"/><circle r="0.55" style="--x:11.48px;--y:7.60px;animation-delay:1.45s;fill:#7FB8BE"/><circle r="0.55" style="--x:14.54px;--y:-5.70px;animation-delay:1.48s;fill:#E69F00"/><circle r="0.55" style="--x:15.00px;--y:5.70px;animation-delay:1.52s;fill:#3cc0ad"/></svg>
+  <div class="ix-core" aria-hidden="true"><div class="ix-face"><span class="ix-a"><img src="assets/artemis_lockup.svg" alt=""></span><i class="ix-div"></i><span class="ix-c"><span class="ixtext">Gu Lab</span></span></div></div>
+ </div>
+ <div class="welcome"><div class="w" id="welcome-name">Welcome to the pan-fibrosis portal</div><div class="s">Prepared for Dr. Yunyan Gu by Artemis Biolabs | public-data first pass</div></div>
+ <div class="load"><div class="bar"><i></i></div><div>Preparing your portal <span class="dots"><span></span><span></span><span></span></span></div></div>
+</div>
+<script>
+(function(){
+ const d=document.documentElement, el=document.getElementById('intro');
+ if(!el) return;
+ if(!d.classList.contains('intro-on')){el.remove(); window.dispatchEvent(new Event('introdone')); return;}
+ let done=false;
+ function finish(){ if(done) return; done=true; try{sessionStorage.setItem('artemis_tsvetkov_intro','1')}catch(e){}
+  el.classList.add('out'); d.classList.remove('intro-on'); window.dispatchEvent(new Event('introdone')); setTimeout(function(){el.remove()},800); }
+ document.getElementById('skip').addEventListener('click', finish);
+ document.addEventListener('keydown', function k(e){if(e.key==='Escape'){finish(); document.removeEventListener('keydown',k)}});
+ setTimeout(finish, 4300);
+})();
+</script>
+
+<div id="ap-quote" style="position:fixed;inset:0;z-index:40;display:flex;align-items:center;justify-content:center;background:#0B1F2A;color:#fff;padding:40px;text-align:center">
+  <div style="max-width:720px">
+    <p style="font:italic 22px/1.45 'Source Serif 4',Georgia,serif;margin:0 0 18px">"For a large number of problems there will be some animal of choice, or a few such animals, on which it can be most conveniently studied."</p>
+    <p style="letter-spacing:.14em;text-transform:uppercase;font:650 11px Inter,sans-serif;opacity:.75;margin:0 0 28px">August Krogh | The Progress of Physiology | Science 1929</p>
+    <img src="assets/artemis_lockup.svg" alt="Artemis Biolabs" style="height:36px;filter:brightness(0) invert(1);opacity:.9">
+  </div>
+</div>
+<script>
+(function(){
+  var q=document.getElementById('ap-quote');
+  function hide(){ if(!q) return; q.style.opacity='0'; q.style.transition='opacity .6s'; setTimeout(function(){ q.remove(); },700); }
+  window.addEventListener('introdone', function(){ setTimeout(hide, 2200); });
+  if(document.documentElement.classList.contains('nointro')) setTimeout(hide, 1800);
+})();
+</script>
+<header class="top"><a class="brand" href="#overview"><img src="assets/artemis_mark.svg" alt=""><span>Artemis Biolabs<small>Astrocyte G4 walkthrough</small></span></a><span class="crumb">Tsvetkov Lab (UTHealth Houston) | PMC13825591 reanalysis</span><span class="sp"></span><button class="thbtn" id="thbtn" type="button" aria-label="Theme"><span class="tl">Theme</span></button><a class="btn ghost hide-sm" href="mailto:logan@artemislabs.bio">Email</a><a class="btn" href="https://calendly.com/d/d24k-njq-fcd/artemis-biolabs-reanalysis-pilot-scoping" target="_blank" rel="noopener">Book a call</a></header>
+<nav class="side" aria-label="Sections"><h6>Walkthrough</h6><a href="#overview" data-v="overview" class="on"><span class="ic">01</span>30-second verdict</a><a href="#findings" data-v="findings"><span class="ic">02</span>Findings</a><a href="#explorer" data-v="explorer"><span class="ic">03</span>Explorer</a><a href="#figures" data-v="figures"><span class="ic">04</span>Figure book</a><a href="#methods" data-v="methods"><span class="ic">05</span>What vs what</a><a href="#downloads" data-v="downloads"><span class="ic">06</span>Downloads</a><a href="#faq" data-v="faq"><span class="ic">07</span>FAQ</a><div class="meta">Public GEO data<br>GSE307273 ATAC<br>GSE307274 BG4 G4<br>GSE307272 DDX5 OE<br>Built 17 Dec 2026</div></nav>
+<main>
+<section class="view on" id="v-overview">
+<div class="hero">
+<p class="eyebrow">Artemis Biolabs x Tsvetkov Lab (UTHealth Houston)</p>
+<h1>G-quadruplex accumulation in closing astrocyte chromatin survives per-locus ATAC conditioning across eight donors</h1>
+<p class="lede">Prepared for our 18 December 2026 technical walkthrough with Vijay Kumar M J Rao and the Tsvetkov group. Reanalyzing GSE307273, GSE307274, and GSE307272 confirms that 97.2% of aging ATAC-loss + G4-gain loci retain positive G4 age slopes after controlling for matched accessibility, phenocopied by acute DDX5 knockdown (OR = 2.30) yet decoupled from young-donor DDX5 overexpression (OR = 0.74).</p>
+<p class="sub">Independent public-data reanalysis of Genome Biology 2026 (PMC13825591). Logan Beharry, MS and Bella Germano, MS | 17 December 2026.</p>
+<div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn" href="#findings">See the findings</a><a class="btn ghost" href="#explorer">Open the explorer</a><a class="btn ghost" href="downloads/report.pdf" download>Report (PDF)</a></div>
+</div>
+<div class="stats">
+<div class="st"><b data-count="13915">13,915</b><span>G4-refined loci</span><small>Matched ATAC &amp; BG4 CUT&amp;Tag (hg38)</small></div>
+<div class="st"><b data-count="1409">1,409</b><span>ATAC-Loss + G4-Gain</span><small>80.8% of 1,744 joint loci (37.1x ratio)</small></div>
+<div class="st"><b data-count="97.2" data-suffix="%">97.2%</b><span>Survive ATAC conditioning</span><small>96% median slope retained (n = 8 donors)</small></div>
+<div class="st"><b data-count="2.30" data-suffix="x">2.30x</b><span>Acute DDX5 KD enrichment</span><small>p = 1.4e-23 inside aging AL+GG loci</small></div>
+</div>
+<div class="cards">
+<article class="card"><h3>1. Reproduced baseline &amp; DDX5 closure</h3><p>Ordinal limma + duplicateCorrelation recovers 1,409 ATAC-loss + G4-gain loci (80.8% of joint; 97.4% of G4 gains in closing chromatin) and DDX5 promoter closure (ord_lfc = -0.179, p = 0.013).</p></article>
+<article class="card"><h3>2. New: ATAC-independent G4 gain</h3><p>Modeling G4 ~ age + ATAC across n = 8 independent donors retains 96% of the unadjusted G4 age slope (median 0.261 vs 0.271), with near-zero within-locus ATAC coupling (median b_ATAC = +0.040).</p></article>
+<article class="card"><h3>3. New: Batch shift &amp; LODO robustness</h3><p>G4 CUT&amp;Tag shows a +0.587 log2FC (1.50x) shift between 20250327 and 20250325, yet age slopes remain invariant (r = 0.9995) because A72 and A73 span both batches. LODO and male-only checks retain 97.7-100% directionality.</p></article>
+<article class="card"><h3>4. New: Young A32 DDX5 OE decouples</h3><p>DDX5 OE alters 1,905 genes (suppressing E2F, G2/M, and Spliceosome) without enriching aging G4 loci (OR = 0.74, p = 0.053), motivating aged-donor (A72/A73) DDX5 rescue RNA-seq.</p></article>
+</div>
+</section>
+
+<section class="view" id="v-findings">
+<h2>Key findings: reproduced vs new</h2>
+<p class="sub">Every claim below links to donor-level statistics on n = 8 independent human donors (A22 to A73) and full-genome hg38 sequence and motif scoring.</p>
+<div class="find">
+<article class="fc"><span class="tag">Finding 01 | New</span><h3>G4 accumulation in closing chromatin is genuinely independent of ATAC accessibility</h3><p>Across the 1,409 ATAC-loss + G4-gain loci, conditioning on matched per-donor ATAC signal (G4 ~ age + ATAC, n = 8 donors) retains 96% of the unadjusted G4 age slope (1,369/1,409 = 97.2% positive; 858 OLS shrunk >= 0.05; 703 EB-moderated shrunk >= 0.05). Within-locus b_ATAC is centered near zero (median +0.040 across 13,915 loci). Honest power boundary: 0 individual loci pass strict n = 8 donor BH-FDR &lt; 0.10, making signature-level inference essential.</p><img src="figs/Fig1_reproduction_and_conditional.png" alt="Figure 1: Baseline reproduction and accessibility-conditional G4 modeling"></article>
+<article class="fc"><span class="tag">Finding 02 | New</span><h3>A 1.5-fold G4 batch shift cancels across A72/A73, while acute DDX5 KD phenocopies aging G4 gain</h3><p>Batch 20250327 is +0.587 log2FC higher than 20250325 across the 6 paired donors (ATAC shift is -0.055), explaining negative G4 duplicateCorrelation (-0.065). Because A72 sits in batch 1 and A73 in batch 2, batch-adjusted age slopes correlate at r = 0.9995. LODO (n = 7) and male-only (n = 6) checks preserve 97.7-100% same-sign concordance. Acute A24 DDX5 shRNA KD correlates strongly with aging G4 (rho = 0.290, p = 4.5e-268; OR = 2.30 inside AL+GG) and more weakly with ATAC (rho = 0.171).</p><img src="figs/Fig2_robustness_batch_and_kd.png" alt="Figure 2: Batch shift, LODO robustness, and acute DDX5 KD concordance"></article>
+<article class="fc"><span class="tag">Finding 03 | New</span><h3>Vulnerable loci concentrate at canonical-G4 promoters enriched for GC-rich TF motifs</h3><p>Aging ATAC-loss + G4-gain loci enrich 1.49-fold at promoters (41.1% vs 31.8%, p = 5.1e-12), carry higher Bedrat et al. (2016) G4Hunter scores (median 1.60 vs 1.36, p = 2.9e-38) and 2.30-fold higher canonical G3+N1-7 prevalence (32.6% vs 17.4%, p = 6.8e-34), and enrich 181 JASPAR 2024 motifs led by NRF1 (OR = 1.98), ZBED4 (1.83), ZNF93 (1.82), ZIC1/5, EGR1, and SP/KLF. Across all 835 motifs, motif GC content negatively predicts donor-level chromVAR-style ATAC age slope (rho = -0.204, p = 2.6e-9).</p><img src="figs/Fig3_g4_architecture_and_motifs.png" alt="Figure 3: Promoter enrichment, G4Hunter architecture, and JASPAR 2024 motifs"></article>
+<article class="fc"><span class="tag">Finding 04 | Negative Result &amp; Next Step</span><h3>Young-donor A32 DDX5 OE suppresses cell-cycle/splicing programs without enriching aging G4 loci</h3><p>In GSE307272 (Donor A32, 5 vs 5), DESeq2 identifies 1,905 DE genes (limma-voom 1,246, r = 0.957), strongly suppressing Hallmark E2F Targets (NES = -3.60), G2/M Checkpoint (-3.56), KEGG Spliceosome (-2.75), and LMNB1/MKI67/BRIP1/PIF1/RECQL4. Against the matched background of 3,271 expressed G4-peak genes, aging AL+GG loci show no DE enrichment (OR = 0.74, p = 0.053; continuous Wilcoxon p = 0.239), framing aged-donor (A72/A73) DDX5 rescue as the clean follow-up.</p><img src="figs/Fig4_ddx5_oe_and_conceptual_model.png" alt="Figure 4: DDX5 OE RNA-seq, negative cross-modal test, and conceptual model"></article>
+</div>
+</section>
+
+<section class="view" id="v-explorer">
+<h2>Interactive Locus, Donor &amp; Motif Explorer</h2>
+<p class="sub">Hover over any locus on the canvas to inspect coordinates, nearest gene, ATAC/G4 slopes, accessibility-conditional survival, acute DDX5 KD response, and G4Hunter score.</p>
+<div style="display:flex;gap:8px;flex-wrap:wrap;margin:12px 0">
+<button class="btn on" data-mode="quad" type="button">Baseline Quadrant (ATAC vs G4)</button>
+<button class="btn ghost" data-mode="cond" type="button">ATAC-Conditional Survival (n=8)</button>
+<button class="btn ghost" data-mode="kd" type="button">Acute DDX5 KD vs Aging G4</button>
+</div>
+<canvas id="sc-cv" style="width:100%;height:420px;border-radius:10px;border:1px solid rgba(148,163,184,0.25);cursor:crosshair"></canvas>
+<div id="sc-tip" style="display:none;margin-top:8px;padding:10px 12px;border-radius:8px;background:rgba(15,23,42,0.88);color:#F8FAFC;font-size:13px;border:1px solid rgba(148,163,184,0.3)"></div>
+
+<h3 style="margin-top:26px">Eight Independent Human Astrocyte Donors (GSE307273 &amp; GSE307274)</h3>
+<div style="overflow-x:auto"><table class="tbl"><thead><tr><th>Donor</th><th>Age (yr)</th><th>Sex</th><th>Reps</th><th>Batch / Perturbation</th><th>Mean ATAC Z (1,409 loci)</th><th>Mean G4 Z (1,409 loci)</th></tr></thead><tbody id="don-tb"></tbody></table></div>
+
+<h3 style="margin-top:26px">Leave-One-Donor-Out (n=7) &amp; Male-Only (n=6) Sensitivity</h3>
+<div style="overflow-x:auto"><table class="tbl"><thead><tr><th>Dropped</th><th>n Donors</th><th>ATAC rho</th><th>G4 rho</th><th>Cond G4 rho</th><th>AL+GG Same-Sign</th><th>Cond G4 &gt; 0</th></tr></thead><tbody id="lodo-tb"></tbody></table></div>
+
+<h3 style="margin-top:26px">Top Enriched JASPAR 2024 Motifs at ATAC-Loss + G4-Gain Loci</h3>
+<input id="motif-q" type="search" placeholder="Filter motifs (e.g. NRF1, ZIC, SP1, KLF, EGR)..." style="padding:8px 12px;border-radius:8px;border:1px solid rgba(148,163,184,0.35);background:transparent;color:inherit;width:100%;max-width:360px;margin-bottom:10px">
+<div style="overflow-x:auto"><table class="tbl"><thead><tr><th>Motif</th><th>GC %</th><th>AL+GG OR</th><th>BH-FDR</th><th>% in AL+GG</th><th>ATAC Age Z</th><th>G4 Age Z</th></tr></thead><tbody id="motif-tb"></tbody></table></div>
+</section>
+
+<section class="view" id="v-figures">
+<h2>Figure Book</h2>
+<p class="sub">All four multi-panel figures follow the Artemis Figure Book standard (Okabe-Ito colorblind-safe palette, finding-sentence titles, donor-level statistics, and Takeaway lines).</p>
+<div class="find">
+<article class="fc"><h3>Figure 1. Baseline reproduction and accessibility-conditional G4 modeling</h3><img src="figs/Fig1_reproduction_and_conditional.png" alt="Figure 1"><p><a class="btn ghost" href="downloads/Fig1_reproduction_and_conditional.pdf" download>Download vector PDF</a></p></article>
+<article class="fc"><h3>Figure 2. Batch shift, LODO/sex robustness, and acute DDX5 knockdown concordance</h3><img src="figs/Fig2_robustness_batch_and_kd.png" alt="Figure 2"><p><a class="btn ghost" href="downloads/Fig2_robustness_batch_and_kd.pdf" download>Download vector PDF</a></p></article>
+<article class="fc"><h3>Figure 3. Genomic feature enrichment, G4Hunter architecture, and JASPAR 2024 motifs</h3><img src="figs/Fig3_g4_architecture_and_motifs.png" alt="Figure 3"><p><a class="btn ghost" href="downloads/Fig3_g4_architecture_and_motifs.pdf" download>Download vector PDF</a></p></article>
+<article class="fc"><h3>Figure 4. Young-donor DDX5 OE RNA-seq, negative cross-modal test, and conceptual model</h3><img src="figs/Fig4_ddx5_oe_and_conceptual_model.png" alt="Figure 4"><p><a class="btn ghost" href="downloads/Fig4_ddx5_oe_and_conceptual_model.pdf" download>Download vector PDF</a></p></article>
+</div>
+</section>
+
+<section class="view" id="v-methods">
+<h2>What is compared to what &amp; Computational Stack</h2>
+<p class="sub">All analyses run strictly on the deposited GEO matrices from Tsvetkov et al. (Genome Biology 2026, PMC13825591) with n = 8 independent donors as the statistical unit.</p>
+<div class="cards">
+<article class="card"><h3>Epigenomic matrices (GSE307273 &amp; GSE307274)</h3><p>367,592 matched loci across 16 libraries (8 donors aged 22 to 73 + 2 A24 DDX5 shRNA KD replicates). Filtered to autosomes + chrX minus ENCODE hg38 blacklist v2 (356,514 clean peaks) and refined with the paper's M/A criteria (13,915 high-confidence G4-refined peaks).</p></article>
+<article class="card"><h3>Transcriptomic matrix (GSE307272)</h3><p>Donor A32 DDX5 overexpression vs mScarlet control (5 vs 5 replicates; 14,924 expressed genes). Analyzed with DESeq2 and limma-voom (r = 0.957), MSigDB Hallmark/KEGG fgseaMultilevel, and matched-background overlap tests against 3,271 expressed G4-peak genes.</p></article>
+</div>
+<h3 style="margin-top:20px">Verified Computational Stack</h3>
+<div class="tool-chips" style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px">
+<span class="chip" style="display:inline-flex;align-items:center;gap:7px;padding:6px 11px;border-radius:999px;border:1px solid rgba(148,163,184,0.3);font-size:13px"><img src="assets/logos/rlogo.svg" alt="" style="height:16px">R / limma + squeezeVar</span>
+<span class="chip" style="display:inline-flex;align-items:center;gap:7px;padding:6px 11px;border-radius:999px;border:1px solid rgba(148,163,184,0.3);font-size:13px"><img src="assets/logos/bioconductor.png" alt="" style="height:16px">DESeq2 / ChIPseeker / rtracklayer</span>
+<span class="chip" style="display:inline-flex;align-items:center;gap:7px;padding:6px 11px;border-radius:999px;border:1px solid rgba(148,163,184,0.3);font-size:13px"><img src="assets/logos/ggplot2.png" alt="" style="height:16px">ggplot2</span>
+<span class="chip" style="display:inline-flex;align-items:center;gap:7px;padding:6px 11px;border-radius:999px;border:1px solid rgba(148,163,184,0.3);font-size:13px"><img src="assets/logos/patchwork.png" alt="" style="height:16px">patchwork</span>
+<span class="chip" style="display:inline-flex;align-items:center;gap:7px;padding:6px 11px;border-radius:999px;border:1px solid rgba(148,163,184,0.3);font-size:13px"><img src="assets/logos/python.svg" alt="" style="height:16px">Python 3 (G4Hunter + chromVAR)</span>
+<span class="chip" style="display:inline-flex;align-items:center;gap:7px;padding:6px 11px;border-radius:999px;border:1px solid rgba(148,163,184,0.3);font-size:13px"><img src="assets/logos/numpy.svg" alt="" style="height:16px">NumPy</span>
+<span class="chip" style="display:inline-flex;align-items:center;gap:7px;padding:6px 11px;border-radius:999px;border:1px solid rgba(148,163,184,0.3);font-size:13px"><img src="assets/logos/pandas.svg" alt="" style="height:16px">pandas</span>
+<span class="chip" style="display:inline-flex;align-items:center;gap:7px;padding:6px 11px;border-radius:999px;border:1px solid rgba(148,163,184,0.3);font-size:13px"><img src="assets/logos/scipy.svg" alt="" style="height:16px">SciPy / statsmodels</span>
+</div>
+</section>
+
+<section class="view" id="v-downloads">
+<h2>Downloads</h2>
+<p class="sub">Complete walkthrough report PDF, vector figures, and reproducible R/Python pipeline plus result tables.</p>
+<div class="cards">
+<article class="card"><h3>Full Walkthrough Report (PDF)</h3><p>7-page Artemis Biolabs technical report with structured abstract, STAR Methods, and all 4 multi-panel figures.</p><a class="btn" href="downloads/report.pdf" download>Download report.pdf</a></article>
+<article class="card"><h3>Pipeline Code &amp; Result Tables (ZIP)</h3><p>All R and Python analysis scripts (01 through 04) plus full TSV tables for 13,915 loci, 835 motifs, LODO sensitivity, and DESeq2/GSEA.</p><a class="btn ghost" href="downloads/code_and_tables.zip" download>Download code_and_tables.zip</a></article>
+</div>
+</section>
+
+<section class="view" id="v-faq">
+<h2>Frequently Asked Questions</h2>
+<details><summary>Why did our baseline find 1,409 of 1,744 joint loci vs the paper's 1,653 of 2,070?</summary><p>Both analyses recover the exact same 80-81% ATAC-loss + G4-gain asymmetry (97.4% vs 95% of G4 gains in closing chromatin). Minor count differences stem from ENCODE hg38 blacklist v2 vs v1, exact lowess span, and computing M/A thresholds on the 14 aging libraries vs all 16 libraries.</p></details>
+<details><summary>Does any individual peak pass strict n = 8 donor BH-FDR &lt; 0.10?</summary><p>No. With n = 8 independent donors (df = 5 conditional, df = 6 unadjusted) across 13,915 tests, 0 individual peaks pass BH-FDR &lt; 0.10. That is why multi-locus slope retention (97.2% positive, 96% median effect retained), empirical-Bayes shrinkage, and motif/pathway aggregation are the right statistical lenses here.</p></details>
+<details><summary>Was TOBIAS BAM-level footprinting run?</summary><p>Not yet. The deposited GEO RAW tars contain scaled bigWigs rather than aligned BAMs required for TOBIAS Tn5 cut-site bias correction. We implemented exact Schep et al. (2017) GC- and accessibility-matched chromVAR-style motif deviation Z-scores across 835 JASPAR 2024 motifs instead, and can run TOBIAS directly if aligned BAMs are shared.</p></details>
+<details><summary>Why was GSE307275 excluded?</summary><p>Inspection of GSE307275_All_gene_fpkm.txt.gz showed mouse Ensembl IDs (ENSMUSG...) from an unrelated LRRK2 vs WT mouse experiment.</p></details>
+</section></main>
+<section class="join" aria-label="Work with Artemis Biolabs"><p class="lb">ARTEMIS BIOLABS</p><h2>Looking forward to tomorrow's walkthrough.</h2><p class="s">Let's review these findings and scope your next epigenomic or perturbation analysis together.</p><a class="bd" href="https://calendly.com/d/d24k-njq-fcd/artemis-biolabs-reanalysis-pilot-scoping" target="_blank" rel="noopener">Book a follow-up &#8599;</a><a class="em" href="mailto:logan@artemislabs.bio">Or email logan@artemislabs.bio</a></section>
+<footer class="jfoot"><div class="lg"><img src="assets/artemis_mark.svg" alt="">ARTEMIS <i>BIOLABS</i></div><p class="cp">&copy; 2026 Artemis BioLabs | computational biology, accelerated | <a href="https://artemislabs.bio" target="_blank" rel="noopener">artemislabs.bio</a></p><p class="disc">Independent work built from public GEO data (GSE307272, GSE307273, GSE307274; Genome Biology 2026, PMC13825591). Prepared for Vijay Kumar M J Rao and Dr. Andrey S. Tsvetkov, UTHealth Houston, ahead of our 18 December 2026 walkthrough. Built by Artemis Biolabs, 17 December 2026. Logan Beharry, MS and Bella Germano, MS.</p></footer>
+<script src="data/tsvetkov_data.js"><\/script><script src="motion.js"><\/script><script src="tsvetkov.js"><\/script></body></html>
