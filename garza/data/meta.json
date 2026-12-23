@@ -1,0 +1,236 @@
+{
+ "sections": [
+  {
+   "id": "WT1",
+   "genotype": "WT",
+   "gsm": "GSM8546227",
+   "n": 23898,
+   "bbox": [
+    470.3432922363281,
+    206.7144317626953,
+    5558.76611328125,
+    2488.907958984375
+   ],
+   "url": "data/WT1.bin",
+   "label": "WT1 \u00b7 wild type"
+  },
+  {
+   "id": "WT2",
+   "genotype": "WT",
+   "gsm": "GSM8546228",
+   "n": 15554,
+   "bbox": [
+    520.9169921875,
+    255.6797332763672,
+    6157.5400390625,
+    3830.601806640625
+   ],
+   "url": "data/WT2.bin",
+   "label": "WT2 \u00b7 wild type"
+  },
+  {
+   "id": "WT3",
+   "genotype": "WT",
+   "gsm": "GSM8546229",
+   "n": 19572,
+   "bbox": [
+    352.23370361328125,
+    436.3805847167969,
+    6106.5634765625,
+    5195.6298828125
+   ],
+   "url": "data/WT3.bin",
+   "label": "WT3 \u00b7 wild type"
+  },
+  {
+   "id": "RLKO1",
+   "genotype": "KO",
+   "gsm": "GSM8546224",
+   "n": 32517,
+   "bbox": [
+    321.9749450683594,
+    447.67340087890625,
+    6899.05322265625,
+    6184.873046875
+   ],
+   "url": "data/RLKO1.bin",
+   "label": "RLKO1 \u00b7 Rnasel knockout"
+  },
+  {
+   "id": "RLKO2",
+   "genotype": "KO",
+   "gsm": "GSM8546225",
+   "n": 30735,
+   "bbox": [
+    129.3111572265625,
+    61.51093673706055,
+    6798.44140625,
+    2042.2657470703125
+   ],
+   "url": "data/RLKO2.bin",
+   "label": "RLKO2 \u00b7 Rnasel knockout"
+  },
+  {
+   "id": "RLKO3",
+   "genotype": "KO",
+   "gsm": "GSM8546226",
+   "n": 18485,
+   "bbox": [
+    480.9534606933594,
+    168.1609344482422,
+    5665.40380859375,
+    1969.99267578125
+   ],
+   "url": "data/RLKO3.bin",
+   "label": "RLKO3 \u00b7 Rnasel knockout"
+  }
+ ],
+ "genes": [
+  "Krt16",
+  "Krt14",
+  "Krt10",
+  "Lef1",
+  "Shh",
+  "Lhx2",
+  "Sox9",
+  "Krt79",
+  "Wif1",
+  "Il1f6",
+  "Oas2",
+  "Oasl2",
+  "Isg15",
+  "Irf7",
+  "Rnasel",
+  "Ms4a7",
+  "Cd3d",
+  "Csf3r",
+  "Col1a1",
+  "Cpa3"
+ ],
+ "gene_q98": {
+  "Krt16": 2.6707146167755127,
+  "Krt14": 2.8533709049224854,
+  "Krt10": 2.723383903503418,
+  "Lef1": 2.215482473373413,
+  "Shh": 2.368131160736084,
+  "Lhx2": 2.0084304809570312,
+  "Sox9": 1.9810014963150024,
+  "Krt79": 2.776860475540161,
+  "Wif1": 2.719111919403076,
+  "Il1f6": 1.8884845972061157,
+  "Oas2": 1.6766901016235352,
+  "Oasl2": 1.703726053237915,
+  "Isg15": 1.6842072010040283,
+  "Irf7": 1.7912852764129639,
+  "Rnasel": 1.4925165176391602,
+  "Ms4a7": 2.16243839263916,
+  "Cd3d": 1.8716169595718384,
+  "Csf3r": 2.0564520359039307,
+  "Col1a1": 3.4291608333587646,
+  "Cpa3": 3.320228338241577
+ },
+ "fine": [
+  "Basal keratinocyte",
+  "Wound-activated keratinocyte",
+  "Differentiated keratinocyte",
+  "Follicle infundibulum (Krt79+)",
+  "Follicle outer sheath / bulge (Sox9+ Lhx2+ Lgr5+)",
+  "Follicle germ-like (Lef1+ Shh+)",
+  "Fibroblast",
+  "Wif1+ fibroblast",
+  "Macrophage",
+  "Interferon-high myeloid",
+  "Csf3r+ myeloid (neutrophil-rich)",
+  "T / NK cell",
+  "Mast cell",
+  "Vascular endothelial",
+  "Lymphatic endothelial",
+  "Pericyte / smooth muscle",
+  "Adipocyte",
+  "Skeletal muscle",
+  "Schwann cell"
+ ],
+ "fine_colors": [
+  "#2F6DB5",
+  "#5BA3E0",
+  "#9CC7EE",
+  "#7B5EA7",
+  "#A98BD6",
+  "#E0457B",
+  "#C9BFA8",
+  "#D9A45B",
+  "#14808A",
+  "#E8590C",
+  "#2BB3A0",
+  "#C2185B",
+  "#8E6C2F",
+  "#B03A2E",
+  "#E58F84",
+  "#8C8C8C",
+  "#E3D26F",
+  "#6B5B4B",
+  "#4E7D3A"
+ ],
+ "major": [
+  "Keratinocyte",
+  "Hair follicle",
+  "Fibroblast",
+  "Immune",
+  "Vascular",
+  "Other"
+ ],
+ "major_colors": [
+  "#2F6DB5",
+  "#8E5EC4",
+  "#CDBF9F",
+  "#14808A",
+  "#B03A2E",
+  "#9A938A"
+ ],
+ "niche_names": [
+  "Follicle infundibulum",
+  "Fibroblast-rich dermis",
+  "Wound-activated epidermis",
+  "Follicle sheath / bulge with Wif1+ fibroblasts",
+  "Germ-like follicle niche with Wif1+ fibroblasts",
+  "Deep dermis mix (fibroblast, macrophage, vessels)",
+  "Basal epidermis",
+  "Macrophage-rich dermis"
+ ],
+ "niche_colors": [
+  "#7B5EA7",
+  "#CDBF9F",
+  "#5BA3E0",
+  "#A98BD6",
+  "#E0457B",
+  "#9A938A",
+  "#2F6DB5",
+  "#14808A"
+ ],
+ "crops": {
+  "RLKO1": {
+   "box": [
+    5609.5390625,
+    1389.0242919921875,
+    5909.5390625,
+    1689.0242919921875
+   ],
+   "germ_cells_in_window": 440,
+   "url": "data/crop_RLKO1.json",
+   "n_cells": 1191,
+   "n_nuclei": 1174
+  },
+  "WT1": {
+   "box": [
+    440.52801513671875,
+    1952.089111328125,
+    740.5280151367188,
+    2252.089111328125
+   ],
+   "germ_cells_in_window": 26,
+   "url": "data/crop_WT1.json",
+   "n_cells": 498,
+   "n_nuclei": 488
+  }
+ }
+}

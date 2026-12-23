@@ -1,0 +1,15 @@
+{
+  "column-order": [
+    "cell_type",
+    "compartment",
+    "niche",
+    "section",
+    "genotype",
+    "epithelial_interface",
+    "distance_to_epithelium_um",
+    "transcripts_per_cell"
+  ],
+  "_index": "_index",
+  "encoding-type": "dataframe",
+  "encoding-version": "0.2.0"
+}
