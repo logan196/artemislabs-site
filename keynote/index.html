@@ -1108,6 +1108,61 @@ body.light-hud #bar .fill{background:#0e7a66 !important}
 .gb16-hero img{width:100%;height:auto;max-height:70vh;object-fit:cover;display:block}
 .gb16-pill{position:absolute;bottom:18px;left:18px;background:#0e7a66;color:#fff;font:700 13px/1 var(--mono);padding:11px 18px;border-radius:99px;box-shadow:0 8px 24px rgba(0,0,0,.45)}
 
+
+/* === v50 BULLETPROOF RESPONSIVE MOBILE (<= 960px / iPhone 390px) & CLEAN DARK/LIGHT BACKGROUNDS === */
+.scene:not(.light-scene){background-color:#071213}
+.scene#s-open,.scene#s-traction,.scene#s-ask{background-color:transparent !important}
+@media (max-width: 960px){
+  .scene{
+    display:block !important;
+    padding:28px 18px 86px !important;
+    overflow-y:auto !important;
+    overflow-x:hidden !important;
+    -webkit-overflow-scrolling:touch !important;
+    align-items:flex-start !important;
+    justify-content:flex-start !important;
+  }
+  .scene.split,.scene.side,.scene.wide,.scene.s4-center{
+    display:block !important;
+    grid-template-columns:1fr !important;
+    padding:26px 18px 88px !important;
+  }
+  .scene .copy{max-width:100% !important;width:100% !important;margin-bottom:18px !important}
+  .scene .vis{width:100% !important;max-width:100% !important;margin-top:14px !important}
+  .scene h1{font-size:36px !important;line-height:1.08 !important}
+  .scene h2{font-size:28px !important;line-height:1.14 !important}
+  /* Slide 4 Founders: clean vertical stack on phone! */
+  .f4-top{flex-direction:column !important;gap:10px !important;margin-bottom:16px !important}
+  .f4-mark{height:24px !important}
+  .f4-grid{grid-template-columns:1fr !important;gap:14px !important}
+  .f4-card{grid-template-columns:1fr !important;gap:14px !important;padding:16px !important}
+  .f4-card .f4-pic{width:100% !important;max-width:220px !important;height:220px !important;margin:0 auto !important}
+  /* Slide 5 Faces: 1-column stack on phone! */
+  .adv-grid6,.adv-grid3,.adv-grid9{grid-template-columns:1fr !important;gap:10px !important}
+  /* Slide 7 Moazed 4-step storyboard: 1-column vertical timeline on phone! */
+  .mz4-track,.mz-track{grid-template-columns:1fr !important;gap:14px !important}
+  .mz-line{display:none !important}
+  /* Slide 8 Scherer: clean vertical stack on phone! */
+  .s8-price{grid-template-columns:1fr !important;gap:8px !important}
+  .s8-arr{display:none !important}
+  .s8-fgrid,.s8-bot2{grid-template-columns:1fr !important;gap:10px !important}
+  .s8-hero-shot img,.s8-bcard img{height:auto !important;max-height:220px !important}
+  /* Slide 10 Biotech PIs: 1-column vertical stack on phone! */
+  .b10-wrap,.b10-grid6{grid-template-columns:1fr !important;gap:12px !important}
+  .b10-list div{flex-direction:column !important;align-items:flex-start !important;gap:2px !important}
+  /* Slide 12 Palantir & Slide 14 PROXIMA: clean stack! */
+  .m12-row{padding:14px 16px !important;gap:12px !important}
+  .m12-row b{font-size:16px !important}
+  .s14-me img{height:180px !important}
+  .s14-poster img{height:auto !important;max-height:380px !important}
+  .tl-bar{grid-template-columns:1fr 1fr !important;gap:8px !important}
+  /* Slide 16 GliaBench & Slide 18 Multi-Omics */
+  .gb6-stat{flex-wrap:wrap !important}
+  .gb16-pill{font-size:11px !important;padding:9px 13px !important;bottom:10px !important;left:10px !important}
+  /* Slide 2 & Slide 3 canvas height on phone */
+  #s-mythos canvas,#s-problem canvas{height:240px !important;min-height:240px !important;width:100% !important}
+}
+
 </style>
 </head>
 <body>
