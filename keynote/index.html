@@ -8,14 +8,14 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Artemis BioLabs — The Biology Design Engine">
 <meta property="og:description" content="Caltech-led computational biology team solving novel interactions and clinically relevant decisions across glioblastoma, cancer, and spatial biology. $30K in 2 months across 8 premier institutions.">
-<meta property="og:image" content="https://artemislabs.bio/keynote/og-keynote.png?v=5">
+<meta property="og:image" content="https://artemislabs.bio/keynote/og-keynote.png?v=6">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:url" content="https://artemislabs.bio/keynote/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Artemis BioLabs — The Biology Design Engine">
 <meta name="twitter:description" content="Caltech-led computational biology team solving novel interactions and clinically relevant decisions across glioblastoma, cancer, and spatial biology. $30K in 2 months across 8 premier institutions.">
-<meta name="twitter:image" content="https://artemislabs.bio/keynote/og-keynote.png?v=5">
+<meta name="twitter:image" content="https://artemislabs.bio/keynote/og-keynote.png?v=6">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
@@ -353,6 +353,14 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
 
 
 .scene h1{margin:0;font:400 clamp(30px,3.6vw,54px)/1.08 var(--serif);letter-spacing:-.02em;color:var(--ink)}
+
+.ask-grid{display:grid;gap:7px;margin-top:12px}
+.arow{display:grid;grid-template-columns:8.8em 1fr;gap:10px;align-items:baseline;padding:6px 0;border-bottom:1px solid rgba(83,214,186,.14);font-size:12.5px;line-height:1.35;color:var(--soft)}
+.arow b{font:600 10.5px/1.25 var(--mono);color:var(--teal);text-transform:uppercase;letter-spacing:.04em}
+.arow code{font:600 11px/1 var(--mono);color:var(--orange)}
+.hunt-close{margin:12px 0 4px;font:600 16px/1.2 var(--serif);color:var(--teal)}
+.hunt-close em{color:var(--ink);font-style:italic;font-weight:400}
+
 </style>
 </head>
 <body>
@@ -362,9 +370,9 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
 <!-- 1. WELCOME TO OUR LABS (Isometric Architectural HPC Visual + Real Tech Logos) -->
 <section class="scene side" id="s-open" data-f="cover" data-title="Artemis BioLabs" aria-label="1 of 15">
   <div class="copy">
-    <p class="k r">Artemis BioLabs &middot; Caltech-led computational biology</p>
-    <h1 class="r">Accelerated computational biology for medicine’s biggest problems.</h1>
-    <p class="sub r">Every lab has data. We deploy a domain-native computational biology team &mdash; accelerated by frontier compute &mdash; to uncover novel interactions and drive clinically relevant decisions.</p>
+    <p class="k r">Artemis BioLabs &middot; Where data becomes discovery</p>
+    <h1 class="r">Where data becomes discovery.</h1>
+    <p class="sub r">Accelerated computational biology for medicine’s biggest problems &mdash; Caltech-led team uncovering novel interactions and clinically relevant decisions.</p>
   </div>
   <aside class="note">• Let the rotating A·T·C·G dodecahedron breathe for 3 seconds before speaking.
 • We are NOT an AI SaaS wrapper — we are an accelerated computational biology team taking on the biggest, most expansive questions in medicine (glioblastoma, colorectal cancer, spatial immunology) so clinicians can make faster, better-informed decisions.</aside>
@@ -690,21 +698,23 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
   <aside class="note">• Pause on the faces and official institutional logos behind Artemis: Logan, Bella, Jamie Kwon (Caltech/Stanford Quake Lab &amp; CZ Biohub), Dr. Bluma Lesch (Yale), Dr. Philipp Scherer (UTSW), Dr. Jacob Young (UCSF), and Dr. Martin Picard (Columbia Mitochondrial Psychobiology Lab, where Logan was acknowledged in Karan et al., J Mol Med 2022, PMID 35635577 for systematic literature synthesis).</aside>
 </section>
 
-<section class="scene side" id="s-ask" data-f="ask" data-t=".06,.02,.88,.31" data-title="Raising $1M · Join the Hunt" aria-label="15 of 15">
+<section class="scene side" id="s-ask" data-f="ask" data-title="If You Invest Today ($1M)" aria-label="15 of 15">
   <div class="copy">
-    <p class="k r">Seed round · The Airbnb playbook</p>
-    <h2 class="r">We’re raising $1 million to scale the hunt</h2>
-    <ul class="pr r">
-      <li><b>45%</b><span><i>Mass adoption of hosted Workbench</i>Self-serve queue, DOI/GEO lookup &amp; lab portals.</span></li>
-      <li><b>30%</b><span><i>Dedicated HPC compute</i>Multi-cohort oncology &amp; spatial jobs 24/7.</span></li>
-      <li><b>25%</b><span><i>Scaling with comp-bio interns</i>Airbnb NYC photography model — concierge onboarding that hardens into reusable software gates.</span></li>
-    </ul>
-    <p class="hunt-close r">Join the hunt.</p>
-    <p class="ct r"><a href="mailto:logan@artemislabs.bio">logan@artemislabs.bio</a><a href="https://artemislabs.bio" target="_blank" rel="noopener">artemislabs.bio</a></p>
+    <p class="k r">If you invest today &middot; Raising $1 million</p>
+    <h2 class="r">Scale to $100K+/mo &mdash; where data becomes discovery.</h2>
+    <p class="sub r">Both of us are 23. We want investors who bring <span class="hl">warm intros &amp; mentorship</span> as we scale fast.</p>
+    <div class="ask-grid r">
+      <div class="arow"><b>PhD Interns</b><span>Hire PhD &amp; comp-bio interns across top institutions with <code>.edu</code> school emails to grow rapidly inside labs.</span></div>
+      <div class="arow"><b>5 Biotech Clients</b><span>Penetrate biotech ($20K+ contracts) alongside academic retainers &rarr; <span class="hl">$100K+ / month</span> on $1M raised.</span></div>
+      <div class="arow"><b>Workbench + HPC</b><span>Hosted platform mass adoption + dedicated compute so every lab engagement hardens into software.</span></div>
+      <div class="arow"><b>Partner With Us</b><span>Warm biotech &amp; PI intros, operational mentorship, and conviction behind two Caltech founders at 23.</span></div>
+    </div>
+    <p class="hunt-close r">Join the hunt. &middot; <em>Where data becomes discovery.</em></p>
+    <p class="src r">logan@artemislabs.bio &middot; artemislabs.bio</p>
   </div>
-  <aside class="note">We are raising $1 million to turn concierge traction into mass-adopted infrastructure — using Airbnb’s classic NYC playbook.
-Just like Airbnb went door-to-door photographing apartments so the marketplace became undeniable, we onboard top wet labs with computational biology interns and turn every recurring check into automated, self-serve Workbench software.
-45% hosted Workbench product, 30% dedicated HPC compute, 25% scaling onboarding with comp-bio interns. Milestone: testable hosted Workbench serving labs 24/7. Join the hunt.</aside>
+  <aside class="note">• Close directly and personally: both Logan and Bella are 23, already at $30K in month 2 across 8 premier institutions.
+• If you invest today ($1M): we hire PhD interns at target institutions with .edu school emails to rapidly scale lab onboarding (Airbnb playbook), land 5 biotech clients ($20K+ deals) alongside academic retainers, and scale past $100K+/month.
+• Make the partnership ask clear: we want investors who actively help with warm intros and mentorship — join the hunt.</aside>
 </section>
 
 
