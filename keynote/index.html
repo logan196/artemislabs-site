@@ -745,8 +745,8 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
     <p class="k r">Why Artemis &middot; Goddess of the Hunt</p>
     <div class="bio-reim r" aria-label="Bioinformatics, reimagined."><span>Bioinformatics,</span> <em>reimagined.</em></div>
     <h2 class="r">Modern biology doesn’t lack data &mdash; it lacks the hunter.</h2>
-    <p class="sub r">In Greek myth, <span class="hl">Artemis</span> is the goddess of the hunt. We named the company for one discipline: tracking down the real biological signal hidden inside terabytes of raw tissue, sequence, and chromatin.</p>
-    <p class="src r">Data &rarr; The Hunt &rarr; Clinical Discovery.</p>
+    <p class="sub r">Our <strong>Caltech CNS engineering</strong> (VS Code / HPC) paired directly with the PIs who generate the data lets us <span class="hl">throw a spear into petabytes of NIH public data</span> &mdash; and pull out something substantial: <strong>a paper, a finding, or a novel cell type.</strong></p>
+    <p class="src r">Caltech CNS &middot; VS Code / HPC &nbsp;+&nbsp; Direct with PIs &nbsp;&rarr;&nbsp; NIH Petabytes &rarr; Paper &middot; Finding &middot; Cell Type</p>
   </div>
   <div class="vis r">
     <div class="hero-cv-wrap">
@@ -2034,80 +2034,78 @@ Promise.race([fonts, new Promise(r => setTimeout(r, 2500))]).then(start);
 
   function drawBottleneck(t){
     const btCv = document.getElementById('cv-bottleneck');
-    if(!btCv || !btCv.closest('.scene.on')) return;
-    const f = fitCanvas(btCv); if(!f) return;
+    if(!bnCv || !bnCv.closest('.scene.on')) return;
+    const f = fitCanvas(bnCv); if(!f) return;
     const { ctx, W, H } = f;
     ctx.clearRect(0, 0, W, H);
-    const cy = H * 0.50;
-    const hx = W * 0.17, wallX = W * 0.65, outX = W * 0.86;
+    const cx = W * 0.5, topY = H * 0.14, neckY = H * 0.56, botY = H * 0.87;
+    const topW = Math.min(W * 0.36, 170), neckW = 14;
 
-    // 1. LEFT: Glowing 3D Rotating DNA Double Helix actively unzipping & sequencing!
-    const hTop = H * 0.14, hBot = H * 0.86, rungs = 18;
-    const bases = ['A','T','C','G'];
-    for(let i = 0; i < rungs; i++){
-      const u = i / (rungs - 1);
-      const y = hTop + u * (hBot - hTop);
-      const ph = u * Math.PI * 3.4 - t * 2.6;
-      const dx = Math.sin(ph) * (W * 0.085);
-      const z = Math.cos(ph);
-      const x1 = hx - dx, x2 = hx + dx;
-      ctx.strokeStyle = i % 2 === 0 ? `rgba(83,214,186,${0.30 + (z+1)*0.28})` : `rgba(84,176,238,${0.30 + (z+1)*0.28})`;
-      ctx.lineWidth = 1.8;
-      ctx.beginPath(); ctx.moveTo(x1, y); ctx.lineTo(x2, y); ctx.stroke();
-      ctx.fillStyle = TEAL; ctx.beginPath(); ctx.arc(x1, y, 2.9 + z * 0.9, 0, Math.PI * 2); ctx.fill();
-      ctx.fillStyle = CORAL; ctx.beginPath(); ctx.arc(x2, y, 2.9 - z * 0.9, 0, Math.PI * 2); ctx.fill();
-      if(i % 3 === 0){
-        ctx.fillStyle = 'rgba(238,242,240,0.72)'; ctx.font = `600 8px ${MONO}`; ctx.textAlign = 'center';
-        ctx.fillText(bases[i % 4], hx, y - 3);
+    // Funnel glass outline
+    ctx.save();
+    ctx.strokeStyle = 'rgba(83,214,186,0.34)'; ctx.lineWidth = 2;
+    ctx.beginPath();
+    ctx.moveTo(cx - topW, topY); ctx.quadraticCurveTo(cx - topW * 0.55, neckY - 26, cx - neckW, neckY);
+    ctx.lineTo(cx - neckW, neckY + 34);
+    ctx.moveTo(cx + topW, topY); ctx.quadraticCurveTo(cx + topW * 0.55, neckY - 26, cx + neckW, neckY);
+    ctx.lineTo(cx + neckW, neckY + 34);
+    ctx.stroke();
+
+    // Glowing coral bottleneck choke ring
+    const pulse = 0.6 + 0.4 * Math.sin(t * 4.2);
+    ctx.strokeStyle = `rgba(242,154,99,${0.55 + pulse * 0.4})`; ctx.lineWidth = 3;
+    ctx.beginPath(); ctx.ellipse(cx, neckY + 14, neckW + 7, 5, 0, 0, Math.PI * 2); ctx.stroke();
+
+    // Cute collection flask at bottom
+    ctx.strokeStyle = 'rgba(83,214,186,0.28)'; ctx.lineWidth = 1.6;
+    ctx.beginPath(); ctx.roundRect(cx - 56, botY - 22, 112, 30, 8); ctx.stroke();
+    ctx.fillStyle = 'rgba(83,214,186,0.12)';
+    ctx.beginPath(); ctx.roundRect(cx - 54, botY - 8, 108, 15, 6); ctx.fill();
+
+    // Update & draw fast-pouring A/T/C/G data particles crowding the bottleneck!
+    for(const p of bnParts){
+      p.y += p.vy;
+      p.x += p.vx + Math.sin(t * 3 + p.phase) * 0.35;
+      const frac = Math.max(0, Math.min(1, (p.y - topY) / (neckY - topY)));
+      const maxX = topW * (1 - frac) + (neckW + 2) * frac - 6;
+      if(p.y > topY){
+        if(p.x < -maxX){ p.x = -maxX; p.vx = Math.abs(p.vx) * 0.7; }
+        if(p.x > maxX){ p.x = maxX; p.vx = -Math.abs(p.vx) * 0.7; }
       }
-    }
-    ctx.fillStyle = TEAL; ctx.font = `700 9.5px ${MONO}`; ctx.textAlign = 'center';
-    ctx.fillText('SEQUENCING & SPATIAL', hx, H * 0.08);
-    ctx.fillStyle = DIM; ctx.font = `500 8.5px ${MONO}`;
-    ctx.fillText('10 TB / RUN · DAYS', hx, H * 0.94);
-
-    // 2. MIDDLE: High-velocity multi-omic read fragments exploding out of the helix & piling up against the 1-person core wall!
-    const assays = [TEAL, BLUE, AMBER, CORAL];
-    for(let i = 0; i < 44; i++){
-      const spd = 0.24 + (i % 5) * 0.07;
-      const prog = ((i * 0.173) + t * spd) % 1;
-      const sx = hx + W * 0.09;
-      const ex = wallX - 10 - (i % 4) * 14;
-      const px = sx + Math.pow(prog, 0.72) * (ex - sx);
-      const spread = (i / 44 - 0.5) * (H * 0.64);
-      const py = cy + spread * (0.35 + prog * 0.65) + Math.sin(t * 4 + i) * 3;
-      const col = assays[i % 4];
-      ctx.strokeStyle = col; ctx.globalAlpha = 0.85; ctx.lineWidth = 2.0;
-      ctx.beginPath(); ctx.moveTo(px - 14, py); ctx.lineTo(px, py); ctx.stroke();
-      ctx.fillStyle = col; ctx.beginPath(); ctx.arc(px, py, 2.2, 0, Math.PI * 2); ctx.fill();
+      // Crowd & bounce playfully right above the narrow throat!
+      if(p.y >= neckY - 8 - (p.phase * 7)){
+        p.y = neckY - 8 - (p.phase * 7) + Math.sin(t * 7 + p.phase) * 2.5;
+        if(Math.random() < 0.004){ p.y = topY - 35 - Math.random() * 60; p.x = (Math.random() - 0.5) * topW * 1.4; }
+      }
+      const nearChoke = p.y > neckY - 54;
+      ctx.fillStyle = nearChoke ? CORAL : TEAL;
+      ctx.globalAlpha = p.y < topY - 12 ? 0.35 : 0.88;
+      ctx.beginPath(); ctx.arc(cx + p.x, p.y, p.r, 0, Math.PI * 2); ctx.fill();
+      ctx.fillStyle = '#040707'; ctx.font = `700 6px ${MONO}`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+      ctx.fillText(p.ch, cx + p.x, p.y + 0.4);
     }
     ctx.globalAlpha = 1;
 
-    // 3. BOTTLENECK WALL: Glowing coral-red 1-bioinformatician wall with narrow slit!
-    const slitH = 26;
-    const gr = ctx.createRadialGradient(wallX - 12, cy, 4, wallX - 12, cy, H * 0.34);
-    gr.addColorStop(0, 'rgba(226,88,78,0.32)'); gr.addColorStop(1, 'rgba(226,88,78,0)');
-    ctx.fillStyle = gr; ctx.beginPath(); ctx.arc(wallX - 12, cy, H * 0.34, 0, Math.PI * 2); ctx.fill();
-    ctx.strokeStyle = '#ff6f69'; ctx.lineWidth = 3.2;
-    ctx.beginPath(); ctx.moveTo(wallX, H * 0.13); ctx.lineTo(wallX, cy - slitH * 0.5);
-    ctx.moveTo(wallX, cy + slitH * 0.5); ctx.lineTo(wallX, H * 0.87); ctx.stroke();
-    ctx.fillStyle = '#ff847c'; ctx.font = `700 9.5px ${MONO}`; ctx.textAlign = 'center';
-    ctx.fillText('1 BIOINFORMATICIAN', wallX, H * 0.08);
-    ctx.fillStyle = CORAL; ctx.font = `600 8.5px ${MONO}`;
-    ctx.fillText('3–6 MO QUEUE · $98.9K/YR', wallX, H * 0.94);
+    // One tiny slow drip every ~1.25 seconds!
+    bnDripTimer += 0.016;
+    if(bnDripTimer > 1.25){ bnDripTimer = 0; bnDrops.push({ y: neckY + 34, vy: 1.4 }); bnMonths = (bnMonths % 6) + 1; }
+    for(let i = bnDrops.length - 1; i >= 0; i--){
+      const d = bnDrops[i]; d.y += d.vy; d.vy += 0.07;
+      ctx.fillStyle = TEAL;
+      ctx.beginPath(); ctx.arc(cx, d.y, 4.4, 0, Math.PI * 2); ctx.fill();
+      if(d.y > botY - 8) bnDrops.splice(i, 1);
+    }
 
-    // 4. RIGHT: One lonely slow clinical answer dripping through!
-    const dripU = (t * 0.45) % 1;
-    const dxOut = wallX + 10 + dripU * (W * 0.24);
-    ctx.fillStyle = TEAL; ctx.globalAlpha = 1 - dripU * 0.35;
-    ctx.beginPath(); ctx.arc(dxOut, cy, 4.2, 0, Math.PI * 2); ctx.fill();
-    ctx.globalAlpha = 1;
-    ctx.strokeStyle = 'rgba(83,214,186,0.30)'; ctx.lineWidth = 1.2;
-    ctx.beginPath(); ctx.roundRect(outX - 46, cy - 22, 92, 44, 7); ctx.stroke();
-    ctx.fillStyle = INK; ctx.font = `600 8.5px ${MONO}`; ctx.textAlign = 'center';
-    ctx.fillText('1 ANSWER', outX, cy - 3);
-    ctx.fillStyle = DIM; ctx.font = `500 8px ${MONO}`;
-    ctx.fillText('EVERY 6 MO', outX, cy + 10);
+    // Crisp minimal labels (3 short tags, zero walls of text!)
+    ctx.fillStyle = TEAL; ctx.font = `600 11px ${MONO}`; ctx.textAlign = 'center';
+    ctx.fillText('SEQUENCING & SPATIAL DATA  ·  DAYS', cx, topY - 18);
+    ctx.fillStyle = CORAL; ctx.textAlign = 'left';
+    ctx.fillText('1 BIOINFORMATICIAN', cx + neckW + 20, neckY + 8);
+    ctx.fillStyle = DIM; ctx.font = `500 10px ${MONO}`;
+    ctx.fillText(`3–6 MO CORE QUEUE`, cx + neckW + 20, neckY + 23);
+    ctx.fillStyle = INK; ctx.font = `600 10.5px ${MONO}`; ctx.textAlign = 'center';
+    ctx.fillText('CLINICAL DISCOVERY  (1 DRIP AT A TIME)', cx, botY + 22);
+    ctx.restore();
   }
 
   // --- 2. GLIABENCH: 12 CONFLICTING ALGOS vs 3 PARALLEL CONSENSUS PIPELINES (#cv-gliabench) ---
