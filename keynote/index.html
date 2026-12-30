@@ -624,6 +624,14 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
 .scene.on .mystic-grid .lp-big:nth-child(7){animation-delay:.80s,2.3s}
 .scene.on .mystic-grid .lp-big:nth-child(8){animation-delay:.92s,2.5s}
 
+
+.prox-grid{display:grid;grid-template-columns:1fr;gap:12px;width:100%}
+.pfig{display:grid;grid-template-columns:230px 1fr;gap:14px;align-items:center;text-align:left;padding:10px;border-radius:11px;background:rgba(10,18,18,.92);border:1px solid rgba(83,214,186,.26);cursor:pointer;color:inherit;font:inherit}
+.pfig img{width:230px;height:142px;object-fit:cover;border-radius:7px;display:block;border:1px solid rgba(83,214,186,.22)}
+.pfig b{display:block;font:600 15.5px/1.25 var(--serif);color:var(--teal);margin-bottom:5px}
+.pfig span{display:block;font:400 12px/1.4 var(--sans);color:var(--soft)}
+@media (max-aspect-ratio:1/1){.pfig{grid-template-columns:1fr}.pfig img{width:100%;height:140px}}
+
 </style>
 </head>
 <body>
@@ -631,7 +639,7 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
 <canvas id="cv" aria-hidden="true"></canvas>
 
 <!-- 1. WELCOME TO OUR LABS (Isometric Architectural HPC Visual + Real Tech Logos) -->
-<section class="scene side" id="s-open" data-f="cover" data-title="Artemis BioLabs" aria-label="1 of 23">
+<section class="scene side" id="s-open" data-f="cover" data-title="Artemis BioLabs" aria-label="1 of 24">
   <div class="copy">
     <p class="k r">Artemis BioLabs &middot; Where data becomes discovery</p>
     <h1 class="r">Where data becomes discovery.</h1>
@@ -641,7 +649,7 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
 • We are NOT an AI SaaS wrapper — we are an accelerated computational biology team taking on the biggest, most expansive questions in medicine (glioblastoma, colorectal cancer, spatial immunology) so clinicians can make faster, better-informed decisions.</aside>
 </section>
 
-<section class="scene split" id="s-mythos" data-f="field" data-title="Why Artemis · The Hunt" aria-label="2 of 23">
+<section class="scene split" id="s-mythos" data-f="field" data-title="Why Artemis · The Hunt" aria-label="2 of 24">
   <div class="copy">
     <p class="k r">Why Artemis &middot; Goddess of the Hunt</p>
     <h2 class="r">Modern biology doesn’t lack data &mdash; it lacks the hunter.</h2>
@@ -657,13 +665,13 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
 • Every modern lab already owns terabytes of sequencing, spatial, and imaging data. What wins in medicine is the precision hunter — Artemis — turning noise into a verified therapeutic discovery.</aside>
 </section>
 
-<section class="scene split" id="s-problem" data-f="field" data-title="The Data Bottleneck" aria-label="3 of 23">
+<section class="scene split" id="s-problem" data-f="field" data-title="The Data Bottleneck" aria-label="3 of 24">
   <div class="copy">
     <p class="k r">The computational bottleneck</p>
     <h2 class="r">The rate at which we generate biological data has outpaced our capacity to interrogate it.</h2>
     <p class="sub r"><span class="hl">87%</span> of labs hit the computational wall (<span class="hl">$98,920/yr</span> hire, <span class="warm">3&ndash;6 mo</span> core queue).</p>
     <div class="urg-with-pic r">
-      <img class="gbm-thumb" src="./assets/v6_banksy.png" alt="Glowing human glioblastoma spatial tissue section" />
+      <img class="gbm-thumb" src="./assets/v9_demo_gbm_tam.jpg" alt="Glowing human glioblastoma spatial tissue section" />
       <div class="urg-txt"><b>Clinical urgency:</b> Glioblastoma median survival is <strong>~15 months</strong> (~6.9% 5-yr). Colorectal cancer is the <strong>#1 cancer killer under 50</strong> (~154K US cases/yr).</div>
     </div>
   </div>
@@ -676,7 +684,7 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
 • In glioblastoma (~15 mo median survival) or colorectal cancer (#1 cancer killer under 50), a 6-month analysis queue costs real patient lives.</aside>
 </section>
 
-<section class="scene side" id="s-gliabench" data-f="tissue" data-title="GliaBench · Hypoxia Vote" aria-label="4 of 23">
+<section class="scene side" id="s-gliabench" data-f="tissue" data-title="GliaBench · Hypoxia Vote" aria-label="4 of 24">
   <div class="copy">
     <p class="k r">GliaBench &middot; UCSF &middot; Cedars-Sinai &middot; Stanford</p>
     <h2 class="r">12 algorithms, 1 question, 0 consensus.</h2>
@@ -694,7 +702,7 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
 • Click the Hypoxia Vote toggle live on screen while referencing the compact BANKSY AT4 domain proof (620 µm infiltrated cortex down to 6 µm hypoxic core).</aside>
 </section>
 
-<section class="scene split" id="s-loop" data-f="field" data-title="Lab-in-the-Loop" aria-label="5 of 23">
+<section class="scene split" id="s-loop" data-f="field" data-title="Lab-in-the-Loop" aria-label="5 of 24">
   <div class="copy">
     <p class="k r">The Artemis Learning Loop</p>
     <h2 class="r">Predict first. Measure independently. Score transparently. Learn what failed.</h2>
@@ -715,7 +723,7 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
   <aside class="note">• Renovated 5-stage scientific learning loop with clean custom icons inside every stage: Design (regulatory DNA) → Build (cells/models) → Predict (frozen padlock before readout) → Test (spatial multi-omics) → Refine (transparently score & inspect failures).</aside>
 </section>
 
-<section class="scene split" id="s-marr" data-f="field" data-title="Marr’s Three Levels · Hummingbird" aria-label="6 of 23">
+<section class="scene split" id="s-marr" data-f="field" data-title="Marr’s Three Levels · Hummingbird" aria-label="6 of 24">
   <div class="copy">
     <p class="k r">First principles &middot; David Marr, Vision (1982) &middot; Krakauer et al., Neuron (2017)</p>
     <h2 class="r">A hummingbird only flies once all three layers come together.</h2>
@@ -738,7 +746,7 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
 • + Layer 1 (Computation / Flight): ALL THREE LAYERS UNITE — the hummingbird lifts off into full aerodynamic flight with figure-8 lift streamlines.</aside>
 </section>
 
-<section class="scene side" id="s-hunt" data-f="hunt" data-title="The Hunt · Design Engine" aria-label="7 of 23">
+<section class="scene side" id="s-hunt" data-f="hunt" data-title="The Hunt · Design Engine" aria-label="7 of 24">
   <div class="copy">
     <p class="k r">The Bioinformatics Design Engine &middot; How we hunt</p>
     <blockquote class="open-q r">“It is not down on any map; true places never are.”<cite>&mdash; Herman Melville, <em>Moby-Dick</em> (1851)</cite></blockquote>
@@ -755,7 +763,7 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
 • Click "Open Dr. Young Spatial Portal" live during the pitch to walk investors through all spatial sections in real time.</aside>
 </section>
 
-<section class="scene split" id="s-modalities" data-hash="modalities" data-f="field" data-title="Era of Multi-Omics · 6 Assays" aria-label="8 of 23">
+<section class="scene split" id="s-modalities" data-hash="modalities" data-f="field" data-title="Era of Multi-Omics · 6 Assays" aria-label="8 of 24">
   <div class="copy">
     <p class="k r">The era of multi-omics &middot; New standard in every lab</p>
     <h2 class="r">Multi-omics is the new standard in every lab &mdash; and every run generates terabytes.</h2>
@@ -776,7 +784,7 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
   <aside class="note">• Press ANY of the 6 cards live during investor Q&A to open the full clinical use-case modal showing assay cost, TB data volume, major instrument vendors, meaningful human disease story (rare spinal ataxia, multi-spike vaccines, epilepsy MEA, Northwestern calcium imaging, GBM & Alzheimer's spatial niches, and optogenetics helping a blind patient see again — Sahel et al., Nature Medicine 2021), plus the direct verified PubMed link.</aside>
 </section>
 
-<section class="scene split" id="s-igv-cases" data-f="field" data-title="Clinical Impact · GEO & IGV" aria-label="9 of 23">
+<section class="scene split" id="s-igv-cases" data-f="field" data-title="Clinical Impact · GEO & IGV" aria-label="9 of 24">
   <div class="copy">
     <p class="k r">Clinical impact &middot; Live NCBI GEO explosion (Past 12 months)</p>
     <h2 class="r">7,000+ public multi-omic cohorts landed in 12 months &mdash; ready for clinical answers.</h2>
@@ -804,7 +812,7 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
 • The live IGV chromatin browser below illustrates how Artemis interrogates H3K27me3/H3K4me3 peaks (like our Harvard/HHMI Moazed Lab CUT&Tag reanalysis) and turns raw genomic tracks into clinical drug targets. Every button on the left opens a live clinical portal.</aside>
 </section>
 
-<section class="scene wide" id="s-gallery" data-f="field" data-title="Shipping Products · 5 Applications" aria-label="10 of 23">
+<section class="scene wide" id="s-gallery" data-f="field" data-title="Shipping Products · 5 Applications" aria-label="10 of 24">
   <div class="copy">
     <p class="k r">What we actually ship &middot; Concrete clinical &amp; lab applications</p>
     <h2 class="r">Real shipping tools replacing slow cores &amp; manual bottlenecks.</h2>
@@ -864,7 +872,7 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
 5. Flow Core Drop-In Gating: why hire a whole person or wait on a core just to gate your cells? Drop in the .fcs file.</aside>
 </section>
 
-<section class="scene side" id="s-oxygen" data-f="tissue" data-b=".45,.03,.53,.9" data-t=".35,.02,.62,.32" data-title="GBM Workspace · UCSF" aria-label="11 of 23">
+<section class="scene side" id="s-oxygen" data-f="tissue" data-b=".45,.03,.53,.9" data-t=".35,.02,.62,.32" data-title="GBM Workspace · UCSF" aria-label="11 of 24">
   <img class="shot" src="./assets/v5_03.jpg" alt="126,738-cell glioblastoma tumor section mapped by oxygen gradient">
   <ul class="key r">
     <li><b style="background:#ff4038"></b>Hypoxic core</li>
@@ -892,7 +900,7 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
 126,738 individual glioblastoma cells rendered interactively so a surgeon or wet-lab PI can inspect the hypoxic core, transition ring, and immune infiltrates directly in the browser. Click "Launch Real GBM Workspace" to open it live.</aside>
 </section>
 
-<section class="scene side" id="s-traction" data-f="traction" data-title="Traction ($30K)" aria-label="12 of 23">
+<section class="scene side" id="s-traction" data-f="traction" data-title="Traction ($30K)" aria-label="12 of 24">
   <div class="copy">
     <p class="k r">Traction &middot; Real academic &amp; clinical demand</p>
     <h2 class="r">$13K month one. $30K month two.</h2>
@@ -913,7 +921,7 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
 • $13K in month 1, $30K in month 2, under $1K month-1 overhead. Labs start with a $3K scoped pilot and convert into recurring $5K/mo comp-bio team retainers.</aside>
 </section>
 
-<section class="scene split" id="s-portals-proof" data-f="field" data-title="Live Portals · Zaky & Burda" aria-label="13 of 23">
+<section class="scene split" id="s-portals-proof" data-f="field" data-title="Live Portals · Zaky & Burda" aria-label="13 of 24">
   <div class="copy">
     <p class="k r">Proof in production &middot; Replacing 6-month static PDFs</p>
     <h2 class="r">From static PDFs that took 6 months to live interactive portals in days.</h2>
@@ -943,7 +951,7 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
 • Dr. Joshua Burda (Cedars-Sinai, $3.4M NIH): Artemis resolved 102,666 spinal-cord sub-spots separating day-3 CCN1 vs day-28 GLIPR2 astrocyte programs; he actively shared his raw single-nucleus bundle and joined GliaBench.</aside>
 </section>
 
-<section class="scene split" id="s-monack" data-f="field" data-title="Land &amp; Expand (Stanford)" aria-label="14 of 23">
+<section class="scene split" id="s-monack" data-f="field" data-title="Land &amp; Expand (Stanford)" aria-label="14 of 24">
   <div class="copy">
     <p class="k r">How we get revenue · Stanford</p>
     <h2 class="r">One public-data hunt unlocks a 5-year R01</h2>
@@ -973,7 +981,7 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
 3. Result: immediate trust -> Year 1 of a 5-year NIH R01 through 2031. And at UCSF, another lab replaced its in-house bioinformatician and stayed with Artemis.</aside>
 </section>
 
-<section class="scene split" id="s-biotech-pis" data-f="field" data-title="PIs Who Built Biotechs" aria-label="15 of 23">
+<section class="scene split" id="s-biotech-pis" data-f="field" data-title="PIs Who Built Biotechs" aria-label="15 of 24">
   <div class="copy">
     <p class="k r">Our academic wedge IS venture-backed biotech</p>
     <h2 class="r">The PIs we meet don’t stay in academia &mdash; they launch biotechs.</h2>
@@ -1042,7 +1050,7 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
   <aside class="note">• Visual proof that academic PIs are NOT a dead-end market — they ARE the biotech founders, Third Rock/OpenAI-backed company creators, and therapeutic deans. Every card shows their face, institution, and real biotech company.</aside>
 </section>
 
-<section class="scene split" id="s-timing" data-f="field" data-title="Why Now · Bill Gross (42%)" aria-label="16 of 23">
+<section class="scene split" id="s-timing" data-f="field" data-title="Why Now · Bill Gross (42%)" aria-label="16 of 24">
   <div class="copy">
     <p class="k r">Why now &middot; Bill Gross (Idealab, 200+ startups)</p>
     <div class="forbes-card r">
@@ -1065,7 +1073,7 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
 • Artemis could not have existed 3 years ago: spatial/multi-omics runs just became routine, the 2023 NIH public-data mandate opened NCBI GEO, and frontier compute + deterministic containers finally make parallel biological proof economical.</aside>
 </section>
 
-<section class="scene split" id="s-moat" data-f="field" data-title="AI Tailwind · 100-Agent GBM Proof" aria-label="17 of 23">
+<section class="scene split" id="s-moat" data-f="field" data-title="AI Tailwind · 100-Agent GBM Proof" aria-label="17 of 24">
   <div class="copy">
     <p class="k r">AI tailwind &middot; Not AI risk &middot; $3.5B US academic TAM</p>
     <h2 class="r">As token costs fall, our biological certainty compounds.</h2>
@@ -1082,7 +1090,7 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
 • No — Jevons Paradox applies directly to biological certainty. As token and compute costs plummet, Artemis doesn't shrink; we go from benchmarking 12 algorithms to deploying 100+ containerized agents in parallel to pinpoint malignant GBM cells with zero hallucination.</aside>
 </section>
 
-<section class="scene split" id="s-about" data-f="field" data-title="About Me · Chopped → GBM" aria-label="18 of 23">
+<section class="scene split" id="s-about" data-f="field" data-title="About Me · Chopped → GBM" aria-label="18 of 24">
   <div class="copy">
     <p class="k r">About me &middot; Chopped Junior S5 (“Why So Blue?”)</p>
     <h2 class="r">From mystery basket to glioblastoma.</h2>
@@ -1102,7 +1110,7 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
 • Watch the animation on the right: every glioblastoma lab faces a multi-omics mystery basket — CosMx, NCBI GEO, 10x, proteomics, lipidomics, WGS — and Artemis organizes all of it into one clinically actionable finding.</aside>
 </section>
 
-<section class="scene split" id="s-founders" data-f="field" data-title="Founders · Thesis & Pedigree" aria-label="19 of 23">
+<section class="scene split" id="s-founders" data-f="field" data-title="Founders · Thesis & Pedigree" aria-label="19 of 24">
   <div class="copy">
     <p class="k r">Founders &middot; Both 23 &middot; Caltech-led</p>
     <h2 class="r">Built by scientists who lived both the wet lab and the code.</h2>
@@ -1140,7 +1148,7 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
   <aside class="note">• Highlight both where Logan and Bella actually trained and worked (Caltech, Columbia, USC Keck, Pfizer, A2 Biotherapeutics, Johns Hopkins, Cedars-Sinai, OHSU) and Logan's Caltech senior thesis bridging the Shapiro Lab (ultrasound gas vesicles) and Zernicka-Goetz Lab (ETiX synthetic embryos — 285,640 cells, live Virtual Embryo Workbench linked directly).</aside>
 </section>
 
-<section class="scene wide" id="s-faces" data-f="field" data-title="Real Scientists · Real Questions ($180M+ NIH)" aria-label="20 of 23">
+<section class="scene wide" id="s-faces" data-f="field" data-title="Real Scientists · Real Questions ($180M+ NIH)" aria-label="20 of 24">
   <div class="copy">
     <p class="k r">The scientists behind Artemis &middot; $180M+ live-verified NIH research funding</p>
     <h2 class="r">Artemis hunts for answers inside the data scientists already have.</h2>
@@ -1188,7 +1196,7 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
   <aside class="note">• Introduce each scientist by the real human/clinical question Artemis helped them interrogate in data they already had — from GBM surgical recurrence (Young) and spinal-cord sensory recovery (Burda) to dental pulp healing (Zaky), adiponectin secretome (Scherer), metastatic prostate niches (Keller), and organoid epigenetics (Kelleher).</aside>
 </section>
 
-<section class="scene split" id="s-xenium-snrna" data-f="field" data-title="Xenium vs snRNA-seq · Cost & Savings" aria-label="21 of 23">
+<section class="scene split" id="s-xenium-snrna" data-f="field" data-title="Xenium vs snRNA-seq · Cost & Savings" aria-label="21 of 24">
   <div class="copy">
     <p class="k r">Assay economics &middot; Spatial (Xenium) vs snRNA-seq</p>
     <h2 class="r">Saving labs $15K&ndash;$30K per cohort by knowing when spatial alone is enough.</h2>
@@ -1197,6 +1205,7 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
       <b>Why Dr. Jacob Young (UCSF Neurosurgery) cares:</b>
       <p>Human glioblastoma biopsies are tiny and irreplaceable. Artemis integrates Xenium 5K with public reference atlases &amp; 3 parallel pipelines &mdash; proving with data when labs can <strong>skip redundant matched snRNA-seq runs</strong>, saving $15K&ndash;$30K per study.</p>
     </div>
+    <div class="cta-row r"><button type="button" class="portal-btn" data-play-vid="./assets/v9_demo_gbm_tam.mp4" data-vid-title="Live Portal · Glioblastoma Xenium 315-plex vs Matched snRNA-seq TAM Leaderboard (69,619 cells)">&#9654; Watch Live Xenium vs snRNA-seq TAM Demo (1:10)</button></div>
     <p class="src r">2026 US Academic Core Rates (Notre Dame, BIDMC, UCLA, UPitt) &middot; Landmark paper: <a class="inline-a" href="https://doi.org/10.1038/s41467-023-43458-x" target="_blank" rel="noopener">Janesick et al., Nature Communications 2023 (PMID 38114474) &#8599;</a></p>
   </div>
   <div class="vis r">
@@ -1215,7 +1224,7 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
 • Janesick et al. (Nature Communications 2023, PMID 38114474) established the integrated benchmark. By pairing Xenium with public reference atlases and 3 parallel pipelines, Artemis helps PIs save $15K–$30K/cohort and preserve irreplaceable human tumor tissue.</aside>
 </section>
 
-<section class="scene split" id="s-wedge-demos" data-f="field" data-title="Start Narrow · 34x Growth & Live Videos" aria-label="22 of 23">
+<section class="scene split" id="s-wedge-demos" data-f="field" data-title="Start Narrow · 34x Growth & Live Videos" aria-label="22 of 24">
   <div class="copy">
     <p class="k r">Where we start &middot; 34&times; spatial growth (2020&ndash;2025)</p>
     <h2 class="r">Start narrow: labs that map tissue &mdash; 50,043 NIH-funded PIs.</h2>
@@ -1234,6 +1243,10 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
   <div class="vis r">
     <p class="fw-lbl" style="margin-bottom:9px">WATCH REAL ARTEMIS PRODUCT DEMOS (CLICK TO PLAY)</p>
     <div class="vid-grid">
+      <button type="button" class="vcard" data-play-vid="./assets/v9_demo_gbm_tam.mp4" data-vid-title="Artemis Spatial Portal · Glioblastoma Xenium 315-plex (69,619 cells · Method Leaderboard)">
+        <div class="vthumb"><img src="./assets/v9_demo_gbm_tam.jpg" alt="Glioblastoma Xenium 315-plex TAM Leaderboard Portal" /><span class="vplay">&#9654;</span></div>
+        <div><b>GBM Xenium 315-plex TAM Portal (1:10)</b><span>69,619 cells &middot; de Jong et al., Nature 2026 &middot; matched snRNA-seq leaderboard</span></div>
+      </button>
       <button type="button" class="vcard" data-play-vid="./assets/v7_demo_spatial.mp4" data-vid-title="Meet Artemis · Spatial Spinal Cord Injury Demo (GSE312910 · 16 Sections)">
         <div class="vthumb"><img src="./assets/v7_demo_spatial.jpg" alt="Artemis Spatial Spinal Cord Demo" /><span class="vplay">&#9654;</span></div>
         <div><b>Spatial Workbench (1:05)</b><span>GSE312910 &middot; 16 spinal cord sections &middot; 6 spatial domains</span></div>
@@ -1252,24 +1265,51 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
 • Share the "You read my mind" moment and click any of the 3 video cards to play real recorded Artemis product demos directly inside the keynote.</aside>
 </section>
 
-<section class="scene side" id="s-ask" data-f="ask" data-title="If You Invest Today ($1M)" aria-label="23 of 23">
+<section class="scene split" id="s-proxima-io360" data-f="field" data-title="PROXIMA, IO360° 2027 & Matched H&E" aria-label="23 of 24">
   <div class="copy">
-    <p class="k r">If you invest today &middot; Raising $1 million</p>
+    <p class="k r">Peer-reviewed momentum &middot; PROXIMA &middot; IO360&deg; 2027</p>
+    <h2 class="r">Matched H&amp;E to spatial, open science, and bespoke lab tooling.</h2>
+    <p class="sub r">Both Artemis abstracts &mdash; <span class="hl">NicheFlux</span> (spatial program flow) and <span class="hl">StainBrain</span> (matched H&amp;E-to-spatial pathology) &mdash; were accepted for <strong>IO360&deg; 2027</strong> (March 16&ndash;18), alongside our <strong>PROXIMA</strong> spatial manuscript.</p>
+    <div class="cta-row r">
+      <button type="button" class="portal-btn" data-play-vid="./assets/v9_demo_gbm_tam.mp4" data-vid-title="Artemis Spatial Portal · Glioblastoma Xenium 315-plex (69,619 cells · Matched snRNA-seq)">&#9654; Watch GBM Xenium Portal Live (1:10)</button>
+      <a class="portal-btn ghost" href="https://logan196.github.io/artemis-spatial-workbench-gbm/" target="_blank" rel="noopener">Open Matched Spatial Portal &#8599;</a>
+    </div>
+    <p class="src r">IO360&deg; 2027 accepted posters (NicheFlux + StainBrain) &middot; PROXIMA v2 manuscript &middot; Custom UTSW Scherer Lab CLI portal.</p>
+  </div>
+  <div class="vis r">
+    <div class="prox-grid">
+      <button type="button" class="pfig" data-play-vid="./assets/v9_demo_gbm_tam.mp4" data-vid-title="Artemis Spatial Portal · Glioblastoma Xenium 315-plex (69,619 cells · Matched snRNA-seq)">
+        <img src="./assets/v9_demo_gbm_tam.jpg" alt="Artemis BioLabs Spatial Portal Glioblastoma Xenium 315-plex 69,619 cells" />
+        <div><b>Matched Spatial &amp; snRNA-seq TAM Portal &#9654;</b><span>69,619 GBM cells &middot; UMAP + Spatial + Method Leaderboard + Copilot</span></div>
+      </button>
+      <div class="pfig">
+        <img src="./assets/v9_scherer_cli.jpg" alt="Bespoke Scherer Lab Portal CLI welcome.py" />
+        <div><b>Bespoke Lab Software (UTSW Scherer Lab)</b><span>Custom lab-branded CLI &amp; interactive portals every PI actually uses</span></div>
+      </div>
+    </div>
+  </div>
+  <aside class="note">• Highlight peer-reviewed external validation: both Artemis posters (NicheFlux + StainBrain matched H&E-to-spatial) are accepted at IO360° 2027 (March 16–18), alongside the PROXIMA spatial manuscript.
+• Click the glowing 69,619-cell GBM Xenium 315-plex portal card to play the live TAM vs astrocyte leaderboard video right inside the deck.</aside>
+</section>
+
+<section class="scene side" id="s-ask" data-f="ask" data-title="If You Invest Today ($1M)" aria-label="24 of 24">
+  <div class="copy">
+    <p class="k r">If you invest today &middot; Raising $1 million Seed</p>
     <h2 class="r">Scale to $100K+/mo &mdash; where data becomes discovery.</h2>
     <p class="adp-vision r">ADP pays 1 in 5 Americans. <span>Artemis will analyze 1 in 3 spatial datasets</span> &mdash; replacing core services supporting 100+ labs.</p>
-    <p class="sub r">Both of us are 23. We want investors who bring <span class="hl">warm intros &amp; mentorship</span> as we scale fast.</p>
     <div class="ask-grid r">
-      <div class="arow"><b>PhD Interns</b><span>Hire PhD &amp; comp-bio interns across top institutions with <code>.edu</code> school emails to grow rapidly inside labs.</span></div>
-      <div class="arow"><b>5 Biotech Clients</b><span>Penetrate biotech ($20K+ contracts) alongside academic retainers &rarr; <span class="hl">$100K+ / month</span> on $1M raised.</span></div>
-      <div class="arow"><b>Workbench + HPC</b><span>Hosted platform mass adoption + dedicated compute so every lab engagement hardens into software.</span></div>
-      <div class="arow"><b>Partner With Us</b><span>Warm biotech &amp; PI intros, operational mentorship, and conviction behind two Caltech founders at 23.</span></div>
+      <div class="arow"><b>Rapid Scale Plan</b><span>Deploy PhD &amp; comp-bio interns with <code>.edu</code> emails inside target institutions + close <strong>5 biotech clients</strong> ($20K+ deals) &rarr; <span class="hl">$100K+/mo MRR</span>.</span></div>
+      <div class="arow"><b>Beat Phylo Bio &amp; Wrappers</b><span>Generic AI bio tools (like Phylo Bio) break on noisy tissue. We win with <strong>100+ parallel deterministic containers</strong>, Lab-in-the-Loop portals &amp; matched H&amp;E foundation models.</span></div>
+      <div class="arow"><b>Workbench + HPC</b><span>Dedicated compute &amp; hosted platform adoption so every lab engagement compiles into compounding software.</span></div>
+      <div class="arow"><b>What We Seek</b><span>High-conviction partners who bring <span class="hl">warm biotech &amp; institutional intros</span> and operational mentorship to scale fast.</span></div>
     </div>
     <p class="hunt-close r">Join the hunt. &middot; <em>Where data becomes discovery.</em></p>
     <p class="src r">logan@artemislabs.bio &middot; artemislabs.bio</p>
   </div>
-  <aside class="note">• Close directly and personally: both Logan and Bella are 23, already at $30K in month 2 across 8 premier institutions.
-• If you invest today ($1M): we hire PhD interns at target institutions with .edu school emails to rapidly scale lab onboarding (Airbnb playbook), land 5 biotech clients ($20K+ deals) alongside academic retainers, and scale past $100K+/month.
-• Make the partnership ask clear: we want investors who actively help with warm intros and mentorship — join the hunt.</aside>
+  <aside class="note">• Close with total command: $30K in month 2 across 10+ institutions, $180M+ NIH-funded scientific network.
+• Plan to scale & stay ahead of Phylo Bio / generic AI wrappers: PhD interns with .edu emails inside labs + 5 biotech clients ($20K+ deals) → $100K+/month on $1M raised, hardened into hosted Workbench + HPC.
+• Category vision: ADP pays 1 in 5 Americans; Artemis will analyze 1 in 3 spatial datasets — replacing core services supporting 100+ labs.
+• Partner ask: we want investors who actively bring warm biotech/institutional intros and mentorship.</aside>
 </section>
 
 
