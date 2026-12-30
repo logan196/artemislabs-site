@@ -688,6 +688,22 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
 .act-grid4 .act-card img{height:270px;object-position:center 22%}
 @media (max-aspect-ratio:1/1){.sb-grid4,.bvs-grid,.act-grid4{grid-template-columns:1fr}.bvs-imgs{grid-template-columns:1fr}}
 
+
+.exp-flow{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:8px;align-items:center;margin:14px 0 4px}
+.exp-flow div{padding:8px 10px;border-radius:8px;background:rgba(10,18,18,.9);border:1px solid rgba(83,214,186,.24)}
+.exp-flow div.hi{background:rgba(83,214,186,.10);border-color:var(--teal)}
+.exp-flow span{display:block;font:700 8.5px/1 var(--mono);color:var(--dim);letter-spacing:.05em}
+.exp-flow div.hi span{color:var(--teal)}
+.exp-flow b{display:block;margin-top:3px;font:600 11px/1.25 var(--sans);color:var(--ink)}
+.exp-flow i{font-style:normal;color:var(--teal);font-weight:700;font-size:14px}
+.pal-row{display:flex;align-items:center;gap:12px;margin:6px 0 10px}
+.pal-eq{font:700 10.5px/1 var(--mono);color:var(--teal);letter-spacing:.08em}
+#s-multiomics-arch.scene{flex-direction:column;justify-content:center;align-items:flex-start;padding:34px 5vw 54px}
+#s-multiomics-arch .copy{max-width:none;margin-bottom:8px}
+.mo-wrap{width:100%;max-width:1300px}
+.mo-cv{width:100%;height:560px;display:block;border-radius:12px;background:rgba(5,10,10,.92);border:1px solid rgba(83,214,186,.22)}
+@media (max-aspect-ratio:1/1){.exp-flow{grid-template-columns:1fr}.exp-flow i{display:none}.mo-cv{height:420px}}
+
 </style>
 </head>
 <body>
@@ -695,7 +711,7 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
 <canvas id="cv" aria-hidden="true"></canvas>
 
 <!-- 1. WELCOME TO OUR LABS (Isometric Architectural HPC Visual + Real Tech Logos) -->
-<section class="scene side" id="s-open" data-f="cover" data-title="Artemis BioLabs" aria-label="1 of 28">
+<section class="scene side" id="s-open" data-f="cover" data-title="Artemis BioLabs" aria-label="1 of 29">
   <div class="copy">
     <p class="k r">Artemis BioLabs &middot; Where data becomes discovery</p>
     <h1 class="r">Where data becomes discovery.</h1>
@@ -705,7 +721,7 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
 • We are NOT an AI SaaS wrapper — we are an accelerated computational biology team taking on the biggest, most expansive questions in medicine (glioblastoma, colorectal cancer, spatial immunology) so clinicians can make faster, better-informed decisions.</aside>
 </section>
 
-<section class="scene split" id="s-mythos" data-f="field" data-title="Why Artemis · The Hunt" aria-label="2 of 28">
+<section class="scene split" id="s-mythos" data-f="field" data-title="Why Artemis · The Hunt" aria-label="2 of 29">
   <div class="copy">
     <p class="k r">Why Artemis &middot; Goddess of the Hunt</p>
     <h2 class="r">Modern biology doesn’t lack data &mdash; it lacks the hunter.</h2>
@@ -721,7 +737,7 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
 • Every modern lab already owns terabytes of sequencing, spatial, and imaging data. What wins in medicine is the precision hunter — Artemis — turning noise into a verified therapeutic discovery.</aside>
 </section>
 
-<section class="scene split" id="s-problem" data-f="field" data-title="The Data Bottleneck" aria-label="3 of 28">
+<section class="scene split" id="s-problem" data-f="field" data-title="The Data Bottleneck" aria-label="3 of 29">
   <div class="copy">
     <p class="k r">The computational bottleneck</p>
     <h2 class="r">The rate at which we generate biological data has outpaced our capacity to interrogate it.</h2>
@@ -740,7 +756,7 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
 • In glioblastoma (~15 mo median survival) or colorectal cancer (#1 cancer killer under 50), a 6-month analysis queue costs real patient lives.</aside>
 </section>
 
-<section class="scene side" id="s-gliabench" data-f="tissue" data-title="GliaBench · Hypoxia Vote" aria-label="4 of 28">
+<section class="scene side" id="s-gliabench" data-f="tissue" data-title="GliaBench · Hypoxia Vote" aria-label="4 of 29">
   <div class="copy">
     <p class="k r">GliaBench &middot; UCSF &middot; Cedars-Sinai &middot; Stanford</p>
     <h2 class="r">12 algorithms, 1 question, 0 consensus.</h2>
@@ -762,7 +778,7 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
 • Click the Hypoxia Vote toggle live on screen while referencing the compact BANKSY AT4 domain proof (620 µm infiltrated cortex down to 6 µm hypoxic core).</aside>
 </section>
 
-<section class="scene split" id="s-loop" data-f="field" data-title="Lab-in-the-Loop" aria-label="5 of 28">
+<section class="scene split" id="s-loop" data-f="field" data-title="Lab-in-the-Loop" aria-label="5 of 29">
   <div class="copy">
     <p class="k r">The Artemis Learning Loop</p>
     <h2 class="r">Predict first. Measure independently. Score transparently. Learn what failed.</h2>
@@ -783,7 +799,7 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
   <aside class="note">• Renovated 5-stage scientific learning loop with clean custom icons inside every stage: Design (regulatory DNA) → Build (cells/models) → Predict (frozen padlock before readout) → Test (spatial multi-omics) → Refine (transparently score & inspect failures).</aside>
 </section>
 
-<section class="scene split" id="s-marr" data-f="field" data-title="Marr & Krakauer · Fixing Comp Bio’s Bias" aria-label="6 of 28">
+<section class="scene split" id="s-marr" data-f="field" data-title="Marr & Krakauer · Fixing Comp Bio’s Bias" aria-label="6 of 29">
   <div class="copy">
     <p class="k r">Our scientific framework &middot; Marr (1982) &middot; Krakauer et al., <em>Neuron</em> (2017)</p>
     <h2 class="r">Applying Marr’s three levels to fix biology’s epistemological bias.</h2>
@@ -810,7 +826,7 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
 • Panel C: Epistemological bias — modern wet labs spend billions generating Level 3 data (manipulation) while starving Levels 1 & 2 (understanding). Artemis directly closes that gap.</aside>
 </section>
 
-<section class="scene split" id="s-hunt" data-f="field" data-title="The Bioinformatics Design Engine" aria-label="7 of 28">
+<section class="scene split" id="s-hunt" data-f="field" data-title="The Bioinformatics Design Engine" aria-label="7 of 29">
   <div class="copy">
     <p class="k r">The Bioinformatics Design Engine &middot; Lab-in-the-Loop</p>
     <h2 class="r">One deterministic engine for every multi-omic dataset.</h2>
@@ -829,7 +845,7 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
   <aside class="note">• Refined Bioinformatics Design Engine visual inspired by our live artemislabs.bio architecture: raw multi-omics enter on the left, pass through parallel containerized R/Python/Nextflow nodes with automated QC gates, and resolve into verified spatial portals and manuscripts on the right.</aside>
 </section>
 
-<section class="scene split" id="s-modalities" data-hash="modalities" data-f="field" data-title="Era of Multi-Omics · 6 Assays" aria-label="8 of 28">
+<section class="scene split" id="s-modalities" data-hash="modalities" data-f="field" data-title="Era of Multi-Omics · 6 Assays" aria-label="8 of 29">
   <div class="copy">
     <p class="k r">The era of multi-omics &middot; New standard in every lab</p>
     <h2 class="r">High-throughput datasets cost $20K+ to generate &mdash; and pour terabytes of data.</h2>
@@ -852,7 +868,7 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
   <aside class="note">• Press ANY of the 7 cards live during investor Q&A to open the full clinical use-case modal showing assay cost, TB data volume, major instrument vendors, meaningful human disease story (rare spinal ataxia, multi-spike vaccines, epilepsy MEA, Northwestern calcium imaging, GBM & Alzheimer's spatial niches, and optogenetics helping a blind patient see again — Sahel et al., Nature Medicine 2021), plus the direct verified PubMed link.</aside>
 </section>
 
-<section class="scene split" id="s-igv-cases" data-f="field" data-title="Clinical Impact · GEO & IGV" aria-label="9 of 28">
+<section class="scene split" id="s-igv-cases" data-f="field" data-title="Clinical Impact · GEO & IGV" aria-label="9 of 29">
   <div class="copy">
     <p class="k r">Clinical impact &middot; Live NCBI GEO explosion (Past 12 months)</p>
     <h2 class="r">7,000+ public multi-omic cohorts landed in 12 months &mdash; ready for clinical answers.</h2>
@@ -880,7 +896,7 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
 • The live IGV chromatin browser below illustrates how Artemis interrogates H3K27me3/H3K4me3 peaks (like our Harvard/HHMI Moazed Lab CUT&Tag reanalysis) and turns raw genomic tracks into clinical drug targets. Every button on the left opens a live clinical portal.</aside>
 </section>
 
-<section class="scene wide" id="s-gallery" data-f="field" data-title="Shipping Products · 5 Applications" aria-label="10 of 28">
+<section class="scene wide" id="s-gallery" data-f="field" data-title="Shipping Products · 5 Applications" aria-label="10 of 29">
   <div class="copy">
     <p class="k r">What we actually ship &middot; Concrete clinical &amp; lab applications</p>
     <h2 class="r">Real shipping tools replacing slow cores &amp; manual bottlenecks.</h2>
@@ -940,7 +956,7 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
 5. Flow Core Drop-In Gating: why hire a whole person or wait on a core just to gate your cells? Drop in the .fcs file.</aside>
 </section>
 
-<section class="scene wide" id="s-gtm" data-f="field" data-title="How We Win Labs Rapidly · Storyboard" aria-label="11 of 28">
+<section class="scene wide" id="s-gtm" data-f="field" data-title="How We Win Labs Rapidly · Storyboard" aria-label="11 of 29">
   <div class="copy">
     <p class="k r">Our GTM flywheel &middot; Why elite PIs trust us &amp; hand over all their data</p>
     <h2 class="r">Zero cold pitches. We prove value on their published data first.</h2>
@@ -961,7 +977,7 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
 4. They say "You read my mind" and hand over ALL their unpublished datasets and biotech spinouts.</aside>
 </section>
 
-<section class="scene wide" id="s-banksy-vstain" data-f="field" data-title="BANKSY & Virtual Protein Staining" aria-label="12 of 28">
+<section class="scene wide" id="s-banksy-vstain" data-f="field" data-title="BANKSY & Virtual Protein Staining" aria-label="12 of 29">
   <div class="copy">
     <p class="k r">Flagship spatial breakthroughs &middot; Domain segmentation &amp; virtual staining</p>
     <h2 class="r">BANKSY spatial domains &amp; virtual protein staining across entire cohorts.</h2>
@@ -998,7 +1014,7 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
 2. Virtual Protein Staining (Rivenson et al., Nature Biomedical Engineering 2019; Burlingame et al., Science Advances 2020): labs stain just 5 slides for target proteins once, and Artemis virtually stains those proteins across ALL H&E cohorts — saving months of wet-lab antibody work and $50K+.</aside>
 </section>
 
-<section class="scene side" id="s-oxygen" data-f="tissue" data-b=".45,.03,.53,.9" data-t=".35,.02,.62,.32" data-title="GBM Workspace · UCSF" aria-label="13 of 28">
+<section class="scene side" id="s-oxygen" data-f="tissue" data-b=".45,.03,.53,.9" data-t=".35,.02,.62,.32" data-title="GBM Workspace · UCSF" aria-label="13 of 29">
   <img class="shot" src="./assets/v5_03.jpg" alt="126,738-cell glioblastoma tumor section mapped by oxygen gradient">
   <ul class="key r">
     <li><b style="background:#ff4038"></b>Hypoxic core</li>
@@ -1026,7 +1042,7 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
 126,738 individual glioblastoma cells rendered interactively so a surgeon or wet-lab PI can inspect the hypoxic core, transition ring, and immune infiltrates directly in the browser. Click "Launch Real GBM Workspace" to open it live.</aside>
 </section>
 
-<section class="scene side" id="s-traction" data-f="traction" data-title="Traction ($30K)" aria-label="14 of 28">
+<section class="scene side" id="s-traction" data-f="traction" data-title="Traction ($30K)" aria-label="14 of 29">
   <div class="copy">
     <p class="k r">Traction &middot; Real academic &amp; clinical demand</p>
     <h2 class="r">$13K month one. $30K month two.</h2>
@@ -1047,7 +1063,7 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
 • $13K in month 1, $30K in month 2, under $1K month-1 overhead. Labs start with a $3K scoped pilot and convert into recurring $5K/mo comp-bio team retainers.</aside>
 </section>
 
-<section class="scene split" id="s-portals-proof" data-f="field" data-title="Live Portals · Zaky & Burda" aria-label="15 of 28">
+<section class="scene split" id="s-portals-proof" data-f="field" data-title="Live Portals · Zaky & Burda" aria-label="15 of 29">
   <div class="copy">
     <p class="k r">Proof in production &middot; Replacing 6-month static PDFs</p>
     <h2 class="r">From static PDFs that took 6 months to live interactive portals in days.</h2>
@@ -1077,7 +1093,7 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
 • Dr. Joshua Burda (Cedars-Sinai, $3.4M NIH): Artemis resolved 102,666 spinal-cord sub-spots separating day-3 CCN1 vs day-28 GLIPR2 astrocyte programs; he actively shared his raw single-nucleus bundle and joined GliaBench.</aside>
 </section>
 
-<section class="scene split" id="s-yale" data-f="field" data-title="Yale University · Active Labs" aria-label="16 of 28">
+<section class="scene split" id="s-yale" data-f="field" data-title="Yale University · Active Labs" aria-label="16 of 29">
   <div class="copy">
     <p class="k r">Institutional depth &middot; Yale School of Medicine</p>
     <div style="margin:6px 0 12px" class="r"><span class="lp lp-big"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAfQAAADZCAMAAADhTTLkAAAAIGNIUk0AAHomAACAhAAA+gAAAIDoAAB1MAAA6mAAADqYAAAXcJy6UTwAAAMAUExURQAAAAAzZgA2bAA1awA1awA1agA1agA0agA1awAAgAA3bwA1awA1bAA1awA1awA6aAA2awA1bAA0agA1awA1awAxbQA1agA1awA1awAudAA1awA1aQA7YgA1bQA1awA1awA2bAA1bAA1agAragA1agAzZgA1awA1awA1awA1agA1aQA0agA1awA1agA1awA1awAkbQA1awA4agA1awA1awA0bAA1bAA3bQAzbAA1bAA1awA1agA2awA1awA8aQA0awA1awArgAA2awA1awA1awA2agA0awA2bAA1awA1awA1awA1awA2awA0agA0bAA0aAAzZgA5cQA0bQA1agA2bAA1awA1awA1awA1awA0awA0agA0awAzawA1awAxawA1agA1agA1awA1agAzZgA3bQA2awA2bAA2awA1awA0bAAzZgA3bgA1awA0bAA3aQA2awA1bAA1awA1agA1bAA1awA1awA1bAA5aAAAAAA1bAA0awA1agA2awA2awA1awA2awA1agA1bAA1awA3bQBAYAA1awA2awA0bAA1awA1awA0bAA0awA1awA1awAzawAzbwA1agA1awA1awA1bAA1awAzbQA1awA1awA0bQA2bABVVQA1agBAgAA2bAA0bAA1awA1awA2bAA1awA0bAA1agA1agA0awA1awA2awA0agA0agA1agA1awA0awA0agA0aQA1bAA1awA4aAA2bAA1awA1agA0awA1agA2awA2awA1awAxbAA1agA2awAwcAA1awA1awA2awA1awA1awA1bAA1awA2bAA1awA2bQA2bQA1bAA2bAA1awA2awA2awAzagA1awA2awA2awAzbAA1awA0agA1awA2aQA3aQA0agA0awAyagA1awA3agA1awA2awA0bAA2bAA1awA3agA1awA0awA5cQA0awA0awA2bAA2bAA1awA0awA1awA1awA1agA1awA1awA1awA2awA3aQA1bAA0awA1agA1awA1awA1awA2bAA0agA1awA1awA1a0iVT1wAAAD/dFJOUwAZVZnVMBiJ4gIXkcz+PhaYV5fXnxVNiNAL7SINRP38R2+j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" alt="Yale University" /></span></div>
@@ -1108,7 +1124,7 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
   <aside class="note">• Dedicated Yale University footprint showing horizontal lab-by-lab expansion: Dr. Bluma Lesch (Yale Genetics, $4.5M NIH / $1.63M/yr) and Dr. Heidi Zapata (Yale Internal Medicine, active paid pilot on GSE353279 NLRP3 inflammasome & mitochondrial aging).</aside>
 </section>
 
-<section class="scene split" id="s-monack" data-f="field" data-title="Land &amp; Expand (Stanford)" aria-label="17 of 28">
+<section class="scene split" id="s-monack" data-f="field" data-title="Land &amp; Expand (Stanford)" aria-label="17 of 29">
   <div class="copy">
     <p class="k r">How we get revenue · Stanford</p>
     <h2 class="r">One public-data hunt unlocks a 5-year R01</h2>
@@ -1138,11 +1154,18 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
 3. Result: immediate trust -> Year 1 of a 5-year NIH R01 through 2031. And at UCSF, another lab replaced its in-house bioinformatician and stayed with Artemis.</aside>
 </section>
 
-<section class="scene split" id="s-biotech-pis" data-f="field" data-title="PIs Who Built Biotechs" aria-label="18 of 28">
+<section class="scene split" id="s-biotech-pis" data-f="field" data-title="PIs Who Built Biotechs" aria-label="18 of 29">
   <div class="copy">
     <p class="k r">Our academic wedge IS venture-backed biotech</p>
     <h2 class="r">The PIs we meet don’t stay in academia &mdash; they launch biotechs.</h2>
     <p class="sub r">Winning elite wet-lab PIs puts Artemis directly inside <span class="hl">spinouts, Series A therapeutic pipelines, and SABs</span> from day one &mdash; zero cold enterprise CAC.</p>
+        <div class="exp-flow r">
+      <div><span>MO 1&ndash;2</span><b>Land in PI’s Lab</b></div>
+      <i>&rarr;</i>
+      <div><span>MO 3&ndash;4</span><b>Own Their Data &amp; Portal</b></div>
+      <i>&rarr;</i>
+      <div class="hi"><span>MO 6</span><b>Inside Their Biotech Spinout</b></div>
+    </div>
     <div class="bpi-stat r"><div><strong>6+</strong><span>Biotech-founding PIs already met</span></div><div><strong>3</strong><span>Direct biotech deals in pipeline</span></div></div>
     <p class="src r">Direct commercial threads: General Metabolics &middot; CalciMedica &middot; Sapience Therapeutics.</p>
   </div>
@@ -1207,7 +1230,7 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
   <aside class="note">• Visual proof that academic PIs are NOT a dead-end market — they ARE the biotech founders, Third Rock/OpenAI-backed company creators, and therapeutic deans. Every card shows their face, institution, and real biotech company.</aside>
 </section>
 
-<section class="scene split" id="s-timing" data-f="field" data-title="Why Now · Bill Gross (42%)" aria-label="19 of 28">
+<section class="scene split" id="s-timing" data-f="field" data-title="Why Now · Bill Gross (42%)" aria-label="19 of 29">
   <div class="copy">
     <p class="k r">Why now &middot; Bill Gross (Idealab, 200+ startups)</p>
     <div class="forbes-card r">
@@ -1230,26 +1253,33 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
 • Artemis could not have existed 3 years ago: spatial/multi-omics runs just became routine, the 2023 NIH public-data mandate opened NCBI GEO, and frontier compute + deterministic containers finally make parallel biological proof economical.</aside>
 </section>
 
-<section class="scene split" id="s-moat" data-f="field" data-title="AI Tailwind · 100-Agent GBM Proof" aria-label="20 of 28">
+<section class="scene split" id="s-moat" data-f="field" data-title="Palantir for Biology · FDE Model" aria-label="20 of 29">
   <div class="copy">
-    <p class="k r">AI tailwind &middot; Not AI risk &middot; $3.5B US academic TAM</p>
+    <p class="k r">Palantir for biology &middot; Forward-Deployed Scientists (FDE Model)</p>
+    <div class="pal-row r">
+      <span class="lp"><img src="data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20180%2034%22%3E%3Ccircle%20cx%3D%2217%22%20cy%3D%2214%22%20r%3D%228.5%22%20fill%3D%22none%22%20stroke%3D%22%2309201d%22%20stroke-width%3D%222.8%22/%3E%3Cpath%20d%3D%22M9%2027%20L17%2023%20L25%2027%22%20fill%3D%22none%22%20stroke%3D%22%2309201d%22%20stroke-width%3D%222.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3Ctext%20x%3D%2234%22%20y%3D%2223%22%20font-family%3D%22Inter%2CHelvetica%2CArial%2Csans-serif%22%20font-weight%3D%22700%22%20font-size%3D%2219%22%20letter-spacing%3D%221.2%22%20fill%3D%22%2309201d%22%3EPALANTIR%3C/text%3E%3C/svg%3E" alt="Palantir" /></span>
+      <span class="pal-eq">FOR COMPUTATIONAL BIOLOGY</span>
+    </div>
     <h2 class="r">As token costs fall, our biological certainty compounds.</h2>
-    <p class="sub r">Cheaper frontier models don’t replace Artemis &mdash; they multiply our edge. Instead of benchmarking <span class="hl">12 algorithms</span>, falling compute lets us run <span class="hl">100+ parallel container agents</span> to isolate truly malignant cells in glioblastoma.</p>
+    <p class="sub r">We aren’t solving whether AI can write code &mdash; we know models are good at that. We defend <span class="hl">HOW and WHAT code to run</span> alongside subject-matter experts (our clients), scaling from 12 algorithms to <strong>100+ parallel container benchmarks</strong> to isolate malignant GBM cells.</p>
     <div class="bpi-stat r"><div><strong>12 &rarr; 100+</strong><span>Parallel benchmarks per tumor slice</span></div><div><strong>$3.5B</strong><span>US academic TAM (58,600 labs)</span></div></div>
-    <p class="src r">Every lab engagement hardens deterministic R, Python &amp; Nextflow QC gates into reusable software (Airbnb concierge &rarr; platform playbook).</p>
+    <p class="src r">Forward-Deployed Computational Biologist (FDE) model &rarr; every lab engagement hardens deterministic containers into hosted platform software.</p>
   </div>
   <div class="vis r">
     <div class="hero-cv-wrap">
       <canvas id="cv-agents100" class="hero-cv" aria-label="Animated parallel agent swarm showing falling token costs enabling 100+ simultaneous algorithm benchmarks to isolate malignant glioblastoma cells"></canvas>
     </div>
   </div>
-  <aside class="note">• Directly crushes the #1 skeptical VC question ("Won't frontier AI wipe you out?"):
-• No — Jevons Paradox applies directly to biological certainty. As token and compute costs plummet, Artemis doesn't shrink; we go from benchmarking 12 algorithms to deploying 100+ containerized agents in parallel to pinpoint malignant GBM cells with zero hallucination.</aside>
+  <aside class="note">• Frame Artemis explicitly as Palantir for Biology (Forward-Deployed Engineer / Scientist model):
+• We are NOT trying to prove AI can write code — we know models are good at writing code.
+• We defend HOW and WHAT code to run to meaningfully develop novel biology alongside subject-matter experts (our clients).
+• And as token costs plummet, we go from benchmarking 12 algorithms to 100+ parallel container agents isolating malignant glioblastoma cells.</aside>
 </section>
 
-<section class="scene split" id="s-about" data-f="field" data-title="About Me · Chopped → GBM" aria-label="21 of 28">
+<section class="scene split" id="s-about" data-f="field" data-title="About Me · Chopped → GBM" aria-label="21 of 29">
   <div class="copy">
     <p class="k r">About me &middot; Chopped Junior S5 (“Why So Blue?”)</p>
+    <blockquote class="pi-quote r" style="margin:6px 0 12px">“In the era of multi-omics, the bottleneck is no longer generating data &mdash; it’s knowing which biological question to ask.”</blockquote>
     <h2 class="r">From mystery basket to glioblastoma.</h2>
     <p class="sub r">Competing on <em>Chopped Junior</em> taught me to turn chaotic ingredients into one coherent dish under pressure. Today we organize <span class="hl">CosMx, GEO, 10x, proteomics, lipidomics &amp; WGS</span> into one clinical finding. Today that same curiosity drives one surgical question: <span class="hl">which cells left behind by a surgeon drive glioblastoma recurrence?</span></p>
     <div class="cj-row r">
@@ -1267,7 +1297,19 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
 • Watch the animation on the right: every glioblastoma lab faces a multi-omics mystery basket — CosMx, NCBI GEO, 10x, proteomics, lipidomics, WGS — and Artemis organizes all of it into one clinically actionable finding.</aside>
 </section>
 
-<section class="scene split" id="s-founders" data-f="field" data-title="Founders · Thesis & Pedigree" aria-label="22 of 28">
+<section class="scene wide" id="s-multiomics-arch" data-f="field" data-title="How Multi-Omics Integration Works" aria-label="22 of 29">
+  <div class="copy">
+    <p class="k r">Systems biology &middot; From raw samples to clinical mechanism</p>
+    <h2 class="r">How Artemis integrates multi-omics end-to-end.</h2>
+  </div>
+  <div class="mo-wrap r">
+    <canvas id="cv-multiomics" class="mo-cv" aria-label="Animated 4-tier multi-omics integration architecture showing sampling, 5 omics modalities, live QC, horizontal and vertical integration, and clinical applications including survival subtyping and drug discovery"></canvas>
+  </div>
+  <p class="src r">End-to-end integration across Genomics, Epigenomics, Spatial Transcriptomics, Proteomics &amp; Metabolomics &rarr; Cancer Subtyping, Biomarkers &amp; Drug Discovery.</p>
+  <aside class="note">• Tasteful animated walkthrough of how modern multi-omics actually connects from wet-lab sampling through 5 omics modalities (Genomics, Epigenomics, Transcriptomics, Proteomics, Metabolomics), deterministic QC + horizontal/vertical integration (Harmony, ComBat, Bayesian networks, NMF), straight into clinical survival subtyping, biomarker discovery, and drug development.</aside>
+</section>
+
+<section class="scene split" id="s-founders" data-f="field" data-title="Founders · Thesis & Pedigree" aria-label="23 of 29">
   <div class="copy">
     <p class="k r">Founders &middot; Both 23 &middot; Caltech-led</p>
     <h2 class="r">Built by scientists who lived both the wet lab and the code.</h2>
@@ -1305,7 +1347,7 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
   <aside class="note">• Highlight both where Logan and Bella actually trained and worked (Caltech, Columbia, USC Keck, Pfizer, A2 Biotherapeutics, Johns Hopkins, Cedars-Sinai, OHSU) and Logan's Caltech senior thesis bridging the Shapiro Lab (ultrasound gas vesicles) and Zernicka-Goetz Lab (ETiX synthetic embryos — 285,640 cells, live Virtual Embryo Workbench linked directly).</aside>
 </section>
 
-<section class="scene wide" id="s-faces" data-f="field" data-title="Real Scientists · Real Questions ($180M+ NIH)" aria-label="23 of 28">
+<section class="scene wide" id="s-faces" data-f="field" data-title="Real Scientists · Real Questions ($180M+ NIH)" aria-label="24 of 29">
   <div class="copy">
     <p class="k r">The scientists behind Artemis &middot; $180M+ live-verified NIH research funding</p>
     <h2 class="r">Artemis hunts for answers inside the data scientists already have.</h2>
@@ -1353,7 +1395,7 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
   <aside class="note">• Introduce each scientist by the real human/clinical question Artemis helped them interrogate in data they already had — from GBM surgical recurrence (Young) and spinal-cord sensory recovery (Burda) to dental pulp healing (Zaky), adiponectin secretome (Scherer), metastatic prostate niches (Keller), and organoid epigenetics (Kelleher).</aside>
 </section>
 
-<section class="scene split" id="s-xenium-snrna" data-f="field" data-title="Xenium vs snRNA-seq · Cost & Savings" aria-label="24 of 28">
+<section class="scene split" id="s-xenium-snrna" data-f="field" data-title="Xenium vs snRNA-seq · Cost & Savings" aria-label="25 of 29">
   <div class="copy">
     <p class="k r">Assay economics &middot; Spatial (Xenium) vs snRNA-seq</p>
     <h2 class="r">Saving labs $15K&ndash;$30K per cohort by knowing when spatial alone is enough.</h2>
@@ -1381,7 +1423,7 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
 • Janesick et al. (Nature Communications 2023, PMID 38114474) established the integrated benchmark. By pairing Xenium with public reference atlases and 3 parallel pipelines, Artemis helps PIs save $15K–$30K/cohort and preserve irreplaceable human tumor tissue.</aside>
 </section>
 
-<section class="scene split" id="s-wedge-demos" data-f="field" data-title="Start Narrow · 34x Growth & Live Videos" aria-label="25 of 28">
+<section class="scene split" id="s-wedge-demos" data-f="field" data-title="Start Narrow · 34x Growth & Live Videos" aria-label="26 of 29">
   <div class="copy">
     <p class="k r">Where we start &middot; 34&times; spatial growth (2020&ndash;2025)</p>
     <h2 class="r">Start narrow: labs that map tissue &mdash; 50,043 NIH-funded PIs.</h2>
@@ -1422,7 +1464,7 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
 • Share the "You read my mind" moment and click any of the 3 video cards to play real recorded Artemis product demos directly inside the keynote.</aside>
 </section>
 
-<section class="scene split" id="s-proxima-io360" data-f="field" data-title="PROXIMA, IO360° 2027 & Matched H&E" aria-label="26 of 28">
+<section class="scene split" id="s-proxima-io360" data-f="field" data-title="PROXIMA, IO360° 2027 & Matched H&E" aria-label="27 of 29">
   <div class="copy">
     <p class="k r">Peer-reviewed momentum &middot; PROXIMA &middot; IO360&deg; 2027</p>
     <h2 class="r">Matched H&amp;E to spatial, open science, and bespoke lab tooling.</h2>
@@ -1453,7 +1495,7 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
 • Click the glowing 69,619-cell GBM Xenium 315-plex portal card to play the live TAM vs astrocyte leaderboard video right inside the deck.</aside>
 </section>
 
-<section class="scene wide" id="s-in-action" data-f="field" data-title="Us in Action · On the Ground" aria-label="27 of 28">
+<section class="scene wide" id="s-in-action" data-f="field" data-title="Us in Action · On the Ground" aria-label="28 of 29">
   <div class="copy">
     <p class="k r">On the ground &middot; Inside cores, wet labs &amp; campuses</p>
     <h2 class="r">We don’t pitch from afar &mdash; we work right where the data is made.</h2>
@@ -1479,7 +1521,7 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
   <aside class="note">• Real field photos of Artemis in action: meeting PIs face-to-face, inside live Illumina NovaSeq X genomics cores, at the wet-lab biosafety bench, and on campus at Stanford Wu Tsai / ChEM-H.</aside>
 </section>
 
-<section class="scene side" id="s-ask" data-f="ask" data-title="If You Invest Today ($1M)" aria-label="28 of 28">
+<section class="scene side" id="s-ask" data-f="ask" data-title="If You Invest Today ($1M)" aria-label="29 of 29">
   <div class="copy">
     <p class="k r">If you invest today &middot; Raising $1 million Seed</p>
     <h2 class="r">Scale to $100K+/mo &mdash; where data becomes discovery.</h2>
@@ -3266,6 +3308,183 @@ Promise.race([fonts, new Promise(r => setTimeout(r, 2500))]).then(start);
     }
   }
 
+
+  // --- SLIDE 21: TASTEFUL 60FPS 4-TIER MULTI-OMICS INTEGRATION ARCHITECTURE (#cv-multiomics) ---
+  function drawMultiOmics(t){
+    const cv = document.getElementById('cv-multiomics');
+    if(!cv || !cv.closest('.scene.on')) return;
+    const f = fitCanvas(cv); if(!f) return;
+    const { ctx, W, H } = f;
+    ctx.clearRect(0, 0, W, H);
+    const leftX = 112, padR = 16, cw = W - leftX - padR;
+    const tiers = [
+      { lbl: '01 · COLLECTION', h: H*0.18, y: 8 },
+      { lbl: '02 · 5 OMICS',    h: H*0.23, y: H*0.21 },
+      { lbl: '03 · INTEGRATE',  h: H*0.28, y: H*0.47 },
+      { lbl: '04 · CLINICAL',   h: H*0.21, y: H*0.77 },
+    ];
+    // Draw tier frames + vertical glowing flow pulses between tiers!
+    tiers.forEach((tr, ti) => {
+      ctx.fillStyle = 'rgba(10,18,18,0.88)';
+      ctx.strokeStyle = ti === 2 ? 'rgba(83,214,186,0.42)' : 'rgba(83,214,186,0.20)';
+      ctx.lineWidth = 1.1;
+      ctx.beginPath(); ctx.roundRect(leftX, tr.y, cw, tr.h, 9); ctx.fill(); ctx.stroke();
+      ctx.fillStyle = ti === 2 ? TEAL : DIM; ctx.font = `700 9px ${MONO}`; ctx.textAlign = 'right';
+      ctx.fillText(tr.lbl, leftX - 12, tr.y + tr.h * 0.54);
+      if(ti < 3){
+        for(let k = 0; k < 4; k++){
+          const fx = leftX + cw * (0.16 + k * 0.22);
+          const py = tr.y + tr.h + ((t * 24 + k * 7) % 14);
+          ctx.fillStyle = TEAL; ctx.globalAlpha = 0.65;
+          ctx.beginPath(); ctx.arc(fx, py, 2.0, 0, Math.PI*2); ctx.fill();
+        }
+        ctx.globalAlpha = 1;
+      }
+    });
+
+    // TIER 1: Sampling -> Sequencing & Mass Spec -> Repositories (NCBI GEO · TCGA · CCLE)
+    const t1 = tiers[0], t1Nodes = [
+      ['HUMAN & MOUSE SAMPLING', 'Blood · Biopsy Tissue · Fluids'],
+      ['DATA ACQUISITION', 'Sequencing · Spatial · Mass Spec'],
+      ['PUBLIC & LAB REPOS', 'NCBI GEO · TCGA · CCLE · TARGET']
+    ];
+    const b1w = (cw - 88) / 3;
+    t1Nodes.forEach((nd, i) => {
+      const bx = leftX + 14 + i * (b1w + 30), by = t1.y + 10, bh = t1.h - 20;
+      ctx.fillStyle = 'rgba(83,214,186,0.06)'; ctx.strokeStyle = 'rgba(83,214,186,0.25)'; ctx.lineWidth = 1;
+      ctx.beginPath(); ctx.roundRect(bx, by, b1w, bh, 7); ctx.fill(); ctx.stroke();
+      ctx.fillStyle = TEAL; ctx.font = `700 9px ${MONO}`; ctx.textAlign = 'left';
+      ctx.fillText(nd[0], bx + 11, by + bh * 0.42);
+      ctx.fillStyle = INK; ctx.font = `500 10px ${MONO}`;
+      ctx.fillText(nd[1], bx + 11, by + bh * 0.74);
+      if(i < 2){
+        const ax = bx + b1w + 4, ay = by + bh * 0.5;
+        ctx.strokeStyle = TEAL; ctx.lineWidth = 1.4;
+        ctx.beginPath(); ctx.moveTo(ax, ay); ctx.lineTo(ax + 22, ay); ctx.stroke();
+        const px = ax + ((t * 32 + i * 9) % 22);
+        ctx.fillStyle = TEAL; ctx.beginPath(); ctx.arc(px, ay, 2.4, 0, Math.PI*2); ctx.fill();
+      }
+    });
+
+    // TIER 2: 5 Omics Technology Pillars with subtle live micro-pulses!
+    const t2 = tiers[1], omics = [
+      ['GENOMICS', 'WGS · WES · scDNA', TEAL],
+      ['EPIGENOMICS', 'ATAC · ChIP · CUT&Tag', BLUE],
+      ['TRANSCRIPTOMICS', 'scRNA · Visium · Xenium', TEAL],
+      ['PROTEOMICS', 'LC-MS · CyTOF · CosMx', AMBER],
+      ['METABOLOMICS', 'LC-MS/MS · NMR', CORAL],
+    ];
+    const b2w = (cw - 76) / 5;
+    omics.forEach((om, i) => {
+      const bx = leftX + 14 + i * (b2w + 12), by = t2.y + 10, bh = t2.h - 20;
+      const pulse = 0.22 + 0.16 * Math.sin(t * 2.4 - i * 0.7);
+      ctx.fillStyle = 'rgba(8,16,16,0.94)'; ctx.strokeStyle = om[2]; ctx.globalAlpha = 0.65 + pulse * 0.5;
+      ctx.beginPath(); ctx.roundRect(bx, by, b2w, bh, 7); ctx.fill(); ctx.stroke(); ctx.globalAlpha = 1;
+      // Subtle top live wave per modality!
+      ctx.strokeStyle = om[2]; ctx.lineWidth = 1.4; ctx.beginPath();
+      for(let s = 0; s <= 20; s++){
+        const u = s / 20, sx = bx + 10 + u * (b2w - 20);
+        const sy = by + 18 + Math.sin(u * Math.PI * 3 + t * 3 + i) * 5;
+        if(s === 0) ctx.moveTo(sx, sy); else ctx.lineTo(sx, sy);
+      }
+      ctx.stroke();
+      ctx.fillStyle = om[2]; ctx.font = `700 8.5px ${MONO}`; ctx.textAlign = 'left';
+      ctx.fillText(om[0], bx + 10, by + bh * 0.60);
+      ctx.fillStyle = DIM; ctx.font = `500 8.5px ${MONO}`;
+      ctx.fillText(om[1], bx + 10, by + bh * 0.84);
+    });
+
+    // TIER 3: 3 Live Animated Integration Mini-Canvases (Quality Control · Horizontal Integration · Vertical Integration)!
+    const t3 = tiers[2], b3w = (cw - 56) / 3;
+    const t3Specs = [
+      ['QUALITY CONTROL', 'RIN · GC Content · Peak Intensity'],
+      ['HORIZONTAL INTEGRATION', 'Harmony · ComBat · Reference Mapping'],
+      ['VERTICAL INTEGRATION', 'Bayesian Network · NMF · Cross-Modal Hub']
+    ];
+    t3Specs.forEach((sp, i) => {
+      const bx = leftX + 14 + i * (b3w + 14), by = t3.y + 10, bh = t3.h - 20;
+      ctx.fillStyle = 'rgba(7,14,14,0.96)'; ctx.strokeStyle = 'rgba(83,214,186,0.34)'; ctx.lineWidth = 1.1;
+      ctx.beginPath(); ctx.roundRect(bx, by, b3w, bh, 8); ctx.fill(); ctx.stroke();
+      ctx.fillStyle = TEAL; ctx.font = `700 9px ${MONO}`; ctx.textAlign = 'left';
+      ctx.fillText(sp[0], bx + 11, by + 17);
+      ctx.fillStyle = DIM; ctx.font = `500 8.5px ${MONO}`;
+      ctx.fillText(sp[1], bx + 11, by + bh - 9);
+
+      const gx = bx + 14, gy = by + 26, gw = b3w - 28, gh = bh - 48;
+      if(i === 0){
+        // Live Phred quality profile bars pulsing smoothly
+        for(let b = 0; b < 14; b++){
+          const hfrac = 0.55 + 0.35 * Math.sin(b * 0.35 + t * 1.6);
+          const x = gx + b * (gw / 14);
+          ctx.fillStyle = hfrac > 0.62 ? 'rgba(83,214,186,0.65)' : 'rgba(240,188,88,0.65)';
+          ctx.fillRect(x, gy + gh * (1 - hfrac), gw / 18, gh * hfrac);
+        }
+      } else if(i === 1){
+        // Horizontal Integration: 3 colored t-SNE/UMAP clusters breathing smoothly
+        const centers = [[0.28, 0.45, TEAL], [0.56, 0.68, BLUE], [0.74, 0.35, CORAL]];
+        centers.forEach((c, ci) => {
+          for(let k = 0; k < 12; k++){
+            const ang = k * 2.39 + t * 0.4 * (ci % 2 ? 1 : -1), rad = 6 + (k % 5) * 3.8;
+            ctx.fillStyle = c[2];
+            ctx.beginPath(); ctx.arc(gx + c[0]*gw + Math.cos(ang)*rad, gy + c[1]*gh + Math.sin(ang)*rad*0.7, 2.0, 0, Math.PI*2); ctx.fill();
+          }
+        });
+      } else {
+        // Vertical Integration: Cross-modal Bayesian/NMF hub linking 5 colored modality nodes!
+        const cx = gx + gw * 0.5, cy = gy + gh * 0.5;
+        for(let k = 0; k < 5; k++){
+          const ang = (k / 5) * Math.PI * 2 + t * 0.25;
+          const nx = cx + Math.cos(ang) * (gw * 0.34), ny = cy + Math.sin(ang) * (gh * 0.40);
+          ctx.strokeStyle = 'rgba(83,214,186,0.45)'; ctx.lineWidth = 1.2;
+          ctx.beginPath(); ctx.moveTo(cx, cy); ctx.lineTo(nx, ny); ctx.stroke();
+          ctx.fillStyle = omics[k][2]; ctx.beginPath(); ctx.arc(nx, ny, 4.2, 0, Math.PI*2); ctx.fill();
+        }
+        ctx.fillStyle = CORAL; ctx.beginPath(); ctx.arc(cx, cy, 6.2, 0, Math.PI*2); ctx.fill();
+      }
+    });
+
+    // TIER 4: 4 Clinical Applications (Live Kaplan-Meier Survival · Biomarker Discovery · Drug Development · Mechanism Exploration)
+    const t4 = tiers[3], b4w = (cw - 64) / 4;
+    const apps = [
+      ['CANCER SUBTYPING', 'Kaplan–Meier Survival'],
+      ['BIOMARKER DISCOVERY', 'Group A vs B Trajectories'],
+      ['DRUG DEVELOPMENT', 'Target & Dose Selection'],
+      ['MECHANISM EXPLORATION', 'Pathway & Niche Causality']
+    ];
+    apps.forEach((ap, i) => {
+      const bx = leftX + 14 + i * (b4w + 12), by = t4.y + 10, bh = t4.h - 20;
+      ctx.fillStyle = 'rgba(83,214,186,0.06)'; ctx.strokeStyle = 'rgba(83,214,186,0.28)'; ctx.lineWidth = 1;
+      ctx.beginPath(); ctx.roundRect(bx, by, b4w, bh, 7); ctx.fill(); ctx.stroke();
+      ctx.fillStyle = TEAL; ctx.font = `700 8.5px ${MONO}`; ctx.textAlign = 'left';
+      ctx.fillText(ap[0], bx + 10, by + 16);
+      ctx.fillStyle = INK; ctx.font = `500 9px ${MONO}`;
+      ctx.fillText(ap[1], bx + 10, by + bh - 8);
+      // Mini clinical curve on right half!
+      if(i === 0){
+        // Kaplan-Meier stepped survival curves
+        const sx = bx + 12, sy = by + 24, sw = b4w - 24, sh = bh - 44;
+        ctx.strokeStyle = TEAL; ctx.lineWidth = 1.6;
+        ctx.beginPath(); ctx.moveTo(sx, sy); ctx.lineTo(sx+sw*0.5, sy); ctx.lineTo(sx+sw*0.5, sy+sh*0.3); ctx.lineTo(sx+sw, sy+sh*0.3); ctx.stroke();
+        ctx.strokeStyle = CORAL; ctx.lineWidth = 1.6;
+        ctx.beginPath(); ctx.moveTo(sx, sy); ctx.lineTo(sx+sw*0.25, sy); ctx.lineTo(sx+sw*0.25, sy+sh*0.65); ctx.lineTo(sx+sw*0.6, sy+sh*0.65); ctx.lineTo(sx+sw*0.6, sy+sh); ctx.lineTo(sx+sw, sy+sh); ctx.stroke();
+      } else if(i === 1){
+        const sx = bx + 12, sy = by + 24, sw = b4w - 24, sh = bh - 44;
+        ctx.strokeStyle = TEAL; ctx.lineWidth = 1.6;
+        ctx.beginPath(); ctx.moveTo(sx, sy+sh); ctx.quadraticCurveTo(sx+sw*0.4, sy+sh*0.1, sx+sw, sy+2); ctx.stroke();
+        ctx.strokeStyle = BLUE; ctx.lineWidth = 1.4;
+        ctx.beginPath(); ctx.moveTo(sx, sy+sh); ctx.quadraticCurveTo(sx+sw*0.5, sy+sh*0.55, sx+sw, sy+sh*0.35); ctx.stroke();
+      } else {
+        const cx = bx + b4w * 0.5, cy = by + bh * 0.50;
+        for(let k = 0; k < 5; k++){
+          const px = bx + 20 + k * ((b4w - 40) / 4);
+          const py = cy + Math.sin(t * 2.5 + k + i) * 5;
+          ctx.fillStyle = k % 2 === 0 ? TEAL : AMBER;
+          ctx.beginPath(); ctx.arc(px, py, 3.2, 0, Math.PI*2); ctx.fill();
+        }
+      }
+    });
+  }
+
   function tick(now){
     const t = now * 0.001;
     drawBottleneck(t);
@@ -3283,6 +3502,7 @@ Promise.race([fonts, new Promise(r => setTimeout(r, 2500))]).then(start);
     drawAgents100(t);
     drawBDE(t);
     drawGtmBoard(t);
+    drawMultiOmics(t);
     requestAnimationFrame(tick);
   }
   requestAnimationFrame(tick);
