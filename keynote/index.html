@@ -803,6 +803,17 @@ body{background:radial-gradient(ellipse at 72% 28%, #0d2022 0%, #071213 58%, #05
 #s-in-action .act-grid4 .act-card img{height:215px}
 @media (max-aspect-ratio:1/1){.tl-bar{grid-template-columns:1fr 1fr}}
 
+
+.mod-clean2{display:grid;grid-template-columns:1fr 1fr;gap:10px;width:100%}
+.mc2{display:flex;flex-direction:column;gap:5px;text-align:left;padding:13px 14px;border-radius:10px;background:rgba(13,25,26,.90);border:1px solid rgba(99,228,201,.26);cursor:pointer;color:inherit;font:inherit;transition:border-color .16s,transform .16s,background .16s}
+.mc2:hover{border-color:var(--teal);background:rgba(99,228,201,.09);transform:translateY(-1px)}
+.mc2.wide2{grid-column:1 / -1}
+.mc2 div{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.mc2 b{font:600 14px/1.2 var(--serif);color:var(--ink)}
+.mc2 em{font:700 9.5px/1 var(--mono);font-style:normal;color:var(--orange);white-space:nowrap}
+.mc2 span{font:400 11.5px/1.38 var(--sans);color:var(--soft)}
+@media (max-aspect-ratio:1/1){.mod-clean2{grid-template-columns:1fr}}
+
 </style>
 </head>
 <body>
@@ -1179,7 +1190,7 @@ body{background:radial-gradient(ellipse at 72% 28%, #0d2022 0%, #071213 58%, #05
     <div class="bio-strip r" style="margin-top:10px">
       <div><b>DATA IS CURRENCY &middot; ALWAYS-ON CO-SCIENTIST (TEXT &middot; SLACK &middot; EMAIL)</b><span>We unify lab purchase records, emails, protocols &amp; every assay cohort &mdash; alerting labs when to replace reagents and acting as a 24/7 Co-Scientist you can text or Slack.</span></div>
     </div><div><strong>$3.5B</strong><span>US academic TAM (58,600 labs)</span></div></div>
-    <p class="src r">Forward-Deployed Computational Biologist (FDE) model &rarr; every lab engagement hardens deterministic containers into hosted platform software.</p>
+    <p class="src r">Forward-Deployed Scientist (FDE) model &rarr; expanding from academic &amp; biotech labs into <strong>Defense &amp; Biosecurity labs (in talks via Fred Hutch)</strong>.</p>
   </div>
   <div class="vis r">
     <div class="hero-cv-wrap">
@@ -1464,27 +1475,25 @@ body{background:radial-gradient(ellipse at 72% 28%, #0d2022 0%, #071213 58%, #05
   <aside class="note">• Clean white-background systems-biology reference figure showing the complete 4-tier multi-omics stack Artemis automates: Data Collection → 5 Omics Modalities → QC & Horizontal/Vertical Integration → Clinical Subtyping, Biomarkers & Drug Development.</aside>
 </section>
 
-<section class="scene split" id="s-modalities" data-hash="modalities" data-f="field" data-title="Era of Multi-Omics · 6 Assays" aria-label="23 of 32">
+<section class="scene split" id="s-modalities" data-hash="modalities" data-f="field" data-title="Era of Multi-Omics · 7 Assays" aria-label="23 of 32">
   <div class="copy">
-    <p class="k r">The era of multi-omics &middot; New standard in every lab</p>
-    <h2 class="r">High-throughput datasets cost $20K+ to generate &mdash; and pour terabytes of data.</h2>
-    <p class="sub r">Modern cohorts routinely cost $20K&ndash;$50K+ to generate across terabytes of multi-omics &amp; imaging, then stall on analysis. <span class="hl">Press any assay card</span> to explore clinical impact, cost, data volume, and PubMed proof.</p>
-    <p class="src r" style="margin-top:14px;color:var(--soft)">Instruments: 10x Genomics &middot; PacBio &middot; Bruker &middot; Illumina &middot; ZEISS &middot; Twist &middot; Siemens</p>
-    <p class="src r">Direct link: artemislabs.bio/keynote/#modalities</p>
+    <p class="k r">The era of multi-omics &middot; $20K+ datasets</p>
+    <h2 class="r">High-throughput datasets cost $20K+ to generate &mdash; and pour terabytes.</h2>
+    <p class="sub r">Labs spend $20K&ndash;$50K+ per cohort across sequencing, spatial &amp; imaging, then stall on analysis. <span class="hl">Click any modality</span> for clinical impact, cost, and PubMed proof.</p>
+    <p class="src r">Instruments: 10x Genomics &middot; PacBio &middot; Bruker &middot; Illumina &middot; ZEISS &middot; Twist &middot; Siemens</p>
   </div>
   <div class="vis r">
-    <div class="mod-grid">
-      <button type="button" class="mcard mcard-btn" data-open-mod="0"><canvas class="mcv" data-mod="0"></canvas><div class="mmeta"><b>01 &middot; Long-Read &amp; WGS <em>~$1K&ndash;$3K &middot; 1 TB</em></b><div class="mvend">PacBio &middot; Oxford Nanopore</div><span>Rare spinal ataxia (SCA27B) &amp; repeat disorders</span><i>Explore use case &amp; NEJM 2023 &rarr;</i></div></button>
-      <button type="button" class="mcard mcard-btn" data-open-mod="1"><canvas class="mcv" data-mod="1"></canvas><div class="mmeta"><b>02 &middot; DNA &amp; CRISPR Design <em>~$500&ndash;$5K &middot; 500 GB</em></b><div class="mvend">Twist Bioscience &middot; IDT</div><span>Multi-spike COVID-style vaccines &amp; gene therapies</span><i>Explore use case &amp; Cell 2014 &rarr;</i></div></button>
-      <button type="button" class="mcard mcard-btn" data-open-mod="2"><canvas class="mcv" data-mod="2"></canvas><div class="mmeta"><b>03 &middot; Multi-Electrode Array <em>~$5K&ndash;$50K &middot; 2 TB</em></b><div class="mvend">Axion &middot; MaxWell &middot; IMEC</div><span>Epilepsy, neurotoxicity &amp; live brain networks</span><i>Explore use case &amp; Nature 2017 &rarr;</i></div></button>
-      <button type="button" class="mcard mcard-btn" data-open-mod="3"><canvas class="mcv" data-mod="3"></canvas><div class="mmeta"><b>04 &middot; Calcium &amp; Live Imaging <em>~$10K+ &middot; 5 TB</em></b><div class="mvend">Zeiss &middot; Leica &middot; Bruker</div><span>Northwestern hippocampal calcium imaging &amp; Alzheimer’s</span><i>Explore use case &amp; Nat Neurosci &rarr;</i></div></button>
-      <button type="button" class="mcard mcard-btn" data-open-mod="4"><canvas class="mcv" data-mod="4"></canvas><div class="mmeta"><b>05 &middot; Spatial Transcriptomics <em>~$5K&ndash;$15K &middot; 10 TB</em></b><div class="mvend">10x Genomics &middot; Bruker NanoString</div><span>Glioblastoma margins &amp; Alzheimer’s plaque niches</span><i>Explore use case &amp; Live Portal &rarr;</i></div></button>
-      <button type="button" class="mcard mcard-btn" data-open-mod="5"><canvas class="mcv" data-mod="5"></canvas><div class="mmeta"><b>06 &middot; Optogenetics <em>~$15K+ &middot; 2 TB</em></b><div class="mvend">Thorlabs &middot; Doric Lenses</div><span>Using light to restore sight in a blind patient</span><i>Explore use case &amp; Nat Med 2021 &rarr;</i></div></button>
-    
-      <button type="button" class="mcard mcard-btn rad-wide" data-open-mod="6"><div class="mmeta"><b>07 &middot; Radiomics (MRI / CT / PET) <em>~$20K+ cohort &middot; 5+ TB</em></b><div class="mvend">Siemens &middot; GE HealthCare &middot; Philips</div><span>Noninvasive tumor habitat phenotyping &amp; neuro-oncology recurrence</span><i>Explore use case &amp; Nat Commun 2014 (PMID 24892406) &rarr;</i></div></button>
+    <div class="mod-clean2">
+      <button type="button" class="mc2" data-open-mod="0"><div><b>01 &middot; Long-Read &amp; WGS</b><em>$1K&ndash;$3K &middot; 1 TB</em></div><span>Rare spinal ataxia (SCA27B) &amp; repeat disorders &middot; NEJM 2023 &rarr;</span></button>
+      <button type="button" class="mc2" data-open-mod="1"><div><b>02 &middot; DNA &amp; CRISPR Design</b><em>$500&ndash;$5K &middot; 500 GB</em></div><span>Multi-spike COVID-style vaccines &amp; gene therapy &middot; Cell 2014 &rarr;</span></button>
+      <button type="button" class="mc2" data-open-mod="2"><div><b>03 &middot; Multi-Electrode Array</b><em>$5K&ndash;$50K &middot; 2 TB</em></div><span>Epilepsy, neurotoxicity &amp; live neural circuits &middot; Nature 2017 &rarr;</span></button>
+      <button type="button" class="mc2" data-open-mod="3"><div><b>04 &middot; Calcium &amp; Live Imaging</b><em>$10K+ &middot; 5 TB</em></div><span>Northwestern hippocampal calcium &amp; Alzheimer’s &middot; Nat Neurosci &rarr;</span></button>
+      <button type="button" class="mc2" data-open-mod="4"><div><b>05 &middot; Spatial Transcriptomics</b><em>$7K&ndash;$15K &middot; 10 TB</em></div><span>Glioblastoma margins &amp; Alzheimer’s niches &middot; Live Portal &rarr;</span></button>
+      <button type="button" class="mc2" data-open-mod="5"><div><b>06 &middot; Optogenetics</b><em>$15K+ &middot; 2 TB</em></div><span>Using light to restore sight in a blind patient &middot; Nat Med 2021 &rarr;</span></button>
+      <button type="button" class="mc2 wide2" data-open-mod="6"><div><b>07 &middot; Radiomics (MRI / CT / PET)</b><em>$20K+ cohort &middot; 5+ TB</em></div><span>Noninvasive tumor habitat phenotyping &amp; neuro-oncology recurrence &middot; Nat Commun 2014 (PMID 24892406) &rarr;</span></button>
     </div>
   </div>
-  <aside class="note">• Press ANY of the 7 cards live during investor Q&A to open the full clinical use-case modal showing assay cost, TB data volume, major instrument vendors, meaningful human disease story (rare spinal ataxia, multi-spike vaccines, epilepsy MEA, Northwestern calcium imaging, GBM & Alzheimer's spatial niches, and optogenetics helping a blind patient see again — Sahel et al., Nature Medicine 2021), plus the direct verified PubMed link.</aside>
+  <aside class="note">• Clean, uncluttered 2-column pressable grid covering all 7 terabyte-scale modalities (including Radiomics). Press any card during Q&A to open the full clinical impact modal with verified PubMed/DOI citations.</aside>
 </section>
 
 <section class="scene split" id="s-igv-cases" data-f="field" data-title="Live NIH & GEO Demand" aria-label="24 of 32">
@@ -1744,7 +1753,7 @@ body{background:radial-gradient(ellipse at 72% 28%, #0d2022 0%, #071213 58%, #05
     <h2 class="r">Scale to $100K+/mo &mdash; where data becomes discovery.</h2>
     <p class="adp-vision r">ADP pays 1 in 5 Americans. <span>Artemis will analyze 1 in 3 spatial datasets</span> &mdash; replacing core services supporting 100+ labs.</p>
     <div class="ask-grid r">
-      <div class="arow"><b>Rapid Scale Plan</b><span>Deploy PhD &amp; comp-bio interns with <code>.edu</code> emails inside target institutions + close <strong>5 biotech clients</strong> ($20K+ deals) &rarr; <span class="hl">$100K+/mo MRR</span>.</span></div>
+      <div class="arow"><b>Rapid Scale Plan</b><span>Deploy PhD interns with <code>.edu</code> emails + close <strong>5 biotech clients</strong> + expand into <strong>Defense / Biosecurity labs (in talks via Fred Hutch)</strong> &rarr; <span class="hl">$100K+/mo MRR</span>.</span></div>
       <div class="arow"><b>Beat Phylo Bio &amp; Wrappers</b><span>Generic AI bio tools (like Phylo Bio) break on noisy tissue. We win with <strong>100+ parallel deterministic containers</strong>, Lab-in-the-Loop portals &amp; matched H&amp;E foundation models.</span></div>
       <div class="arow"><b>Workbench + HPC</b><span>Dedicated compute &amp; hosted platform adoption so every lab engagement compiles into compounding software.</span></div>
       <div class="arow"><b>What We Seek</b><span>High-conviction partners who bring <span class="hl">warm biotech &amp; institutional intros</span> and operational mentorship to scale fast.</span></div>
