@@ -2159,6 +2159,198 @@ body.light-hud #bar{
 }
 </style>
 
+<style id="mobile-fixes">
+@media (max-aspect-ratio:1/1), (max-width:720px){
+ #stage{touch-action:pan-y pinch-zoom}
+ .scene:not(.side){
+   overflow-y:auto !important;overflow-x:hidden !important;touch-action:pan-y;
+   overscroll-behavior-y:contain;-webkit-overflow-scrolling:touch;
+   padding:calc(18px + env(safe-area-inset-top)) 16px calc(88px + env(safe-area-inset-bottom)) !important;
+   box-sizing:border-box !important;
+ }
+ .scene:not(.side) > :not(.note){flex:0 0 auto !important;width:100% !important;min-width:0 !important;max-width:100% !important;box-sizing:border-box}
+ .scene .copy{overflow-wrap:break-word}
+ .scene h2{font-size:clamp(27px,7.3vw,34px) !important;line-height:1.14 !important;max-width:100%}
+ .scene .k{font-size:11.5px !important;line-height:1.45 !important;letter-spacing:.07em !important}
+ .scene .src{font-size:11.5px !important;line-height:1.5 !important}
+ #bar{height:calc(56px + env(safe-area-inset-bottom)) !important;padding-bottom:env(safe-area-inset-bottom);box-sizing:border-box}
+ #bar button{min-width:40px;min-height:44px;touch-action:manipulation}
+
+ #s-open.scene.side .copy{top:30vh !important;bottom:calc(56px + env(safe-area-inset-bottom)) !important;padding:8px 20px 24px !important;overscroll-behavior-y:contain}
+ #s-open h1{font-size:clamp(30px,8.2vw,42px) !important}
+
+ #s-fable-film .cin-box{width:100% !important;height:auto !important;min-height:0 !important;aspect-ratio:16/9 !important;flex:none !important}
+ #s-fable-film .cin-steps{grid-template-columns:repeat(2,minmax(0,1fr)) !important;gap:8px !important;width:100% !important}
+ #s-fable-film .cin-steps b{font-size:14px !important}
+ #s-fable-film .cin-steps em{font-size:13px !important;line-height:1.4 !important}
+
+ #s-problem .urg-txt{font-size:14px !important;line-height:1.5 !important}
+ #s-problem li{font-size:14.5px !important;line-height:1.45 !important}
+
+ #s-founders .f4-card{display:grid !important;grid-template-columns:108px minmax(0,1fr) !important;align-content:start;align-items:start !important;gap:12px !important;padding:14px !important}
+ #s-founders .f4-bio{display:contents !important}
+ #s-founders .f4-card .f4-pic{grid-column:1 !important;grid-row:1 / 3 !important;width:108px !important;max-width:108px !important;height:128px !important;margin:0 !important;align-self:center}
+ #s-founders .f4-bio h3{grid-column:2;grid-row:1;align-self:end;margin:8px 0 0 !important;font-size:22px !important}
+ #s-founders .f4-bio .f4-role{grid-column:2;grid-row:2;align-self:start;margin:-6px 0 0 !important;font-size:13px !important}
+ #s-founders .f4-bio > :not(h3):not(.f4-role){grid-column:1 / -1}
+ #s-founders .f4-logos{gap:10px 16px !important;margin:4px 0 0 !important}
+ #s-founders .f4-bul li{font-size:14px !important;line-height:1.45 !important}
+
+ #s-faces .f5-lbl{font-size:11.5px !important;line-height:1.4 !important;letter-spacing:.05em !important}
+ #s-faces .fc53{gap:10px !important;padding:12px !important}
+ #s-faces .fc53 > div{min-width:0;flex:1}
+ #s-faces .fc53 > img{width:44px !important;height:44px !important}
+ #s-faces .fc53-top{gap:4px 6px !important}
+ #s-faces .fc53-inst{font-size:12px !important;line-height:1.35 !important}
+ #s-faces .fc53-tag{font-size:11px !important;line-height:1.3 !important}
+ #s-faces .fc53 p{font-size:14px !important;line-height:1.4 !important}
+ #s-faces .fc55-focus{font-size:13px !important;line-height:1.4 !important}
+ #s-faces .fc55-data span{font-size:11px !important;line-height:1.2 !important}
+ #s-faces .fc55-data em{font-size:12px !important;line-height:1.4 !important}
+
+ #s-gtm .mz-badge{font-size:12px !important;line-height:1.35 !important}
+ #s-gtm .mz4-card{padding:14px !important}
+ #s-gtm .mz4-card p{font-size:14px !important;line-height:1.5 !important}
+ #s-gtm .mz4-img{height:auto !important;max-height:220px !important}
+ #s-gtm .mz-stats b{font-size:16px !important}
+ #s-gtm .mz-stats span{font-size:11.5px !important;line-height:1.3 !important}
+ #s-gtm .mz-chk{font-size:12px !important}
+
+ #s-scherer .s8-price{grid-template-columns:repeat(2,minmax(0,1fr)) !important;gap:8px !important}
+ #s-scherer .s8-price .s8-arr{display:none !important}
+ #s-scherer .s8-price > div:not(.s8-arr){padding:10px !important}
+ #s-scherer .s8-price strong{font-size:20px !important}
+ #s-scherer .s8-price span{font-size:12px !important;line-height:1.35 !important}
+
+ #s-traction .lgrid.pop{grid-template-columns:repeat(3,minmax(0,1fr)) !important;grid-auto-rows:54px !important}
+ #s-traction .lgrid.pop > *{height:54px !important;min-height:54px !important;max-height:54px !important}
+ #s-traction .lgrid.pop > * img,#s-traction .lgrid.pop > * svg{height:40px !important;max-height:40px !important}
+ #s-traction .tr51-hero{height:auto !important;min-height:0 !important;padding:22px 20px !important;justify-content:flex-start !important;gap:12px !important}
+ #s-traction .tr51-k,#s-traction .tr51-bars > div > span,#s-traction .tr51-foot span{font-size:12px !important;line-height:1.4 !important}
+
+ #s-biotech-pis .b10-card{padding:12px !important;gap:10px !important;align-items:flex-start !important}
+ #s-biotech-pis .b10-card > div:last-child{min-width:0;flex:1}
+ #s-biotech-pis .b10-ir em{font-size:12px !important}
+ #s-biotech-pis .b10-card .co-row{width:100%;gap:5px 7px !important;font-size:12px !important;line-height:1.35}
+ #s-biotech-pis .b10-card .co-row .co-logo{height:24px !important;max-width:100% !important;object-fit:contain !important}
+ #s-biotech-pis .b10-card .co-word{font-size:12px !important;max-width:100%;flex-wrap:wrap}
+ #s-biotech-pis .b10-pipe-box{padding:18px 14px !important}
+ #s-biotech-pis .b10-pk{font-size:11.5px !important;line-height:1.4 !important}
+ #s-biotech-pis .b10-list div.pipe-logo{display:flex !important;flex-direction:row !important;flex-wrap:wrap !important;justify-content:space-between !important;align-items:center !important;gap:6px 10px !important;padding:8px !important}
+ #s-biotech-pis .pipe-logo > span:last-child{font:500 12px/1.35 var(--sans) !important;text-align:right;margin-left:auto}
+ #s-biotech-pis .pipe-mark{max-width:100%;flex-wrap:wrap}
+
+ #s-moat .moat-maps{grid-template-columns:repeat(2,minmax(0,1fr)) !important;gap:8px !important}
+ #s-moat .moat-maps figcaption{font-size:12px !important;line-height:1.35 !important;padding:6px 8px !important}
+ #s-moat .m10-kpis{gap:6px !important}
+ #s-moat .m10-kpis > div{padding:10px 5px !important}
+ #s-moat .m10-kpis strong{font-size:21px !important}
+ #s-moat .m10-kpis span{font-family:var(--sans) !important;font-size:12px !important;line-height:1.3 !important}
+
+ #s-timing .t14-cap{font-size:12px !important;line-height:1.45 !important}
+ #s-in-action .tl-pt span{font-size:11.5px !important;line-height:1.3 !important;letter-spacing:.03em !important}
+ #s-in-action .tl-pt em{font-size:13px !important;line-height:1.4 !important}
+
+ #s-gliabench .copy{max-width:100% !important}
+ #s-gliabench .gb6-stat{display:grid !important;grid-template-columns:.75fr 1.25fr !important;gap:8px !important;width:100% !important}
+ #s-gliabench .gb6-div{display:none !important}
+ #s-gliabench .gb6-metric{display:flex !important;flex-direction:column !important;align-items:flex-start !important;width:auto !important;min-width:0 !important;padding:12px !important;margin:0 !important;gap:6px !important}
+ #s-gliabench .gb6-metric strong{font-size:34px !important;line-height:1 !important}
+ #s-gliabench .gb6-metric span{font-size:13px !important;line-height:1.35 !important}
+ #s-gliabench .gb6-metric code{font-size:12px !important}
+ #s-gliabench .gb16-pill{font-size:12px !important;line-height:1.3 !important;max-width:calc(100% - 20px);white-space:normal !important;border-radius:12px !important}
+
+ #s-marr.scene.split{display:flex !important;flex-direction:column !important;gap:0 !important}
+ #s-marr .copy{display:contents !important}
+ #s-marr h2{margin-bottom:4px !important}
+ #s-marr .vis{order:1 !important;margin:4px 0 8px !important}
+ #s-marr .bird-credit{order:2 !important;margin:0 !important}
+ #s-marr .marr-map{order:3 !important;margin-top:10px !important}
+ #s-marr .bird-wrap{height:calc((100vw - 32px) * .98) !important;min-height:290px;overflow:hidden !important}
+ #s-marr .bird-level{padding:10px 12px !important}
+ #s-marr .bird-level b{font-size:11.5px !important}
+ #s-marr .bird-level span{font-size:13.5px !important}
+ #s-marr #bird-next{pointer-events:auto;min-height:36px}
+
+ #s-modalities .m57-wrap{display:grid !important;grid-template-columns:minmax(0,1fr) !important;grid-template-rows:none !important;gap:18px !important;width:100% !important;height:auto !important;max-width:100% !important;flex:0 0 auto !important}
+ #s-modalities .m57-left,#s-modalities .m57-right{display:block !important;width:100% !important;min-width:0 !important;max-width:100% !important;height:auto !important}
+ #s-modalities .m57-cards{gap:8px !important;margin:14px 0 10px !important}
+ #s-modalities .m57-card{padding:12px 14px !important}
+ #s-modalities .m57-ck{font-size:11.5px !important;line-height:1.4 !important;letter-spacing:.04em !important}
+ #s-modalities .m57-big{font-size:34px !important}
+ #s-modalities .m57-sub{font-size:13px !important}
+ #s-modalities .m57-gal{width:100% !important;padding:0 !important;background:transparent !important;border:0 !important;box-shadow:none !important}
+ #s-modalities .m57-gal > img{width:100% !important;height:auto !important;max-height:none !important}
+ .m57-mobile{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ #s-modalities .m57-gal.has-mobile > img{display:none !important}
+ .m57-mobile figure{margin:0;min-width:0;background:#fff;border:1px solid rgba(14,122,102,.18);border-radius:12px;overflow:hidden}
+ .m57-mobile canvas{display:block;width:100%;height:145px;object-fit:contain;background:#fff}
+ .m57-mobile figcaption{padding:10px 12px 12px;border-top:1px solid #edf1ef}
+ .m57-mobile b{display:block;font:600 17px/1.2 var(--serif);color:#0a1918}
+ .m57-mobile span{display:block;font:400 13px/1.35 var(--sans);color:#35514d;margin-top:3px}
+
+ #s-ask.scene.side .copy{top:23vh !important;bottom:calc(56px + env(safe-area-inset-bottom)) !important;padding:6px 20px 24px !important;overscroll-behavior-y:contain}
+ #s-ask .ask-grid{gap:0 !important;margin-top:10px !important}
+ #s-ask .arow{padding:7px 0 !important;font-size:14px !important;line-height:1.4 !important}
+ #s-ask .arow b{font-size:11.5px !important;line-height:1.35 !important}
+ #s-ask .hunt-close{margin:12px 0 6px !important}
+ #s-ask .src{font-size:13px !important;margin-top:8px !important}
+}
+@media (max-width:720px) and (max-height:720px) and (orientation:portrait){
+ #s-ask .ask-amount{height:18vh}
+ #s-ask .ask-amount-value{font-size:52px}
+ #s-ask .ask-amount-label{font-size:11px;margin-bottom:4px}
+ #s-ask .ask-amount-line{margin-top:6px}
+ #s-ask.scene.side .copy{top:18vh !important}
+ #s-ask h2{margin-top:4px !important;margin-bottom:4px !important}
+}
+@media (max-height:460px) and (orientation:landscape){
+ #s-modalities .m57-wrap{grid-template-columns:minmax(0,1fr) !important;gap:16px !important;height:auto !important;flex:none !important}
+ #s-modalities .m57-left,#s-modalities .m57-right,#s-modalities .m57-gal{width:100% !important;min-width:0 !important;max-width:100% !important}
+ #s-modalities .m57-gal img{width:100% !important;height:auto !important;max-height:none !important}
+}
+@media (min-width:721px) and (min-aspect-ratio:10001/10000) and (min-height:461px){
+ #s-modalities .m57-gal{padding:0 !important;background:transparent !important;border:0 !important;box-shadow:none !important}
+ .m57-mobile{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+ #s-modalities .m57-gal.has-mobile > img{display:none !important}
+ .m57-mobile figure{display:flex;flex-direction:column}
+ .m57-mobile canvas{display:block;width:100%;height:auto;aspect-ratio:98/90;object-fit:contain;background:#fff}
+ .m57-mobile figcaption{flex:1;padding:12px 12px 14px}
+ .m57-mobile b{font-size:19px}
+ .m57-mobile span{font-size:13px}
+}
+@media (max-height:460px) and (orientation:landscape) and (min-width:721px){
+ .m57-mobile{display:none}
+ #s-modalities .m57-gal.has-mobile > img{display:block !important}
+}
+</style>
+<style id="mobile-fixes-2">
+@media (max-aspect-ratio:1/1),(max-width:720px){
+ #s-ask.scene.side .copy,#s-open.scene.side .copy{z-index:3;background:#040707 !important}
+ #s-modalities h2{margin-bottom:12px !important}
+ #s-problem .src{font-size:11.5px !important}
+ #s-fable-film .cin-steps > div > span{font-size:12px !important}
+ #s-timing .t14-k{font-size:11.5px !important;line-height:1.4 !important}
+ #s-scherer .ad-pill,#s-scherer .ad-credit,#s-scherer figcaption{font-size:11.5px !important;line-height:1.4 !important}
+ #s-biotech-pis .b10-list div.pipe-logo{display:grid !important;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr) !important;align-items:center !important}
+ #s-biotech-pis .pipe-mark{width:max-content;max-width:100%;justify-self:start}
+ #s-biotech-pis .pipe-mark .co-logo{max-width:100% !important;height:auto !important;max-height:24px}
+ #s-biotech-pis .pipe-logo > span:last-child{width:100%;text-align:right}
+ #s-ask .ask-amount-label{font-size:11.5px !important}
+ .m57-mobile canvas{height:auto !important;aspect-ratio:98/90}
+}
+</style>
+
+<style id="desktop-gallery">
+@media (min-width:721px) and (min-aspect-ratio:10001/10000) and (min-height:461px){
+ #s-modalities .m57-mobile{display:grid !important;grid-template-columns:repeat(5,minmax(0,1fr)) !important;gap:12px !important;width:100% !important}
+ #s-modalities .m57-mobile figure{display:flex !important;flex-direction:column !important;width:100% !important;min-width:0 !important;margin:0 !important;padding:0 !important;background:#fff !important;border:1px solid rgba(14,122,102,.18) !important;border-radius:12px !important;overflow:hidden !important;box-sizing:border-box}
+ #s-modalities .m57-mobile canvas{display:block !important;width:100% !important;height:auto !important;max-width:none !important;max-height:none !important;aspect-ratio:98/90;object-fit:contain;background:#fff !important;border:0 !important;box-shadow:none !important;border-radius:0 !important}
+ #s-modalities .m57-mobile figcaption{display:block !important;flex:1;padding:12px !important;border-top:1px solid #edf1ef}
+ #s-modalities .m57-mobile b{display:block !important;font:600 19px/1.2 var(--serif) !important;color:#0a1918 !important;margin-bottom:4px}
+ #s-modalities .m57-mobile figcaption span{display:block !important;font:400 13px/1.35 var(--sans) !important;color:#35514d !important}
+}
+</style>
 </head>
 <body>
 <main id="stage">
@@ -2594,7 +2786,7 @@ body.light-hud #bar{
       <p>Logan Beharry and Katherine Xu, IND CoPilot, among the finalist teams. Runner-up teams received a $10,000 award.</p>
     </div>
     <ul class="s-bul lt r" style="margin-top:14px">
-      <li><strong>34&times; spatial surge</strong> (71 &rarr; 2,450 PubMed papers/yr) + <strong>30,304 single-cell &amp; 1,874 spatial NIH R01s</strong>.</li>
+      <li><strong>34&times; spatial surge</strong> (71 &rarr; 2,450 PubMed papers/yr) + <strong>30,304 single-cell &amp; 1,874 spatial NIH R01s</strong> (all years).</li>
       <li><strong>2023 NIH open-data mandate</strong> + frontier compute + deterministic containers collided right now.</li>
     </ul>
   </div>
@@ -2605,7 +2797,7 @@ body.light-hud #bar{
       <p class="t14-cap">Bill Gross Business Plan Competition finalists, Caltech. Photo: Karen Cohen Photography, via Caltech News.</p>
     </div>
   </div>
-  <aside class="note">• Clean editorial Why Now slide: Bill Gross's 42% timing thesis + Logan's own Caltech Bill Gross Business Plan Competition finalist history ($10K award) paired with the 34x spatial surge and 30,304 single-cell / 1,874 spatial active NIH R01s.</aside>
+  <aside class="note">• Clean editorial Why Now slide: Bill Gross's 42% timing thesis + Logan's own Caltech Bill Gross Business Plan Competition finalist history ($10K award) paired with the 34x spatial surge and 30,304 single-cell / 1,874 spatial NIH R01s across all years.</aside>
 </section>
 
 <section class="scene split light-scene light-conv" id="s-in-action" data-f="field" data-title="On-Site Execution & PROXIMA Peer Review" aria-label="12 of 16">
@@ -2679,21 +2871,21 @@ body.light-hud #bar{
 <section class="scene light-scene light-conv s14-mod" id="s-modalities" data-f="field" data-title="Multi-Omics Modalities & NIH R01 Market" aria-label="15 of 16">
   <div class="m57-wrap">
     <div class="m57-left">
-      <p class="k r">The wedge &middot; Active NIH R01 market</p>
+      <p class="k r">The wedge &middot; NIH R01 market, all years</p>
       <h2 class="r">Spatial and single-cell first, across the assays labs already run.</h2>
       <div class="m57-cards r">
         <div class="m57-card">
-          <span class="m57-ck">ACTIVE SINGLE-CELL NIH R01s</span>
-          <div class="m57-big">30,306 <em>grants</em></div>
-          <div class="m57-sub"><strong>~$19.5B/yr</strong> active NIH funding &middot; <strong>270+</strong> institutions</div>
+          <span class="m57-ck">SINGLE-CELL NIH R01s &middot; ALL YEARS</span>
+          <div class="m57-big">30,304 <em>projects</em></div>
+          <div class="m57-sub">Active grants only: <strong>~$19.5B/yr</strong> &middot; <strong>270+</strong> institutions</div>
         </div>
         <div class="m57-card hi">
-          <span class="m57-ck">ACTIVE SPATIAL TRANSCRIPTOMICS R01s</span>
-          <div class="m57-big">1,899 <em>grants</em></div>
-          <div class="m57-sub"><strong>$1.29B/yr</strong> exact NIH funding &middot; <strong>196</strong> institutions</div>
+          <span class="m57-ck">SPATIAL TRANSCRIPTOMICS R01s &middot; ALL YEARS</span>
+          <div class="m57-big">1,874 <em>projects</em></div>
+          <div class="m57-sub">Active grants only: <strong>$1.29B/yr</strong> &middot; <strong>196</strong> institutions</div>
         </div>
       </div>
-      <p class="src r">Live NIH RePORTER active R01 query (Dec 2026): spatial exact across all 1,899 grants; single-cell annual total estimated from 3,000-grant sample ($645K mean).</p>
+      <p class="src r">NIH RePORTER project counts, all years. Funding and institution figures (Dec 2026) refer only to currently active R01s; single-cell funding is estimated from a 3,000-grant sample.</p>
     </div>
     <div class="m57-right r">
       <div class="m57-gal">
@@ -2701,7 +2893,7 @@ body.light-hud #bar{
       </div>
     </div>
   </div>
-  <aside class="note">• Live-verified NIH RePORTER active R01 market size in grants, annual dollars, and unique institutions (30,306 single-cell R01s ~$19.5B/yr across 270+ institutions; 1,899 spatial R01s = $1.29B/yr exact across 196 institutions) paired with a large, crisp, conference-room-readable 10-assay Workbench figure gallery.</aside>
+  <aside class="note">• NIH RePORTER counts across all years: 30,304 single-cell R01 projects and 1,874 spatial transcriptomics R01 projects, matching slide 11. The separate active subset has approximately $19.5B/yr and 270+ institutions for single-cell, and $1.29B/yr and 196 institutions for spatial. Paired with the 10-assay Workbench figure gallery.</aside>
 </section>
 
 <section class="scene side" id="s-ask" data-f="ask" data-title="Raising $1M Seed" aria-label="16 of 16">
@@ -2940,7 +3132,7 @@ function box(k) {
   const tall = W <= H;
   if (tall) {
     if (sc.id === 's-ask') return { x: W * .06, y: H * .035, w: W * .88, h: H * .19, px: Math.max(10, W * .024) };
-    if (sc.id === 's-open') return { x: W * .06, y: H * .025, w: W * .88, h: H * .27, px: Math.max(10, W * .024) };
+    if (sc.id === 's-open') return { x: W * .06, y: H * .02, w: W * .88, h: H * .235, px: Math.max(10, W * .024) };
     return { x: W * .055, y: H * .025, w: W * .89, h: H * .32, px: Math.max(10.5, W * .026) };
   }
   if (sc.id === 's-ask') return { x: W * .50, y: H * .08, w: W * .46, h: H * (H < 480 ? .70 : .78), px: Math.max(12, H * .0165) };
@@ -3050,6 +3242,7 @@ function go(k, fromHash) {
   if (first && k === 0) scenes[0].classList.add('first');
   scenes[k].classList.add('on');
   scenes[k].scrollTop = 0;
+  scenes[k].querySelectorAll('.copy').forEach(c => { c.scrollTop = 0; });
   if($('fill')){ $('fill').style.setProperty('--p', (k + 1) / scenes.length); $('fill').style.transform = 'scaleX(' + (k + 1) / scenes.length + ')'; }
   $('count').textContent = (k + 1) + ' / ' + scenes.length;
   $('notes').textContent = scenes[k].querySelector('.note').textContent;
@@ -3140,20 +3333,56 @@ addEventListener('keydown', e => {
 });
 
 let sx = 0, sy = 0, swiped = false, held = false;
+const navControls = '#bar,#notes,#jump,a,button,iframe,video,.tabs,.vis-interactive';
 stage.addEventListener('pointerdown', e => {
   if (e.isPrimary === false) { swiped = true; return; }
   sx = e.clientX; sy = e.clientY; swiped = false;
-  held = !!e.target.closest('#bar,#notes,#jump,a,button,iframe,.tabs,.vis-interactive');
+  held = !!e.target.closest(navControls);
   wake();
 });
 stage.addEventListener('pointerup', e => {
-  if (held || swiped || e.isPrimary === false) return;
+  if (e.pointerType === 'touch' || held || swiped || e.isPrimary === false) return;
   const dx = e.clientX - sx;
   if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(e.clientY - sy) * 1.3) { swiped = true; dx < 0 ? next() : back(); }
 });
 stage.addEventListener('pointercancel', () => { swiped = true; });
+
+// Native scrolling can cancel pointer events; touch events still complete the gesture.
+let touch = null, suppressClickUntil = 0;
+stage.addEventListener('touchstart', e => {
+  if (e.touches.length !== 1) { touch = null; swiped = true; suppressClickUntil = performance.now()+500; return; }
+  const t = e.touches[0];
+  swiped = false; suppressClickUntil = 0;
+  held = !!e.target.closest(navControls);
+  touch = {x:t.clientX,y:t.clientY,time:performance.now(),
+    blocked:!!e.target.closest('#bar,#notes,#jump,iframe,video,input,select,textarea,.tabs,.vis-interactive')};
+}, {passive:true});
+stage.addEventListener('touchmove', e => {
+  if (!touch || e.touches.length !== 1) return;
+  const t=e.touches[0];
+  if (Math.abs(t.clientX-touch.x)>12 || Math.abs(t.clientY-touch.y)>12) swiped=true;
+}, {passive:true});
+stage.addEventListener('touchend', e => {
+  if (!touch) return;
+  const t=e.changedTouches[0], gesture=touch; touch=null;
+  const dx=t.clientX-gesture.x, dy=t.clientY-gesture.y;
+  if (Math.abs(dx)>12 || Math.abs(dy)>12) {swiped=true; suppressClickUntil=performance.now()+500;}
+  if (!gesture.blocked && performance.now()-gesture.time<1200 &&
+      Math.abs(dx)>45 && Math.abs(dx)>Math.abs(dy)*1.3) {
+    swiped=true; suppressClickUntil=performance.now()+500;
+    dx<0 ? next() : back();
+  }
+}, {passive:true});
+stage.addEventListener('touchcancel', () => {
+  touch=null; swiped=true; suppressClickUntil=performance.now()+500;
+}, {passive:true});
 stage.addEventListener('click', e => {
-  if (held || swiped || e.target.closest('#bar,#notes,#jump,a,button,iframe,.tabs,.vis-interactive')) return;
+  if (e.detail !== 0 && performance.now()<suppressClickUntil) {
+    e.preventDefault(); e.stopImmediatePropagation(); suppressClickUntil=0;
+  }
+}, true);
+stage.addEventListener('click', e => {
+  if (held || swiped || e.target.closest(navControls)) return;
   e.clientX < W * .26 ? back() : next();
 });
 
@@ -5256,6 +5485,33 @@ function birdInit(){
   }
 }
 birdInit();
+})();
+</script>
+
+<script id="mobile-gallery">
+(() => {
+ const gal=document.querySelector('#s-modalities .m57-gal');
+ const img=gal && gal.querySelector('img');
+ if(!img)return;
+ const labels=[['Single-cell','UMAP of cell states'],['Spatial, Visium','Tissue domains'],['Spatial, MERFISH','Single-molecule map'],['H&E','Tissue section'],['Flow cytometry','Gating and cell composition'],['Bulk RNA-seq','Differential expression'],['ATAC-seq','Chromatin accessibility'],['CUT&Tag / ChIP','Occupancy and binding'],['Chromatin','Contact map'],['Proteomics','Protein abundance']];
+ function build(){
+   if(gal.classList.contains('has-mobile'))return;
+   const grid=document.createElement('div');grid.className='m57-mobile';
+   const xs=[8,198,387,576,766],ys=[0,232];
+   labels.forEach((label,i)=>{
+     const f=document.createElement('figure');
+     const c=document.createElement('canvas');c.width=294;c.height=270;
+     c.setAttribute('role','img');c.setAttribute('aria-label',label[0]+': '+label[1]);
+     const ctx=c.getContext('2d');ctx.fillStyle='#fff';ctx.fillRect(0,0,c.width,c.height);
+     ctx.drawImage(img,xs[i%5]+1,ys[Math.floor(i/5)]+1,98,90,0,0,c.width,c.height);
+     const cap=document.createElement('figcaption'),b=document.createElement('b'),sp=document.createElement('span');
+     b.textContent=label[0];sp.textContent=label[1];cap.append(b,sp);f.append(c,cap);grid.append(f);
+   });
+   gal.append(grid);gal.classList.add('has-mobile');
+ }
+ const mq=matchMedia('(max-aspect-ratio:1/1),(max-width:720px)');
+ function ensure(){if(img.complete&&img.naturalWidth)build();else img.addEventListener('load',build,{once:true});}
+ ensure();if(mq.addEventListener)mq.addEventListener('change',ensure);else mq.addListener(ensure);
 })();
 </script>
 </body>
