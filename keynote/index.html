@@ -369,6 +369,18 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
 .pi-quote cite span{color:var(--orange);font-weight:500}
 @media (max-aspect-ratio:1/1){.epig{font-size:12.5px;margin-top:8px}.pi-quote{font-size:12px;margin-top:9px}}
 
+
+.bpi-grid{display:grid;gap:8px}
+.bpi-row{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:10px 0;border-bottom:1px solid rgba(83,214,186,.18)}
+.bpi-row:last-child{border-bottom:none}
+.bpi-row b{display:block;font:600 15px/1.2 var(--serif);color:var(--ink)}
+.bpi-row i{display:block;font:500 10.5px/1.3 var(--mono);font-style:normal;color:var(--dim);margin-top:2px;text-transform:uppercase;letter-spacing:.03em}
+.bpi-row span{font:500 12px/1.35 var(--mono);color:var(--soft);text-align:right}
+.bpi-row strong{color:var(--teal);font-weight:600}
+.adp-vision{margin:10px 0 8px;padding:6px 0 6px 13px;border-left:2px solid var(--orange);font:600 14.5px/1.38 var(--serif);color:var(--ink)}
+.adp-vision span{color:var(--orange)}
+@media (max-aspect-ratio:1/1){.bpi-row{flex-direction:column;align-items:flex-start;gap:3px;padding:6px 0}.bpi-row span{text-align:left;font-size:11px}.adp-vision{font-size:12.5px}}
+
 </style>
 </head>
 <body>
@@ -376,7 +388,7 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
 <canvas id="cv" aria-hidden="true"></canvas>
 
 <!-- 1. WELCOME TO OUR LABS (Isometric Architectural HPC Visual + Real Tech Logos) -->
-<section class="scene side" id="s-open" data-f="cover" data-title="Artemis BioLabs" aria-label="1 of 16">
+<section class="scene side" id="s-open" data-f="cover" data-title="Artemis BioLabs" aria-label="1 of 18">
   <div class="copy">
     <p class="k r">Artemis BioLabs &middot; Where data becomes discovery</p>
     <h1 class="r">Where data becomes discovery.</h1>
@@ -386,7 +398,7 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
 • We are NOT an AI SaaS wrapper — we are an accelerated computational biology team taking on the biggest, most expansive questions in medicine (glioblastoma, colorectal cancer, spatial immunology) so clinicians can make faster, better-informed decisions.</aside>
 </section>
 
-<section class="scene split" id="s-problem" data-f="field" data-title="The Data Bottleneck" aria-label="2 of 16">
+<section class="scene split" id="s-problem" data-f="field" data-title="The Data Bottleneck" aria-label="2 of 18">
   <div class="copy">
     <p class="k r">The hair-on-fire bottleneck</p>
     <h2 class="r">The rate at which we generate biological data has outpaced our capacity to interrogate it.</h2>
@@ -402,7 +414,7 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
 • In glioblastoma (~15 mo median survival) or colorectal cancer (#1 cancer killer under 50), a 6-month analysis queue costs real patient lives.</aside>
 </section>
 
-<section class="scene split" id="s-gliabench" data-f="field" data-title="GliaBench · 12 Algos → 1 Answer" aria-label="3 of 16">
+<section class="scene split" id="s-gliabench" data-f="field" data-title="GliaBench · 12 Algos → 1 Answer" aria-label="3 of 18">
   <div class="copy">
     <p class="k r">GliaBench &middot; UCSF &middot; Cedars-Sinai &middot; Stanford</p>
     <h2 class="r">12 algorithms. 1 question. No consensus answer.</h2>
@@ -418,7 +430,7 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
 • Single-pipeline tools or AI wrappers give one confident-looking set of stats — often with 29.6% donor false positives. Artemis runs 3 orthogonal pipelines simultaneously and tells the clinician with data exactly where the biology holds and where it fails.</aside>
 </section>
 
-<section class="scene split" id="s-loop" data-f="field" data-title="Lab-in-the-Loop" aria-label="4 of 16">
+<section class="scene split" id="s-loop" data-f="field" data-title="Lab-in-the-Loop" aria-label="4 of 18">
   <div class="copy">
     <p class="k r">Closed-loop biology</p>
     <h2 class="r">Every answer sets up the next experiment.</h2>
@@ -433,7 +445,7 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
   <aside class="note">• We do not drop a static PDF and disappear. Artemis runs a continuous Lab-in-the-Loop: tissue &amp; assay data enter, 3x parallel comp-bio + public GEO hunting ranks the strongest novel interaction, the wet lab validates the exact perturbation, and fresh data feeds the next cycle.</aside>
 </section>
 
-<section class="scene split" id="s-marr" data-f="field" data-title="Marr’s Three Layers" aria-label="5 of 16">
+<section class="scene split" id="s-marr" data-f="field" data-title="Marr’s Three Layers" aria-label="5 of 18">
   <div class="copy">
     <p class="k r">How we view comp bio &middot; David Marr (1982)</p>
     <h2 class="r">You can’t understand flight by studying only feathers.</h2>
@@ -450,7 +462,7 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
 • Layer 1 (Computation / flight): tissue-level clinical objective (4/4 held-out non-flight calls; TAM vs. reactive astrocyte interactions in GBM).</aside>
 </section>
 
-<section class="scene side" id="s-hunt" data-f="hunt" data-title="The Bioinformatics Design Engine" aria-label="6 of 16">
+<section class="scene side" id="s-hunt" data-f="hunt" data-title="The Bioinformatics Design Engine" aria-label="6 of 18">
   <div class="copy">
     <p class="k r">The Bioinformatics Design Engine</p>
     <h2 class="r">We hunt your data and public data for novel interactions.</h2>
@@ -460,7 +472,7 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
   <aside class="note">• Original twin-tumor particle trail: we combine a lab's private assay with public NCBI GEO cohorts inside deterministic Nextflow, R, and Python pipelines to verify conserved signals before the next experiment.</aside>
 </section>
 
-<section class="scene split" id="s-modalities" data-f="field" data-title="6 Modalities · Full Breadth" aria-label="7 of 16">
+<section class="scene split" id="s-modalities" data-f="field" data-title="6 Modalities · Full Breadth" aria-label="7 of 18">
   <div class="copy">
     <p class="k r">One team &middot; Full biological breadth</p>
     <h2 class="r">We work across every experiment a modern lab runs.</h2>
@@ -475,7 +487,7 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
 • Because Marr's three levels hold across every modality, Artemis handles the entire scientific arc without handing the lab off to five disconnected vendors.</aside>
 </section>
 
-<section class="scene split" id="s-gallery" data-f="field" data-title="Figure Book Gallery" aria-label="8 of 16">
+<section class="scene split" id="s-gallery" data-f="field" data-title="Figure Book Gallery" aria-label="8 of 18">
   <div class="copy">
     <p class="k r">Not an AI wrapper &middot; Real shipping engines</p>
     <h2 class="r">Publication-standard comp bio at scale.</h2>
@@ -512,7 +524,7 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
 4. Multi-gene single-cell UMAP atlas — plus pseudobulk rigor catching 29.6% inflated false positives from naive cell-level tests.</aside>
 </section>
 
-<section class="scene side" id="s-oxygen" data-f="tissue" data-b=".45,.03,.53,.9" data-t=".35,.02,.62,.32" data-title="GBM Workspace · UCSF" aria-label="9 of 16">
+<section class="scene side" id="s-oxygen" data-f="tissue" data-b=".45,.03,.53,.9" data-t=".35,.02,.62,.32" data-title="GBM Workspace · UCSF" aria-label="9 of 18">
   <img class="shot" src="./assets/v5_03.jpg" alt="126,738-cell glioblastoma tumor section mapped by oxygen gradient">
   <ul class="key r">
     <li><b style="background:#ff4038"></b>Hypoxic core</li>
@@ -540,7 +552,7 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
 126,738 individual glioblastoma cells rendered interactively so a surgeon or wet-lab PI can inspect the hypoxic core, transition ring, and immune infiltrates directly in the browser. Click "Launch Real GBM Workspace" to open it live.</aside>
 </section>
 
-<section class="scene side" id="s-traction" data-f="traction" data-title="Traction ($30K)" aria-label="10 of 16">
+<section class="scene side" id="s-traction" data-f="traction" data-title="Traction ($30K)" aria-label="10 of 18">
   <div class="copy">
     <p class="k r">Traction &middot; Real academic &amp; clinical demand</p>
     <h2 class="r">$13K month one. $30K month two.</h2>
@@ -561,7 +573,7 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
 • $13K in month 1, $30K in month 2, under $1K month-1 overhead. Labs start with a $3K scoped pilot and convert into recurring $5K/mo comp-bio team retainers.</aside>
 </section>
 
-<section class="scene split" id="s-monack" data-f="field" data-title="Land &amp; Expand (Stanford)" aria-label="11 of 16">
+<section class="scene split" id="s-monack" data-f="field" data-title="Land &amp; Expand (Stanford)" aria-label="11 of 18">
   <div class="copy">
     <p class="k r">How we get revenue · Stanford</p>
     <h2 class="r">One public-data hunt unlocks a 5-year R01</h2>
@@ -591,7 +603,45 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
 3. Result: immediate trust -> Year 1 of a 5-year NIH R01 through 2031. And at UCSF, another lab replaced its in-house bioinformatician and stayed with Artemis.</aside>
 </section>
 
-<section class="scene split" id="s-moat" data-f="field" data-title="Why We Win (Team + AI)" aria-label="12 of 16">
+<section class="scene split" id="s-biotech-pis" data-f="field" data-title="PIs Who Built Biotechs" aria-label="12 of 18">
+  <div class="copy">
+    <p class="k r">Our academic wedge IS biotech</p>
+    <h2 class="r">The PIs we meet don’t stay in academia &mdash; they build biotechs.</h2>
+    <p class="sub r">Winning elite wet-lab PIs puts Artemis inside therapeutic spinouts, advisory boards, and commercial pipelines from day one.</p>
+    <p class="src r">Plus direct biotech engagements: General Metabolics &middot; CalciMedica &middot; Sapience Therapeutics.</p>
+  </div>
+  <div class="vis r">
+    <div class="bpi-grid">
+      <div class="bpi-row"><div><b>Dr. Yadong Huang</b><i>Gladstone &middot; UCSF</i></div><span>Co-Founder, <strong>E-Scape Bio</strong> &amp; <strong>GABAeron</strong></span></div>
+      <div class="bpi-row"><div><b>Dr. Holger Willenbring</b><i>UCSF Liver Center</i></div><span>Co-Founder, <strong>Ambys Medicines</strong></span></div>
+      <div class="bpi-row"><div><b>Dr. Philipp E. Scherer</b><i>UT Southwestern</i></div><span><strong>PriveBio</strong> spinout &middot; Board, <strong>Lipidio</strong></span></div>
+      <div class="bpi-row"><div><b>Dr. Nicho Hatsopoulos</b><i>Univ. of Chicago</i></div><span>Co-Founder, <strong>Cyberkinetics</strong> (BrainGate)</span></div>
+      <div class="bpi-row"><div><b>Dr. Mikhail Shapiro</b><i>Caltech &middot; HHMI</i></div><span>Co-Founder, <strong>Merge Labs</strong> (BCI + AI)</span></div>
+      <div class="bpi-row"><div><b>Dr. Scott L. Friedman</b><i>Mount Sinai</i></div><span>SAB, <strong>MAX BioPharma</strong> &middot; Blade / Glympse</span></div>
+    </div>
+  </div>
+  <aside class="note">• Directly answers the classic skeptical-VC question: "Isn't academic academia small?"
+• No — the exact PIs we already meet and work with ARE the biotech founders and translational leaders: Yadong Huang (E-Scape Bio, GABAeron), Holger Willenbring (Ambys Medicines), Philipp Scherer (PriveBio spinout, Lipidio board), Nicho Hatsopoulos (Cyberkinetics/BrainGate), Mikhail Shapiro (Merge Labs), and Scott Friedman (Mount Sinai Dean for Therapeutic Discovery, MAX BioPharma SAB).
+• Academic labs are the lowest-CAC wedge directly into venture-backed biotech.</aside>
+</section>
+
+<section class="scene split" id="s-timing" data-f="field" data-title="Why Now · Bill Gross (42%)" aria-label="13 of 18">
+  <div class="copy">
+    <p class="k r">Why now &middot; Bill Gross (Idealab, 200+ startups)</p>
+    <h2 class="r">Timing accounts for 42% of startup success.</h2>
+    <p class="sub r">Three irreversible shifts just collided: routine spatial &amp; multi-omics runs, the 2023 NIH public-data mandate, and frontier compute paired with deterministic containers.</p>
+    <p class="src r">Adapted from Bill Gross, Idealab TED Study (200+ companies); NIH Data Management &amp; Sharing Policy (2023).</p>
+  </div>
+  <div class="vis r">
+    <div class="hero-cv-wrap">
+      <canvas id="cv-timing" class="hero-cv" aria-label="Animated Bill Gross Idealab startup success factors chart highlighting Timing at 42 percent"></canvas>
+    </div>
+  </div>
+  <aside class="note">• Bill Gross (Idealab) analyzed 200+ startups and proved Timing (42%) beats Team/Execution (32%), Idea (28%), Business Model (24%), and Funding (14%).
+• Artemis could not have existed 3 years ago: (1) 10x Xenium/CosMx/long-read runs just became routine, (2) the 2023 NIH DMS Policy opened a massive public cross-cohort dataset on NCBI GEO, and (3) frontier models + deterministic R/Python/Nextflow containers finally make 3x parallel analysis economical in days.</aside>
+</section>
+
+<section class="scene split" id="s-moat" data-f="field" data-title="Why We Win (Team + AI)" aria-label="14 of 18">
   <div class="copy">
     <p class="k r">Why we win &middot; Accelerated comp-bio team</p>
     <h2 class="r">Better AI accelerates our team &mdash; it doesn’t replace us.</h2>
@@ -639,7 +689,7 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
 3. Beyond academia: biotechs with $150K+ in-house bioinformaticians still buy surge capacity, independent pre-submission audits, and core/metabolomics white-label workflows.</aside>
 </section>
 
-<section class="scene split" id="s-about" data-f="field" data-title="About Me · Chopped → GBM" aria-label="13 of 16">
+<section class="scene split" id="s-about" data-f="field" data-title="About Me · Chopped → GBM" aria-label="15 of 18">
   <div class="copy">
     <p class="k r">About me &middot; Chopped Junior S5 (“Why So Blue?”)</p>
     <h2 class="r">From mystery basket to glioblastoma.</h2>
@@ -659,7 +709,7 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
 • Watch the animation on the right: every glioblastoma lab faces a multi-omics mystery basket — CosMx, NCBI GEO, 10x, proteomics, lipidomics, WGS — and Artemis organizes all of it into one clinically actionable finding.</aside>
 </section>
 
-<section class="scene split" id="s-founders" data-f="field" data-title="Founders &amp; Caltech Thesis" aria-label="14 of 16">
+<section class="scene split" id="s-founders" data-f="field" data-title="Founders &amp; Caltech Thesis" aria-label="16 of 18">
   <div class="copy">
     <p class="k r">Domain-native founders &middot; Caltech ’25</p>
     <h2 class="r">We have stood in that line.</h2>
@@ -692,7 +742,7 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
 • Bella: Caltech Biology '25, Johns Hopkins MS, Cedars-Sinai, OHSU.</aside>
 </section>
 
-<section class="scene split" id="s-faces" data-f="field" data-title="Scientists &amp; Logos" aria-label="15 of 16">
+<section class="scene split" id="s-faces" data-f="field" data-title="Scientists &amp; Logos" aria-label="17 of 18">
   <div class="copy">
     <p class="k r">The scientists behind Artemis</p>
     <h2 class="r">Real labs. Real papers coming out.</h2>
@@ -724,10 +774,11 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
   <aside class="note">• Pause on the faces and official institutional logos behind Artemis: Logan, Bella, Jamie Kwon (Caltech/Stanford Quake Lab &amp; CZ Biohub), Dr. Bluma Lesch (Yale), Dr. Philipp Scherer (UTSW), Dr. Jacob Young (UCSF), and Dr. Martin Picard (Columbia Mitochondrial Psychobiology Lab, where Logan was acknowledged in Karan et al., J Mol Med 2022, PMID 35635577 for systematic literature synthesis).</aside>
 </section>
 
-<section class="scene side" id="s-ask" data-f="ask" data-title="If You Invest Today ($1M)" aria-label="16 of 16">
+<section class="scene side" id="s-ask" data-f="ask" data-title="If You Invest Today ($1M)" aria-label="18 of 18">
   <div class="copy">
     <p class="k r">If you invest today &middot; Raising $1 million</p>
     <h2 class="r">Scale to $100K+/mo &mdash; where data becomes discovery.</h2>
+    <p class="adp-vision r">ADP pays 1 in 5 Americans. <span>Artemis will analyze 1 in 3 spatial datasets</span> &mdash; replacing core services supporting 100+ labs.</p>
     <p class="sub r">Both of us are 23. We want investors who bring <span class="hl">warm intros &amp; mentorship</span> as we scale fast.</p>
     <div class="ask-grid r">
       <div class="arow"><b>PhD Interns</b><span>Hire PhD &amp; comp-bio interns across top institutions with <code>.edu</code> school emails to grow rapidly inside labs.</span></div>
@@ -1704,6 +1755,67 @@ Promise.race([fonts, new Promise(r => setTimeout(r, 2500))]).then(start);
     }
   }
 
+
+  // --- 7. BILL GROSS IDEALAB: TIMING = 42% (#cv-timing) ---
+  const tmCv = document.getElementById('cv-timing');
+  const bgBars = [
+    { lbl: 'TIMING',         pct: 42, hi: true },
+    { lbl: 'TEAM / EXEC',    pct: 32, hi: false },
+    { lbl: 'IDEA',           pct: 28, hi: false },
+    { lbl: 'BUSINESS MODEL', pct: 24, hi: false },
+    { lbl: 'FUNDING',        pct: 14, hi: false },
+  ];
+  let tmStart = null;
+  function drawTiming(t){
+    if(!tmCv || !tmCv.closest('.scene.on')){ tmStart = null; return; }
+    if(tmStart === null) tmStart = t;
+    const f = fitCanvas(tmCv); if(!f) return;
+    const { ctx, W, H } = f;
+    ctx.clearRect(0, 0, W, H);
+    const prog = Math.min(1, (t - tmStart) / 1.15);
+    const ease = 1 - Math.pow(1 - prog, 3);
+    const padX = 18, lblW = W < 440 ? 105 : 138, maxBarW = W - lblW - padX * 2 - 48;
+
+    ctx.fillStyle = TEAL; ctx.font = `600 10.5px ${MONO}`; ctx.textAlign = 'left';
+    ctx.fillText('IDEALAB STUDY · 200+ STARTUPS (BILL GROSS)', padX, 22);
+
+    bgBars.forEach((b, i) => {
+      const y = 48 + i * ((H - 122) / 5);
+      const bh = 22;
+      const bw = maxBarW * (b.pct / 45) * ease;
+      // Label
+      ctx.fillStyle = b.hi ? INK : DIM;
+      ctx.font = `${b.hi ? 700 : 500} ${W < 440 ? 9.5 : 11}px ${MONO}`;
+      ctx.textAlign = 'right';
+      ctx.fillText(b.lbl, padX + lblW - 12, y + 15);
+      // Track
+      ctx.fillStyle = 'rgba(255,255,255,0.04)';
+      ctx.beginPath(); ctx.roundRect(padX + lblW, y, maxBarW, bh, 5); ctx.fill();
+      // Filled bar
+      const pulse = b.hi ? (0.85 + 0.15 * Math.sin(t * 3.5)) : 1;
+      ctx.fillStyle = b.hi ? `rgba(83,214,186,${pulse})` : 'rgba(130,158,154,0.34)';
+      ctx.beginPath(); ctx.roundRect(padX + lblW, y, Math.max(4, bw), bh, 5); ctx.fill();
+      // Value
+      ctx.fillStyle = b.hi ? TEAL : DIM;
+      ctx.font = `${b.hi ? 700 : 500} 11.5px ${MONO}`;
+      ctx.textAlign = 'left';
+      ctx.fillText(`${Math.round(b.pct * ease)}%`, padX + lblW + bw + 10, y + 15);
+    });
+
+    // 3 Converging Catalysts footer strip
+    const cy = H - 44;
+    const cats = ['01 SPATIAL & OMICS EXPLOSION', '02 NIH 2023+ PUBLIC GEO DATA', '03 AI + DETERMINISTIC HPC'];
+    const cw = (W - padX * 2) / 3;
+    cats.forEach((ct, i) => {
+      const cx = padX + cw * i + cw * 0.5;
+      ctx.strokeStyle = 'rgba(83,214,186,0.28)'; ctx.lineWidth = 1;
+      ctx.beginPath(); ctx.roundRect(padX + cw * i + 4, cy, cw - 8, 28, 6); ctx.stroke();
+      ctx.fillStyle = i === 0 ? CORAL : (i === 1 ? BLUE : TEAL);
+      ctx.font = `600 ${W < 440 ? 7.5 : 9}px ${MONO}`; ctx.textAlign = 'center';
+      ctx.fillText(ct, cx, cy + 17);
+    });
+  }
+
   function tick(now){
     const t = now * 0.001;
     drawBottleneck(t);
@@ -1712,6 +1824,7 @@ Promise.race([fonts, new Promise(r => setTimeout(r, 2500))]).then(start);
     drawMarr(t);
     drawGbmBasket(t);
     drawModalities(t);
+    drawTiming(t);
     requestAnimationFrame(tick);
   }
   requestAnimationFrame(tick);
