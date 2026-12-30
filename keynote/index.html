@@ -789,6 +789,20 @@ body{background:radial-gradient(ellipse at 72% 28%, #0d2022 0%, #071213 58%, #05
 .conc-hdr span{font:700 9.5px/1 var(--mono);color:var(--ink);letter-spacing:.05em}
 .conc-hdr b{font:700 9.5px/1 var(--mono);color:var(--teal)}
 
+
+.p-showcase{margin-top:12px;padding:10px 12px;border-radius:10px;background:rgba(99,228,201,.07);border:1px solid rgba(99,228,201,.34)}
+.p-pills{display:flex;flex-wrap:wrap;gap:6px}
+.p-pills a{display:inline-flex;align-items:center;padding:5px 9px;border-radius:6px;background:rgba(7,18,19,.92);border:1px solid rgba(99,228,201,.42);font:600 9.5px/1 var(--mono);color:var(--teal);text-decoration:none;transition:background .16s,color .16s}
+.p-pills a:hover{background:var(--teal);color:#051011}
+.tl-bar{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;width:100%;max-width:1280px;margin-top:14px;padding-top:12px;border-top:1px solid rgba(99,228,201,.28)}
+.tl-pt{padding:8px 11px;border-radius:8px;background:rgba(13,25,26,.88);border:1px solid rgba(99,228,201,.22)}
+.tl-pt.hi{background:rgba(99,228,201,.11);border-color:var(--teal)}
+.tl-pt span{display:block;font:700 9px/1 var(--mono);color:var(--teal);letter-spacing:.06em}
+.tl-pt b{display:block;font:600 13.5px/1.2 var(--serif);color:var(--ink);margin-top:3px}
+.tl-pt em{display:block;font:400 10.5px/1.3 var(--sans);font-style:normal;color:var(--soft);margin-top:2px}
+#s-in-action .act-grid4 .act-card img{height:215px}
+@media (max-aspect-ratio:1/1){.tl-bar{grid-template-columns:1fr 1fr}}
+
 </style>
 </head>
 <body>
@@ -943,7 +957,7 @@ body{background:radial-gradient(ellipse at 72% 28%, #0d2022 0%, #071213 58%, #05
   </div>
   <div class="vis r">
     <div class="eng-steps">
-      <p class="fw-lbl" style="margin:0 0 6px">HOW WE APPROACH EVERY CLIENT ENGAGEMENT (FDE CADENCE)</p>
+      <p class="fw-lbl" style="margin:0 0 6px">EVERY ENGAGEMENT STARTS WITH A MEANINGFUL BIOLOGICAL QUESTION</p>
       <div class="eng-card"><span>WEEK 1 &middot; DIAGNOSTIC &amp; BENCHMARK</span><b>Forward-Deployed Scientist + PI</b><p>Audit raw data, batch confounders &amp; experimental design directly with the wet-lab PI; launch 3&ndash;100+ parallel domain algorithms.</p></div>
       <div class="eng-card hi"><span>WEEK 2 &middot; DELIVERABLE &amp; PORTAL</span><b>Interactive Portal + LaTeX Scientific Report</b><p>Ship a live click-to-explore spatial portal, publication-grade figures, reproducible code, and a genuine LaTeX paper pre-read.</p></div>
       <div class="eng-card"><span>MONTH 2+ &middot; COMPOUNDING PLATFORM</span><b>Hosted Workbench + Proactive R01 Support</b><p>Compile the lab’s recurring assays into sticky hosted Workbench pipelines and watch every new public dataset &amp; grant opportunity.</p></div>
@@ -1312,6 +1326,19 @@ body{background:radial-gradient(ellipse at 72% 28%, #0d2022 0%, #071213 58%, #05
         </div>
       </div>
     </div>
+    <div class="p-showcase r">
+      <p class="fw-lbl" style="margin:0 0 7px">EXPLORE ALL 8 LIVE PUBLIC ARTEMIS PORTALS (CLICK ANY)</p>
+      <div class="p-pills">
+        <a href="https://logan196.github.io/artemis-spatial-workbench-gbm/" target="_blank" rel="noopener">Dr. Young &middot; UCSF GBM &#8599;</a>
+        <a href="https://logan196.github.io/gliabench-portal/" target="_blank" rel="noopener">GliaBench Consortium &#8599;</a>
+        <a href="https://logan-9726-artemis-zaky-pulpitis-portal.static.hf.space/" target="_blank" rel="noopener">Dr. Zaky &middot; UPitt Pulpitis &#8599;</a>
+        <a href="https://logan-9726-artemis-burda-banksy.static.hf.space/" target="_blank" rel="noopener">Dr. Burda &middot; Cedars-Sinai &#8599;</a>
+        <a href="https://logan-9726-artemis-keller-prostate-spatial.static.hf.space/" target="_blank" rel="noopener">Dr. Keller &middot; UMich Prostate &#8599;</a>
+        <a href="https://logan-9726-artemis-kelleher-uterine-gland.static.hf.space/" target="_blank" rel="noopener">Dr. Kelleher &middot; Mizzou Organoids &#8599;</a>
+        <a href="https://logan-9726-artemis-embryo-workbench.static.hf.space/" target="_blank" rel="noopener">Virtual Embryo Atlas &#8599;</a>
+        <a href="https://artemis-prod.onrender.com/lookup" target="_blank" rel="noopener">Citation Concierge (/lookup) &#8599;</a>
+      </div>
+    </div>
   </div>
   <aside class="note">• Two live, click-to-explore clinical portals (University of Pittsburgh & Cedars-Sinai) showing the concrete before-and-after: 6–8 months for a static PDF vs days for a live spatial portal.</aside>
 </section>
@@ -1423,35 +1450,27 @@ body{background:radial-gradient(ellipse at 72% 28%, #0d2022 0%, #071213 58%, #05
   <aside class="note">• Visual proof that academic PIs are NOT a dead-end market — they ARE the biotech founders, Third Rock/OpenAI-backed company creators, and therapeutic deans. Every card shows their face, institution, and real biotech company.</aside>
 </section>
 
-<section class="scene split" id="s-proxima-io360" data-f="field" data-title="PROXIMA, IO360° 2027 & Matched H&E" aria-label="23 of 32">
+<section class="scene split" id="s-proxima-io360" data-f="field" data-title="PROXIMA & IO360° 2027 Posters" aria-label="23 of 32">
   <div class="copy">
-    <p class="k r">Peer-reviewed momentum &middot; PROXIMA &middot; IO360&deg; 2027</p>
-    <h2 class="r">Matched H&amp;E to spatial, open science, and bespoke lab tooling.</h2>
-    <p class="sub r">Both Artemis abstracts &mdash; <span class="hl">NicheFlux</span> (spatial program flow) and <span class="hl">StainBrain</span> (matched H&amp;E-to-spatial pathology) &mdash; were accepted for <strong>IO360&deg; 2027</strong> (March 16&ndash;18), alongside our <strong>PROXIMA</strong> spatial manuscript.</p>
-    <div class="cta-row r">
-      <button type="button" class="portal-btn" data-play-vid="./assets/v9_demo_gbm_tam.mp4" data-vid-title="Artemis Spatial Portal · Glioblastoma Xenium 315-plex (69,619 cells · Matched snRNA-seq)">&#9654; Watch GBM Xenium Portal Live (1:10)</button>
+    <p class="k r">Peer-reviewed validation &middot; PROXIMA &middot; IO360&deg; 2027</p>
+    <h2 class="r">Two posters accepted at IO360&deg; 2027 &mdash; plus our PROXIMA manuscript.</h2>
+    <p class="sub r">Both <span class="hl">NicheFlux</span> (spatial program flow) and <span class="hl">StainBrain</span> (matched H&amp;E-to-spatial pathology) passed peer review for IO360&deg; 2027 (March 16&ndash;18), validating our biology in public.</p>
+    <div class="cta-row r" style="margin-top:14px">
+      <button type="button" class="portal-btn" data-play-vid="./assets/v9_demo_gbm_tam.mp4" data-vid-title="Artemis Spatial Portal · Glioblastoma Xenium 315-plex (69,619 cells · Matched snRNA-seq)">&#9654; Watch 69,619-Cell GBM Portal (1:10)</button>
       <a class="portal-btn ghost" href="https://logan196.github.io/artemis-spatial-workbench-gbm/" target="_blank" rel="noopener">Open Matched Spatial Portal &#8599;</a>
     </div>
-    <p class="src r">IO360&deg; 2027 accepted posters (NicheFlux + StainBrain) &middot; PROXIMA v2 manuscript &middot; Custom UTSW Scherer Lab CLI portal.</p>
+    <p class="src r">IO360&deg; 2027 accepted abstracts (NicheFlux + StainBrain) &middot; PROXIMA v2 manuscript.</p>
   </div>
   <div class="vis r">
-    <div class="prox-grid">
-      <button type="button" class="pfig" data-play-vid="./assets/v9_demo_gbm_tam.mp4" data-vid-title="Artemis Spatial Portal · Glioblastoma Xenium 315-plex (69,619 cells · Matched snRNA-seq)">
-        <img src="./assets/v9_demo_gbm_tam.jpg" alt="Artemis BioLabs Spatial Portal Glioblastoma Xenium 315-plex 69,619 cells" />
-        <div><b>Matched Spatial &amp; snRNA-seq TAM Portal &#9654;</b><span>69,619 GBM cells &middot; UMAP + Spatial + Method Leaderboard + Copilot</span></div>
-      </button>
-      <div class="pfig">
-        <img src="./assets/v11_poster.jpg" alt="Artemis BioLabs Peer-Reviewed Scientific Poster" />
-        <div><b>Artemis Peer-Reviewed Poster &amp; PROXIMA</b><span>“The rate at which we generate biological data has outpaced our capacity to interrogate it.” &mdash; Join the Hunt.</span></div>
-      </div>
-      <div class="pfig">
-        <img src="./assets/v9_scherer_cli.jpg" alt="Bespoke Scherer Lab Portal CLI welcome.py" />
-        <div><b>Bespoke Lab Software (UTSW Scherer Lab)</b><span>Custom lab-branded CLI &amp; interactive portals every PI actually uses</span></div>
+    <div class="krak-card mo-paper">
+      <img src="./assets/v11_poster.jpg" alt="Artemis BioLabs Peer-Reviewed Scientific Poster" style="width:100%;max-height:470px;object-fit:contain;display:block;padding:0" />
+      <div class="krak-cap">
+        <b>PEER-REVIEWED CONFERENCE POSTER &middot; JOIN THE HUNT</b>
+        <span>“The rate at which we generate biological data has outpaced our capacity to interrogate it.”</span>
       </div>
     </div>
   </div>
-  <aside class="note">• Highlight peer-reviewed external validation: both Artemis posters (NicheFlux + StainBrain matched H&E-to-spatial) are accepted at IO360° 2027 (March 16–18), alongside the PROXIMA spatial manuscript.
-• Click the glowing 69,619-cell GBM Xenium 315-plex portal card to play the live TAM vs astrocyte leaderboard video right inside the deck.</aside>
+  <aside class="note">• Clean, large, unmistakable view of Logan's real Artemis scientific conference poster alongside IO360° 2027 acceptance (both NicheFlux + StainBrain posters) and the live 69,619-cell matched spatial portal video.</aside>
 </section>
 
 <section class="scene split" id="s-wedge-demos" data-f="field" data-title="Start Narrow · 34x Growth & Live Videos" aria-label="24 of 32">
@@ -1649,6 +1668,12 @@ body{background:radial-gradient(ellipse at 72% 28%, #0d2022 0%, #071213 58%, #05
       <figcaption><b>On-Site at Stanford (Wu Tsai / ChEM-H)</b><span>Turning campus lab meetings directly into paid spatial pilots.</span></figcaption>
     </figure>
   </div>
+  <div class="tl-bar r" aria-label="Artemis BioLabs dated milestone timeline">
+    <div class="tl-pt"><span>OCT 2025</span><b>Founded</b><em>Caltech CNS + USC Keck launch</em></div>
+    <div class="tl-pt"><span>NOV 2025</span><b>First Portals</b><em>GliaBench (UCSF · Cedars · Stanford)</em></div>
+    <div class="tl-pt hi"><span>DEC 2025</span><b>$30K Month 2</b><em>10+ institutions · 2 IO360&deg; posters</em></div>
+    <div class="tl-pt"><span>Q1 2026</span><b>$100K+/mo Target</b><em>5 biotech clients · PhD intern wedge</em></div>
+  </div>
   <aside class="note">• Real field photos of Artemis in action: meeting PIs face-to-face, inside live Illumina NovaSeq X genomics cores, at the wet-lab biosafety bench, and on campus at Stanford Wu Tsai / ChEM-H.</aside>
 </section>
 
@@ -1721,7 +1746,7 @@ body{background:radial-gradient(ellipse at 72% 28%, #0d2022 0%, #071213 58%, #05
       <div class="arow"><b>Workbench + HPC</b><span>Dedicated compute &amp; hosted platform adoption so every lab engagement compiles into compounding software.</span></div>
       <div class="arow"><b>What We Seek</b><span>High-conviction partners who bring <span class="hl">warm biotech &amp; institutional intros</span> and operational mentorship to scale fast.</span></div>
     </div>
-    <p class="hunt-close r">Join the hunt. &middot; <em>Where data becomes discovery.</em></p>
+    <p class="hunt-close r">Every engagement starts with a meaningful biological question. &nbsp;&middot;&nbsp; Join the hunt. &middot; <em>Where data becomes discovery.</em></p>
     <p class="src r">logan@artemislabs.bio &middot; artemislabs.bio</p>
   </div>
   <aside class="note">• Close with total command: $30K in month 2 across 10+ institutions, $180M+ NIH-funded scientific network.
