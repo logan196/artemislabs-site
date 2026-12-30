@@ -496,6 +496,33 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
 
 
 #s-faces.scene{flex-direction:column;justify-content:center;align-items:flex-start;padding:42px 6vw 62px}#s-faces .copy{max-width:none;margin-bottom:6px}
+
+.urg-with-pic{display:grid;grid-template-columns:86px 1fr;gap:12px;align-items:center;margin-top:16px;padding:10px 12px;border-radius:10px;background:rgba(12,20,20,.88);border:1px solid rgba(242,154,99,.38)}
+.gbm-thumb{width:86px;height:66px;border-radius:7px;object-fit:cover;border:1px solid rgba(83,214,186,.45);box-shadow:0 0 18px rgba(83,214,186,.22)}
+.urg-txt{font:400 12px/1.4 var(--sans);color:var(--soft)}.urg-txt b{color:var(--orange)}.urg-txt strong{color:var(--ink)}
+
+.banksy-mini{display:grid;grid-template-columns:148px 1fr;gap:11px;align-items:center;margin-top:14px;padding:8px 10px;border-radius:9px;background:rgba(10,18,18,.88);border:1px solid rgba(83,214,186,.24)}
+.banksy-mini img{width:148px;height:88px;object-fit:contain;background:#f7faf9;border-radius:6px;padding:3px}
+.banksy-mini b{display:block;font:600 10.5px/1.25 var(--mono);color:var(--teal);margin-bottom:3px}
+.banksy-mini span{display:block;font:400 11px/1.35 var(--sans);color:var(--soft)}
+
+.nygc-loop.reno{height:495px;max-height:70vh}
+.nygc-loop.reno .lnode{width:186px;padding:8px 11px 9px}
+.lic{display:block;width:80px;height:20px;margin:5px 0 4px}
+.nygc-loop.reno .lnode.n1{top:0}.nygc-loop.reno .lnode.n2{top:27%;right:-4px}.nygc-loop.reno .lnode.n5{top:27%;left:-4px}
+.nygc-loop.reno .lnode.n3{bottom:0;right:4%}.nygc-loop.reno .lnode.n4{bottom:0;left:4%}
+
+.marr-toggles{display:grid;gap:7px;margin-top:14px}
+.mtog{display:grid;grid-template-columns:8.2em 1fr;grid-template-rows:auto auto;column-gap:10px;row-gap:2px;align-items:center;text-align:left;padding:8px 10px;border-radius:9px;background:rgba(8,14,14,.84);border:1px solid rgba(255,255,255,.10);cursor:pointer;transition:all .18s}
+.mtog .mtag{grid-row:1 / span 2}
+.mtog b{font:600 12.5px/1.2 var(--serif);color:var(--ink)}
+.mtog i{font:400 10.5px/1.3 var(--sans);font-style:normal;color:var(--dim)}
+.mtog.on,.mtog:hover{border-color:var(--teal);background:rgba(83,214,186,.10)}
+.mtog.on i{color:var(--soft)}
+
+.hunt-pills{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.hunt-pills span{font:600 10px/1 var(--mono);color:var(--teal);background:rgba(83,214,186,.10);border:1px solid rgba(83,214,186,.32);padding:6px 10px;border-radius:99px;letter-spacing:.04em;text-transform:uppercase}
+
 </style>
 </head>
 <body>
@@ -503,22 +530,41 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
 <canvas id="cv" aria-hidden="true"></canvas>
 
 <!-- 1. WELCOME TO OUR LABS (Isometric Architectural HPC Visual + Real Tech Logos) -->
-<section class="scene side" id="s-open" data-f="cover" data-title="Artemis BioLabs" aria-label="1 of 20">
+<section class="scene side" id="s-open" data-f="cover" data-title="Artemis BioLabs" aria-label="1 of 21">
   <div class="copy">
     <p class="k r">Artemis BioLabs &middot; Where data becomes discovery</p>
     <h1 class="r">Where data becomes discovery.</h1>
-    <p class="sub r">Accelerated computational biology for medicine’s biggest problems &mdash; Caltech-led team uncovering novel interactions and clinically relevant decisions.</p>
+    <p class="sub r">Accelerated computational biology for the terabyte era of multi-omics &mdash; a Caltech-led team turning raw tissue, sequence, and chromatin into clinical discovery.</p>
   </div>
   <aside class="note">• Let the rotating A·T·C·G dodecahedron breathe for 3 seconds before speaking.
 • We are NOT an AI SaaS wrapper — we are an accelerated computational biology team taking on the biggest, most expansive questions in medicine (glioblastoma, colorectal cancer, spatial immunology) so clinicians can make faster, better-informed decisions.</aside>
 </section>
 
-<section class="scene split" id="s-problem" data-f="field" data-title="The Data Bottleneck" aria-label="2 of 20">
+<section class="scene split" id="s-mythos" data-f="field" data-title="Why Artemis · The Hunt" aria-label="2 of 21">
+  <div class="copy">
+    <p class="k r">Why Artemis &middot; Goddess of the Hunt</p>
+    <h2 class="r">Modern biology doesn’t lack data &mdash; it lacks the hunter.</h2>
+    <p class="sub r">In Greek myth, <span class="hl">Artemis</span> is the goddess of the hunt. We named the company for one discipline: tracking down the real biological signal hidden inside terabytes of raw tissue, sequence, and chromatin.</p>
+    <p class="src r">Data &rarr; The Hunt &rarr; Clinical Discovery.</p>
+  </div>
+  <div class="vis r">
+    <div class="hero-cv-wrap">
+      <canvas id="cv-arrow" class="hero-cv" aria-label="Animated glowing Artemis arrow firing into a spinning 3D wireframe dodecahedron and igniting a discovery shockwave"></canvas>
+    </div>
+  </div>
+  <aside class="note">• Pause for 3 seconds and let the arrow pierce the dodecahedron.
+• Every modern lab already owns terabytes of sequencing, spatial, and imaging data. What wins in medicine is the precision hunter — Artemis — turning noise into a verified therapeutic discovery.</aside>
+</section>
+
+<section class="scene split" id="s-problem" data-f="field" data-title="The Data Bottleneck" aria-label="3 of 21">
   <div class="copy">
     <p class="k r">The computational bottleneck</p>
     <h2 class="r">The rate at which we generate biological data has outpaced our capacity to interrogate it.</h2>
     <p class="sub r"><span class="hl">87%</span> of labs hit the computational wall (<span class="hl">$98,920/yr</span> hire, <span class="warm">3&ndash;6 mo</span> core queue).</p>
-    <div class="urgency r"><b>Clinical urgency:</b> Glioblastoma median survival is ~15 months (~6.9% 5-yr). Colorectal cancer is the #1 cancer killer under 50 (~154K US cases/yr).</div>
+    <div class="urg-with-pic r">
+      <img class="gbm-thumb" src="./assets/v6_banksy.png" alt="Glowing human glioblastoma spatial tissue section" />
+      <div class="urg-txt"><b>Clinical urgency:</b> Glioblastoma median survival is <strong>~15 months</strong> (~6.9% 5-yr). Colorectal cancer is the <strong>#1 cancer killer under 50</strong> (~154K US cases/yr).</div>
+    </div>
   </div>
   <div class="vis r">
     <div class="hero-cv-wrap">
@@ -529,86 +575,86 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
 • In glioblastoma (~15 mo median survival) or colorectal cancer (#1 cancer killer under 50), a 6-month analysis queue costs real patient lives.</aside>
 </section>
 
-<section class="scene split" id="s-gliabench" data-f="tissue" data-title="GliaBench · Parallel Proof" aria-label="3 of 20">
+<section class="scene side" id="s-gliabench" data-f="tissue" data-title="GliaBench · Hypoxia Vote" aria-label="4 of 21">
   <div class="copy">
     <p class="k r">GliaBench &middot; UCSF &middot; Cedars-Sinai &middot; Stanford</p>
     <h2 class="r">12 algorithms, 1 question, 0 consensus.</h2>
-    <p class="sub r">We run <span class="hl">3 pipelines in parallel</span> &mdash; proving with data where methods agree or fail on real glioblastoma slices (Dr. Young’s live hypoxia-vote tissue runs behind this stage) for faster clinical decisions.</p>
+    <p class="sub r">We run <span class="hl">3 pipelines in parallel</span> on Dr. Young’s human glioblastoma tissue &mdash; proving with data where methods agree or fail for faster, informed clinical decisions.</p>
     <div class="vote-bar r">
       <button type="button" class="vbtn on" data-tissue-mode="vote">3 Pipelines &middot; Hypoxia Vote</button>
       <button type="button" class="vbtn" data-tissue-mode="core">Consensus Hypoxic Core</button>
     </div>
-    <p class="src r">AT4 human GBM slice &middot; 8 BANKSY domains (&lambda;=0.8): infiltrated cortex 620 &mu;m &rarr; hypoxic core 6 &mu;m. Donor-aware QC catches 29.6% false positives.</p>
-  </div>
-  <div class="vis r">
-    <div class="fig-frame light-fig">
-      <img src="./assets/v6_banksy.png" alt="GliaBench AT4 human GBM section: 8 BANKSY domains ordered edge to hypoxic core" />
+    <div class="banksy-mini r">
+      <img src="./assets/v6_banksy.png" alt="GliaBench AT4 8 BANKSY domains edge to hypoxic core" />
+      <div><b>AT4 BANKSY (&lambda;=0.8)</b><span>8 domains ordered edge to core: infiltrated cortex 620 &mu;m &rarr; hypoxic core 6 &mu;m &middot; 29.6% false positives caught.</span></div>
     </div>
-    <p class="fig-cap">Real GliaBench BANKSY segmentation (AT4 section, &lambda;=0.8) &middot; live Dr. Young hypoxia-vote particle field behind stage</p>
   </div>
-  <aside class="note">• Pairs the live interactive Dr. Young GBM hypoxia-vote animation with the real GliaBench BANKSY segmentation (AT4 section, 8 domains from cortex 620 µm to hypoxic core 6 µm).
-• Click the Hypoxia Vote toggle live on Zoom to demonstrate how 3 parallel pipelines prove where biology is real vs noise.</aside>
+  <aside class="note">• Now the glowing Dr. Young human GBM hypoxia-vote animation commands the entire right half of the screen completely unobstructed.
+• Click the Hypoxia Vote toggle live on screen while referencing the compact BANKSY AT4 domain proof (620 µm infiltrated cortex down to 6 µm hypoxic core).</aside>
 </section>
 
-<section class="scene split" id="s-loop" data-f="field" data-title="Lab-in-the-Loop" aria-label="4 of 20">
+<section class="scene split" id="s-loop" data-f="field" data-title="Lab-in-the-Loop" aria-label="5 of 21">
   <div class="copy">
     <p class="k r">The Artemis Learning Loop</p>
     <h2 class="r">Predict first. Measure independently. Score transparently. Learn what failed.</h2>
-    <p class="sub r">Static analysis stops at a PDF. We close the loop between computational prediction and wet-lab perturbation &mdash; freezing predictions before readout so every experiment sharpens the next.</p>
+    <p class="sub r">Static analysis stops at a PDF. We close the loop between computation and wet-lab perturbation &mdash; freezing predictions before readout so every cycle compounds.</p>
     <blockquote class="epig r">“What I cannot create, I do not understand.” <cite>&mdash; Richard Feynman, Caltech (1988)</cite></blockquote>
   </div>
   <div class="vis r">
-    <div class="nygc-loop" aria-label="5-stage closed scientific learning loop: Design, Build, Predict, Test, Refine">
+    <div class="nygc-loop reno" aria-label="5-stage closed scientific learning loop with icons">
       <canvas id="cv-loop-ring" class="loop-bg-cv"></canvas>
-      <div class="lcenter"><b>Closed<br/>Discovery Loop</b><span>Iteratively uncover biological logic &amp; rank the exact next experiment</span></div>
-      <div class="lnode n1"><i>1. DESIGN</i><b>Hypothesis &amp; Assay</b><p>Rank regulatory DNA, CRISPR guides, spatial panels &amp; perturbations.</p></div>
-      <div class="lnode n2"><i>2. BUILD</i><b>Wet-Lab Execution</b><p>Engineer cells, organoids, or tissue cohorts with our partner PIs.</p></div>
-      <div class="lnode n3"><i>3. PREDICT</i><b>Freeze Predictions</b><p>Run 3 parallel pipelines &amp; lock predictions before experimental readout.</p></div>
-      <div class="lnode n4"><i>4. TEST</i><b>Measure In Vivo</b><p>Profile spatially &amp; multi-omically (Xenium, CosMx, RNA, chromatin).</p></div>
-      <div class="lnode n5"><i>5. REFINE</i><b>Score &amp; Learn</b><p>Expose failures transparently, refine models &amp; guide the next cycle.</p></div>
+      <div class="lcenter"><b>Closed<br/>Learning Loop</b><span>Iteratively uncover biological logic in vivo</span></div>
+      <div class="lnode n1"><div class="nhdr"><i>1. DESIGN</i></div><b>Regulatory DNA &amp; Assay</b><svg class="lic" viewBox="0 0 80 18"><rect x="2" y="7" width="76" height="4" rx="2" fill="#233737"/><rect x="8" y="4" width="12" height="10" rx="2" fill="#53d6ba"/><rect x="25" y="4" width="8" height="10" rx="2" fill="#54b0ee"/><rect x="38" y="4" width="15" height="10" rx="2" fill="#f29a63"/><rect x="58" y="4" width="11" height="10" rx="2" fill="#e2584e"/></svg><p>Rank CRISPR guides, constructs &amp; panels.</p></div>
+      <div class="lnode n2"><div class="nhdr"><i>2. BUILD</i></div><b>Wet-Lab Perturbation</b><svg class="lic" viewBox="0 0 80 22"><circle cx="18" cy="11" r="9" fill="rgba(83,214,186,.18)" stroke="#53d6ba" stroke-width="1.5"/><circle cx="15" cy="9" r="3" fill="#53d6ba"/><circle cx="22" cy="13" r="2.5" fill="#f0bc58"/><path d="M32 11h14m-4-3 4 3-4 3" stroke="#8aa8a4" stroke-width="1.5" fill="none"/><ellipse cx="62" cy="12" rx="12" ry="6" fill="rgba(84,176,238,.22)" stroke="#54b0ee" stroke-width="1.5"/><circle cx="71" cy="11" r="1.5" fill="#fff"/></svg><p>Engineer cells, organoids &amp; tissue cohorts.</p></div>
+      <div class="lnode n3"><div class="nhdr"><i>3. PREDICT</i></div><b>Freeze Before Readout</b><svg class="lic" viewBox="0 0 80 22"><rect x="4" y="3" width="30" height="16" rx="3" fill="rgba(84,176,238,.12)" stroke="#54b0ee" stroke-width="1.3"/><circle cx="12" cy="11" r="2" fill="#53d6ba"/><circle cx="20" cy="7" r="2" fill="#54b0ee"/><circle cx="20" cy="15" r="2" fill="#54b0ee"/><circle cx="28" cy="11" r="2" fill="#f29a63"/><path d="M12 11l8-4m-8 4 8 4m0-8 8 4m-8 4 8-4" stroke="#53d6ba" stroke-width=".9"/><path d="M40 11h10m-3-3 3 3-3 3" stroke="#8aa8a4" stroke-width="1.4" fill="none"/><rect x="56" y="10" width="14" height="10" rx="2" fill="rgba(242,154,99,.25)" stroke="#f29a63" stroke-width="1.4"/><path d="M59 10V7a4 4 0 0 1 8 0v3" stroke="#f29a63" stroke-width="1.4" fill="none"/></svg><p>Lock 3 parallel model predictions pre-test.</p></div>
+      <div class="lnode n4"><div class="nhdr"><i>4. TEST</i></div><b>Spatial Multi-Omics</b><svg class="lic" viewBox="0 0 80 22"><circle cx="14" cy="11" r="7" fill="rgba(83,214,186,.18)" stroke="#53d6ba" stroke-width="1.2"/><circle cx="12" cy="9" r="2" fill="#53d6ba"/><circle cx="17" cy="13" r="2" fill="#e2584e"/><circle cx="38" cy="11" r="7" fill="rgba(84,176,238,.18)" stroke="#54b0ee" stroke-width="1.2"/><circle cx="36" cy="12" r="2" fill="#f0bc58"/><circle cx="41" cy="9" r="2" fill="#54b0ee"/><circle cx="62" cy="11" r="7" fill="rgba(242,154,99,.18)" stroke="#f29a63" stroke-width="1.2"/><circle cx="60" cy="10" r="2" fill="#53d6ba"/><circle cx="65" cy="13" r="2" fill="#f29a63"/></svg><p>Measure Xenium, CosMx, RNA &amp; chromatin.</p></div>
+      <div class="lnode n5"><div class="nhdr"><i>5. REFINE</i></div><b>Score &amp; Update</b><svg class="lic" viewBox="0 0 80 22"><rect x="6" y="12" width="6" height="8" rx="1" fill="#54b0ee"/><rect x="15" y="7" width="6" height="13" rx="1" fill="#53d6ba"/><rect x="24" y="10" width="6" height="10" rx="1" fill="#f0bc58"/><rect x="33" y="4" width="6" height="16" rx="1" fill="#f29a63"/><circle cx="58" cy="10" r="6" fill="none" stroke="#53d6ba" stroke-width="1.8"/><path d="M62.5 14.5 68 20" stroke="#53d6ba" stroke-width="2" stroke-linecap="round"/></svg><p>Expose failures transparently &amp; iterate.</p></div>
     </div>
   </div>
-  <aside class="note">• Modeled on the 5-stage closed scientific learning loop: Design → Build → Predict (frozen before readout) → Test (spatial/multi-omic profiling) → Refine (score transparently, learn what failed).
-• Feynman's Caltech blackboard quote anchors why computational biology belongs inside the wet-lab experimental cycle.</aside>
+  <aside class="note">• Renovated 5-stage scientific learning loop with clean custom icons inside every stage: Design (regulatory DNA) → Build (cells/models) → Predict (frozen padlock before readout) → Test (spatial multi-omics) → Refine (transparently score & inspect failures).</aside>
 </section>
 
-<section class="scene split" id="s-marr" data-f="field" data-title="Marr’s Three Levels · Real Flight" aria-label="5 of 20">
+<section class="scene split" id="s-marr" data-f="field" data-title="Marr’s Three Levels · Hummingbird" aria-label="6 of 21">
   <div class="copy">
-    <p class="k r">First principles &middot; David Marr (1982) &middot; Krakauer et al. (Neuron 2017)</p>
-    <h2 class="r">You can’t understand flight by studying only feathers.</h2>
-    <p class="sub r">Actual flight requires three distinct levels working together &mdash; and interrogating high-dimensional biological datasets is the exact same problem.</p>
-    <div class="marr-rows r">
-      <div class="mrow"><span class="mtag t1">1 &middot; FLIGHT</span><div><b>Computation (Why)</b> &mdash; Aerodynamics &amp; lift &harr; <em>What clinical problem the tissue solves.</em></div></div>
-      <div class="mrow"><span class="mtag t2">2 &middot; FLAPPING</span><div><b>Algorithm (Rules)</b> &mdash; Wing-stroke mechanics &harr; <em>Spatial &amp; gene-program rules (BANKSY 38.5% &rarr; 86.8%).</em></div></div>
-      <div class="mrow"><span class="mtag t3">3 &middot; FEATHERS</span><div><b>Implementation (Parts)</b> &mdash; Feathers &amp; muscle &harr; <em>Single genes &amp; cells (26/26 sarcomere genes exist in leg too).</em></div></div>
+    <p class="k r">First principles &middot; David Marr, Vision (1982) &middot; Krakauer et al., Neuron (2017)</p>
+    <h2 class="r">A hummingbird only flies once all three layers come together.</h2>
+    <p class="sub r">In 1982, neuroscientist David Marr proved you can never explain flight by studying feathers alone. High-dimensional biology is identical: raw genes (Level 3) sit grounded until spatial algorithms (Level 2) and biological purpose (Level 1) unite.</p>
+    <div class="marr-toggles r" role="group" aria-label="Toggle Marr's three layers">
+      <button type="button" class="mtog" data-marr-lvl="1"><span class="mtag t3">3 &middot; FEATHERS</span><b>Parts only (Grounded)</b><i>26/26 sarcomere genes exist in leg muscle too (GSE63707)</i></button>
+      <button type="button" class="mtog" data-marr-lvl="2"><span class="mtag t2">+2 &middot; FLAPPING</span><b>+ Spatial Algorithm</b><i>Coordinated rules &amp; BANKSY jump agreement 38.5% &rarr; 86.8%</i></button>
+      <button type="button" class="mtog on" data-marr-lvl="3"><span class="mtag t1">+1 &middot; FLIGHT</span><b>All 3 Layers &rarr; Liftoff</b><i>Aerodynamics + wing stroke + feathers = clinical discovery</i></button>
     </div>
+    <p class="src r">Citations: Marr (1982) <em>Vision</em>; Krakauer et al. (2017) <em>Neuron</em>; GEO GSE63707; MERFISH pybanksy (5,926 cells).</p>
   </div>
   <div class="vis r">
-    <div class="fig-frame light-fig">
-      <img src="./assets/v6_marr_flight.png" alt="David Marr's Three Levels of Flight: flapping (algorithm), feathers (implementation), and flight (computation)" />
+    <div class="hero-cv-wrap">
+      <canvas id="cv-marr-flight" class="hero-cv" aria-label="Interactive hummingbird that stays grounded with feathers only, flaps with 2 layers, and lifts off into actual flight with aerodynamic streamlines only when all 3 Marr layers are active"></canvas>
     </div>
-    <p class="fig-cap">Verified on real flight-muscle RNA-seq (GEO GSE63707) &amp; MERFISH hypothalamus (5,926 cells, official pybanksy)</p>
   </div>
-  <aside class="note">• Actual flight requires all three levels together: aerodynamics (Computation), flapping wing mechanics (Algorithm), and feathers/muscle (Implementation).
-• High-dimensional biology is identical: single genes are feathers (26/26 sarcomere genes are expressed in BOTH flight and leg muscle in GSE63707). Adding spatial neighborhood rules (BANKSY) jumps biological agreement from 38.5% to 86.8%.</aside>
+  <aside class="note">• Click through the 3 layer buttons live (or let it auto-cycle smoothly every 3.5 seconds):
+• Layer 3 (Feathers only): the hummingbird stays grounded — just like biology labs drowning in raw single-gene tables (all 26/26 sarcomere genes in GSE63707 exist in both flight and leg muscle).
+• + Layer 2 (Flapping / Algorithm): the wings beat in a figure-8 — spatial neighborhood rules (BANKSY) jump agreement from 38.5% to 86.8%.
+• + Layer 1 (Computation / Flight): ALL THREE LAYERS UNITE — the hummingbird lifts off into full aerodynamic flight with figure-8 lift streamlines.</aside>
 </section>
 
-<section class="scene side" id="s-hunt" data-f="hunt" data-title="The Bioinformatics Design Engine" aria-label="6 of 20">
+<section class="scene side" id="s-hunt" data-f="hunt" data-title="The Hunt · Design Engine" aria-label="7 of 21">
   <div class="copy">
-    <p class="k r">The Bioinformatics Design Engine</p>
-    <h2 class="r">We hunt your data and public data for novel interactions.</h2>
-    <p class="sub r">Deterministic Nextflow, R, and Python containers &mdash; proving conserved targets like <em>VEGFA</em> and <em>ADM</em> across cohorts.</p>
-    <div class="lgrid sm r"><span class="lplaque sm" title="NCBI GEO"><img src="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4NCjwhLS0gR2VuZXJhdG9yOiBBZG9iZSBJbGx1c3RyYXRvciAxMy4wLjIsIFNWRyBFeHBvcnQgUGx1Zy1JbiAuIFNWRyBWZXJzaW9uOiA2LjAwIEJ1aWxkIDE0OTQ4KSAgLS0+DQo8IURPQ1RZUEUgc3ZnIFBVQkxJQyAiLS8vVzNDLy9EVEQgU1ZHIDEuMS8vRU4iICJodHRwOi8vd3d3LnczLm9yZy9HcmFwaGljcy9TVkcvMS4xL0RURC9zdmcxMS5kdGQiPg0KPHN2ZyB2ZXJzaW9uPSIxLjEiIGlkPSJMYXllcl8xIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB4PSIwcHgiIHk9IjBweCINCgkgd2lkdGg9IjU4M3B4IiBoZWlnaHQ9IjcyMHB4IiB2aWV3Qm94PSIwIDAgMzkyLjE2NCA0ODQuNDM5IiBlbmFibGUtYmFja2dyb3VuZD0ibmV3IDAgMCAzOTIuMTY0IDQ4NC40MzkiDQoJIHhtbDpzcGFjZT0icHJlc2VydmUiPg0KPGc+DQoJPGc+DQoJCTxyZWN0IGZpbGw9IiMzMzY2OTkiIHdpZHRoPSIzOTIuMTY0IiBoZWlnaHQ9IjQ4NC40MzkiLz4NCgk8L2c+DQo8L2c+DQo8Zz4NCgk8Zz4NCgkJPHBhdGggZmlsbD0iIzIzMUYyMCIgZD0iTTE5Ny44NCw2OC4zMDFjLTU0LjU1NSw2LjExNy0xMzkuOTQ5LDMzLjU5Ni0zNy45NDcsNzYuMzQ2YzQ5LjgxNiwyMS4zNzUtMTIwLjk3My00Mi43NSwzNy45NDctNTQuOTYzIi8+DQoJCTxwYXRoIGZpbGw9IiMyMzFGMjAiIGQ9Ik0xOTUuNDcxLDI3Mi45MWM1NC41NTUtNi4xMTcsMTM5Ljk1Ny0zNi42NDYsMzcuOTU1LTc5LjM5NmMtNDkuODE2LTIxLjM4MiwxMjAuOTczLDQ1LjgwMi0zNy45NTUsNTQuOTYzIg0KCQkJLz4NCgkJPHBhdGggZmlsbD0iIzIzMUYyMCIgZD0iTTE5NS40NzEsMTU2Ljg2N2MxNTguOTI4LTkuMTYyLTExLjg2MS03Ni4zNDYsMzcuOTU1LTU0Ljk3MWMxMDIuMDAyLDQyLjc1LDE2LjYsNzMuMjk0LTM3Ljk1NSw3OS4zOTYNCgkJCWg0Ljc0NmMtMTU4LjkyOCw5LjE2Miw5LjQ5Miw3My4yOTUtNDAuMzI0LDUxLjkyYy05OS42MjYtNDIuNzU4LTE2LjYwNy03MC4yNDIsNDAuMzI0LTc2LjM0NiIvPg0KCQk8cGF0aCBmaWxsPSIjRkZGRkZGIiBkPSJNMTk3Ljg0LDY1LjI1Yy01Ni45MjUsNi4xMDktMTM5Ljk0OSwzMy41OTYtNDAuMzE2LDc2LjM0NmM1Mi4xODYsMjEuMzc1LTExOC42MDQtNDIuNzUsNDAuMzE2LTUxLjkxMiIvPg0KCQk8cGF0aCBmaWxsPSIjRkZGRkZGIiBkPSJNMTkzLjEwMiwyNjkuODUyYzU2LjkyNC02LjEwOSwxMzkuOTQ5LTM2LjYzOSw0MC4zMjQtNzkuMzk2Yy00OS44MTYtMjEuMzc1LDExOC42MDMsNDUuODA5LTQwLjMyNCw1NC45NjMNCgkJCSIvPg0KCQk8cGF0aCBmaWxsPSIjRkZGRkZGIiBkPSJNMTk1LjQ3MSwxNTMuODE1YzE1Ni41NTgtOS4xNjktMTEuODYxLTc2LjM0NSwzNy45NTUtNTQuOTdjOTkuNjI1LDQyLjc1LDE2LjYsNzMuMjg2LTQwLjMyNCw3OS4zOTZoNC43MzgNCgkJCWMtMTU4LjkyLDkuMTYyLDExLjg2OSw3My4yODctMzcuOTQ3LDUxLjkxMmMtMTAyLjAwMi00Mi43NS0xNi42MDctNzAuMjM2LDM3Ljk0Ny03Ni4zMzkiLz4NCgk8L2c+DQo8L2c+DQo8Zz4NCgk8cGF0aCBmaWxsPSIjRkZGRkZGIiBkPSJNNzYuMjE3LDM4Mi40NDNjMi40Mi0xLjM4MywyLjg4MS0yLjA3MywzLjU3MS01Ljk5YzIuMDc0LTEyLjA5NywzLjM0MS00MC42NjcsMy4zNDEtNDcuMzUNCgkJYzAtOS40NDYtMC4xMTQtOS4zMzEtMi4xODgtMTEuNzVjLTIuOTk1LTMuNjg3LTUuMDY5LTQuNzI0LTYuNTY2LTUuMTg1di0wLjQ2MWMyLjc2NSwwLjM0Niw1Ljk5LDAuNDYxLDguMjk1LDAuNDYxDQoJCWMyLjY0OSwwLDUuOTktMC4yMyw3LjYwNC0wLjQ2MWMxNS41NTIsMjMuNTAyLDMzLjE3OSw0Mi4xNjUsNDYuNDI3LDU3LjM3MmMwLjExNS0xLjQ5OCwwLjExNS05LjEwMiwwLjExNS0xNC45NzcNCgkJYy0wLjIzLTE1LjU1My0wLjU3Ni0zMi45NDgtMi4xODgtMzguMDE4Yy0wLjgwNy0yLjQxOS0xLjk1OS0zLjU3MS0zLjQ1Ny0zLjkxN3YtMC40NjFjMy4xMTEsMC4yMyw2LjU2NywwLjQ2MSw5LjkwOCwwLjQ2MQ0KCQljMy4xMSwwLDQuODM4LTAuMjMsNi41NjYtMC40NjF2MC40NjFjLTEuNjEzLDAuNTc2LTIuNDE5LDEuMzgzLTMuMjI2LDQuNDkzYy0xLjcyOSw2LjMzNi0zLjkxNyw1My4yMjQtNC40OTMsNjYuMjQyDQoJCWMtMC41NzYtMC4xMTUtMS4xNTItMC4xMTUtMS43MjgtMC4xMTVjLTAuNjkxLDAtMS4yNjgsMC0xLjg0NCwwLjExNWMtMTQuNC0xNi40NzUtMzcuNDQxLTQyLjc0MS00OC43MzEtNTcuOTQ3bC0wLjIzLDAuMjMNCgkJYzAuMTE1LDcuOTQ4LDAuNTc2LDM4LjgyMywyLjE4OSw1MS44NDFjMC4zNDYsMi45OTYsMC44MDcsNC4zNzgsMi44OCw1LjQxNXYwLjQ2MWMtMi43NjUtMC4zNDYtNS41My0wLjQ2MS04LjI5NS0wLjQ2MQ0KCQljLTIuNjQ5LDAtNS4yOTksMC4yMy03Ljk0OSwwLjQ2MVYzODIuNDQzeiIvPg0KCTxwYXRoIGZpbGw9IiNGRkZGRkYiIGQ9Ik0yMTIuOTYsMzI4Ljc1OWMwLTIuMDc0LTAuMjMtNC4yNjMtMi40MTktNi4zMzdjLTQuNjA4LTQuMjYzLTEyLjY3My01Ljc2LTE3LjA1MS01Ljc2DQoJCWMtNi42ODIsMC0xMS4yOSwwLjY5MS0xNC44NjEsMi43NjVjLTcuMzczLDQuMzc4LTguOTg1LDE2LjgyLTguOTg1LDI0Ljg4NGMwLDIxLjc3MywxMi43ODcsMzAuMjk5LDI5LjE0NiwzMC4yOTkNCgkJYzkuOTA3LDAsMTUuNzgyLTQuMTQ3LDE4LjY2My02LjQ1MWMwLjQ2MSwwLjgwNywxLjE1MSwxLjcyOCwxLjQ5NywyLjA3M2MtNS42NDUsNC44MzktNy44MzQsNy40ODgtMTEuNjM2LDEyLjU1OA0KCQljLTIuMzA0LDAuNTc2LTMuOTE3LDEuMTUyLTEwLjAyMiwxLjE1MmMtMjEuNjU4LDAtMzcuNDQxLTEyLjU1OC0zNy40NDEtMzUuOTQ0YzAtMjMuNzMxLDE2LjcwNS0zNy4zMjYsMzkuMTctMzcuMzI2DQoJCWM4LjY0LDAsMTUuMDkyLDEuODQ0LDE3Ljk3MiwxLjg0NGgxLjE1MWMtMS40OTcsMi45OTUtMy4zNDEsOC44NzEtMy4zNDEsMTYuMjQ0SDIxMi45NnoiLz4NCgk8cGF0aCBmaWxsPSIjRkZGRkZGIiBkPSJNMjU0Ljc3NSwzODMuOTQxYy0xLjk1OSwwLTQuOTU0LTAuMzQ2LTcuNzE5LTAuODA3Yy0yLjg4MS0wLjM0Ni01LjY0Ni0wLjY5MS03LjM3My0wLjY5MQ0KCQljLTIuMTg5LDAtOC4yOTUsMC4zNDYtOS4zMzIsMC40NjF2LTAuNDYxYzEuNzI5LTAuMjMsMy4yMjYtMS44NDQsMy44MDItNC45NTRjMC42OTEtMy42ODcsMS4yNjgtMTAuMzY4LDEuMjY4LTMwLjE4Mw0KCQljMC0zMS40NTEtMS4xNTItMzQuMjE2LTUuMDY5LTM1LjEzOHYtMC40NjFjMC41NzYsMCwyLjMwNSwwLjExNSw0LjI2MywwLjIzYzEuOTU5LDAuMTE1LDQuMDMyLDAuMjMsNS4wNjksMC4yMw0KCQljMS45NTgsMCw1LjE4NC0wLjM0Niw4Ljc1NS0wLjgwN2MzLjU3MS0wLjM0Niw3LjYwNC0wLjY5MSwxMS4wNi0wLjY5MWMxMi4wOTcsMCwxOC4yMDIsNC44MzksMTguMjAyLDE0LjYzMg0KCQljMCw3LjcxOC01LjUyOSwxMi43ODctMTIuNjcyLDE4LjU0N2M2LjU2NiwwLjgwNywxOC42NjMsNC43MjQsMTguNjYzLDE3LjUxMmMwLDUuNzYtMS45NTksMTAuODI5LTUuOTkxLDE0LjI4NQ0KCQlDMjcxLjQ3OSwzODEuMDYxLDI2NS42MDQsMzgzLjk0MSwyNTQuNzc1LDM4My45NDF6IE0yNDQuNzUyLDMxNi4wODZjLTAuNjkxLDQuNjA4LTAuNjkxLDE0LjYzMS0wLjY5MSwyNy4xODgNCgkJYzMuNjg4LDAsMTUuMjA3LDAsMTYuNzA1LTAuMzQ2YzIuMDczLTEuNjEzLDcuMTQzLTUuODc2LDcuMTQzLTEzLjEzNGMwLTkuNDQ2LTYuMjIxLTE0LjUxNi0xNS43ODMtMTQuNTE2DQoJCUMyNDkuNTkxLDMxNS4yNzksMjQ3LjE3MiwzMTUuNjI1LDI0NC43NTIsMzE2LjA4NnogTTI0NC4wNjEsMzQ3LjE5MWMwLDcuOTQ4LDAsMjAuODUyLDAuNjkxLDI3Ljk5NA0KCQljMy4xMSwxLjcyOSw3Ljk0OSw0LjE0NywxNS4zMjIsNC4xNDdjNC4zNzgsMCw3Ljk0OS0xLjAzNyw5Ljc5My0yLjQxOWMyLjk5NS0yLjE4OSw0LjAzMS04LjUyNSw0LjAzMS0xMS4yOQ0KCQljMC0xMS42MzYtOC41MjQtMTguNzc4LTIwLjczNi0xOC43NzhDMjUwLjE2NywzNDYuODQ2LDI0Ni4xMzUsMzQ3LjE5MSwyNDQuMDYxLDM0Ny4xOTF6Ii8+DQoJPHBhdGggZmlsbD0iI0ZGRkZGRiIgZD0iTTMxNS4yNTQsMzEyLjE2OWMtNC4xNDcsMS4wMzctNS4wNjgsNC40OTMtNS4wNjgsMzUuMTM4YzAsMzEuNDUsMS4xNTEsMzQuMSw1LjA2OCwzNS4xMzd2MC40NjENCgkJYy0xLjAzNy0wLjExNS03LjE0My0wLjQ2MS05LjQ0Ni0wLjQ2MWMtMi4xODksMC04LjI5NSwwLjM0Ni05LjMzMiwwLjQ2MXYtMC40NjFjNC4wMzItMC45MjIsNS4wNjktNC40OTMsNS4wNjktMzUuMTM3DQoJCWMwLTMxLjEwNS0xLjE1Mi0zNC4yMTYtNS4wNjktMzUuMTM4di0wLjQ2MWMxLjAzNywwLjExNSw3LjE0MywwLjQ2MSw5LjMzMiwwLjQ2MWMyLjMwNCwwLDguNDA5LTAuMzQ2LDkuNDQ2LTAuNDYxVjMxMi4xNjl6Ii8+DQo8L2c+DQo8L3N2Zz4NCg==" alt="NCBI GEO"></span><span class="lplaque sm" title="10x Genomics"><img src="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyB3aWR0aD0iNzkiIGhlaWdodD0iNTEiIHZlcnNpb249IjEuMSIgdmlld0JveD0iMCAwIDc5LjIwMDEzNCA1MC44MzgyNjQiIHhtbDpzcGFjZT0icHJlc2VydmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgeG1sbnM6Y2M9Imh0dHA6Ly9jcmVhdGl2ZWNvbW1vbnMub3JnL25zIyIgeG1sbnM6ZGM9Imh0dHA6Ly9wdXJsLm9yZy9kYy9lbGVtZW50cy8xLjEvIiB4bWxuczpyZGY9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkvMDIvMjItcmRmLXN5bnRheC1ucyMiPjxtZXRhZGF0YT48cmRmOlJERj48Y2M6V29yayByZGY6YWJvdXQ9IiI+PGRjOmZvcm1hdD5pbWFnZS9zdmcreG1sPC9kYzpmb3JtYXQ+PGRjOnR5cGUgcmRmOnJlc291cmNlPSJodHRwOi8vcHVybC5vcmcvZGMvZGNtaXR5cGUvU3RpbGxJbWFnZSIvPjxkYzp0aXRsZS8+PC9jYzpXb3JrPjwvcmRmOlJERj48L21ldGFkYXRhPjxkZWZzPjxjbGlwUGF0aCBpZD0iYyI+PHBhdGggZD0ibTAgMGg2MTJ2NzkyaC02MTJ6Ii8+PC9jbGlwUGF0aD48Y2xpcFBhdGggaWQ9ImIiPjxwYXRoIGQ9Im0wIDBoNjEydjc5MmgtNjEyeiIvPjwvY2xpcFBhdGg+PGNsaXBQYXRoIGlkPSJhIj48cGF0aCBkPSJtMCAwaDYxMnY3OTJoLTYxMnoiLz48L2NsaXBQYXRoPjwvZGVmcz48ZyB0cmFuc2Zvcm09Im1hdHJpeCgxLjMzMzMgMCAwIC0xLjMzMzMgLTY3NS43NyAxMDcuMDkpIj48ZyBjbGlwLXBhdGg9InVybCgjYykiPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDUzMC44NCA1My44NDcpIj48cGF0aCBkPSJtMCAwYy03LjE0OCAwLTEwLjE5OCAzLjk1OC0xMC4xOTggMTMuMjM0czMuMDUgMTMuMjM0IDEwLjE5OCAxMy4yMzRjOC45MjQgMCAxMC4xMjctNi42OSAxMC4xMjctMTMuMjM0IDAtNC42NzgtMC43MjUtNy44NC0yLjI4My05Ljk1LTEuNjMyLTIuMjEtNC4xOTgtMy4yODQtNy44NDQtMy4yODRtMCAyMy43NTJjLTQuNzM5IDAtNy40ODItMS43MjEtNy40ODItMTAuNTE4czIuNzQzLTEwLjUxOSA3LjQ4Mi0xMC41MTljNC42OTQgMCA3LjQxMiAxLjcyMiA3LjQxMiAxMC41MTlzLTIuNzE4IDEwLjUxOC03LjQxMiAxMC41MTgiIGZpbGw9IiMwZjJiNTMiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNTE1LjEyIDc5LjQzNSkiPjxwYXRoIGQ9Im0wIDBoLTIuNTU3bC01LjczNC00LjI5OSAxLjg3MS0yLjA1NWMwLjM4MSAwLjI2OCAzLjYzIDIuNzQ1IDMuNjMgMi43NDV2LTIxLjU3MmgyLjc5eiIgZmlsbD0iIzBmMmI1MyIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg1NTMuNjQgNjYuNzgpIj48cGF0aCBkPSJtMCAwYy0wLjQwNi0wLjU5NiAwLjM3NC0xLjg5IDAuMzc0LTEuODlzMS40ODUtMC4yNiAxLjg5MiAwLjMzNmMwLjE0MyAwLjIxIDQuMDk0IDYuMDAyIDUuNTM3IDguMTE4aC0zLjMyOGMtMS41MzMtMi4yNDktNC4xODgtNi4xNDMtNC40NzUtNi41NjQiIGZpbGw9IiNlNmMwMGMiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNTUwIDY1LjIyNikiPjxwYXRoIGQ9Im0wIDBjMC40MDYtMC41OTYgMS44OTItMC4zMzYgMS44OTItMC4zMzZzMC43OCAxLjI5NCAwLjM3NCAxLjg5Yy0wLjI4OCAwLjQyMS0yLjk0MiA0LjMxNS00LjQ3NiA2LjU2NGgtMy4zMjhjMS40NDQtMi4xMTYgNS4zOTUtNy45MDggNS41MzgtOC4xMTgiIGZpbGw9IiM1OWMxMzQiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNTYxLjk3IDU0LjI1NSkiPjxwYXRoIGQ9Im0wIDBzLTUuODg0IDguNjI2LTYuMDYgOC44ODRjLTAuNDA2IDAuNTk2LTEuODkyIDAuMzM2LTEuODkyIDAuMzM2cy0wLjc4LTEuMjk0LTAuMzczLTEuODljMC4zMjQtMC40NzYgMy42Ny01LjM4NCA1LjAwNy03LjM0NWgzLjI2OHoiIGZpbGw9IiMxNGIzZTYiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNTUyLjI3IDYxLjU4NSkiPjxwYXRoIGQ9Im0wIDBjMC40MDYgMC41OTYtMC4zNzQgMS44OS0wLjM3NCAxLjg5cy0xLjQ4NSAwLjI2LTEuODkyLTAuMzM2Yy0wLjE3NS0wLjI1OC02LjA1OS04Ljg4NC02LjA1OS04Ljg4NGwwLjA1LTAuMDE1aDMuMjY4YzEuMzM2IDEuOTYxIDQuNjgyIDYuODY5IDUuMDA3IDcuMzQ1IiBmaWxsPSIjZWQxNTU5Ii8+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDUwNy43MiA0NC44MzIpIj48cGF0aCBkPSJtMCAwdjIuNjM1YzAgMS43MjggMS4zMTIgMi44IDMuMDA3IDIuOCAxLjUzMSAwIDIuODU0LTAuODA5IDIuODU0LTIuMzUxdi0wLjMyOGgtMS4wMTd2MC4yMDhjMCAxLjAzOC0wLjg0MiAxLjUyLTEuODQ4IDEuNTJzLTEuOTI0LTAuNjEzLTEuOTI0LTEuODE2di0yLjU4MWMwLTEuMTA0IDAuODUzLTEuNzcxIDEuOTc5LTEuNzcxIDAuOTk1IDAgMS44MTUgMC41MzYgMS44MTUgMS41NzV2MC42NDVoLTIuMDk5djAuOTYyaDMuMTE2di0xLjcyOGMwLTEuNTY0LTEuMjY4LTIuNDE2LTIuODMyLTIuNDE2LTEuNjczIDAtMy4wNTEgMC45MjktMy4wNTEgMi42NDYiIGZpbGw9IiMwZjJiNTMiLz48L2c+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDUxNS40MyA1MC4xMzYpIj48cGF0aCBkPSJtMCAwaDUuMTR2LTAuOTUxaC00LjA2OHYtMi4zNzNoMy40Nzd2LTAuOTQxaC0zLjQ3N3YtMi41OTFoNC4xMDF2LTAuOTUyaC01LjE3M3oiIGZpbGw9IiMwZjJiNTMiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNTIyLjM1IDUwLjEzNikiPjxwYXRoIGQ9Im0wIDBoMS4wNjFsMy44MDUtNS45NmgwLjAyMnY1Ljk2aDEuMDI4di03LjgwOGgtMS4wNWwtMy44MjcgNi4wMTVoLTAuMDIydi02LjAxNWgtMS4wMTd6IiBmaWxsPSIjMGYyYjUzIi8+PC9nPjxnIGNsaXAtcGF0aD0idXJsKCNiKSI+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNTMwLjA1IDQ0LjgzMikiPjxwYXRoIGQ9Im0wIDB2Mi42MDNjMCAxLjc5MyAxLjQzMyAyLjgzMiAzLjAxOCAyLjgzMiAxLjY3MyAwIDMuMDQtMS4wMjggMy4wNC0yLjc0NXYtMi40OTNjMC0xLjc5NC0xLjQyMS0yLjg0My0zLjAwNy0yLjg0My0xLjY1MSAwLTMuMDUxIDAuOTI5LTMuMDUxIDIuNjQ2bTQuOTk4IDAuMTMxdjIuNjAzYzAgMS4xMDQtMC44NTMgMS43NS0yLjAwMiAxLjc1LTEuMDA2IDAtMS45MjQtMC42MjQtMS45MjQtMS44NDl2LTIuNTQ4YzAtMS4xMDQgMC44NTMtMS43NzEgMS45NzktMS43NzEgMC45OTUgMCAxLjk0NyAwLjU5IDEuOTQ3IDEuODE1IiBmaWxsPSIjMGYyYjUzIi8+PC9nPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg1MzcuOSA1MC4xMjUpIj48cGF0aCBkPSJtMCAwaDEuMzEybDIuMjk3LTQuODEyaDAuMDIybDIuMjQxIDQuODEyaDEuMzI0di03Ljc5N2gtMS4wMzl2NS45MDVoLTAuMDIybC0yLjExMS00LjQwN2gtMC44NTNsLTIuMTEgNC4zODVoLTAuMDMzdi01Ljg4M2gtMS4wMjh6IiBmaWxsPSIjMGYyYjUzIi8+PC9nPjxwYXRoIGQ9Im01NDYuOTUgNDIuMzI4aDEuMDgzdjcuNzk3aC0xLjA4M3oiIGZpbGw9IiMwZjJiNTMiLz48ZyBjbGlwLXBhdGg9InVybCgjYSkiPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDU0OS44IDQ0LjgzMikiPjxwYXRoIGQ9Im0wIDB2Mi42MzVjMCAxLjcyOCAxLjMxMiAyLjggMy4wMTggMi44IDEuNTMxIDAgMi44NDQtMC44NzUgMi44NDQtMi40MTd2LTAuMzM5aC0xLjAxN3YwLjIxOWMwIDEuMDM5LTAuODQzIDEuNTg2LTEuODQ5IDEuNTg2cy0xLjkyNC0wLjYxMy0xLjkyNC0xLjgxNnYtMi41ODFjMC0xLjEwNCAwLjg1My0xLjc3MSAxLjk3OS0xLjc3MSAwLjk5NSAwIDEuNzk0IDAuNTQ3IDEuNzk0IDEuNTg2djAuMTQyaDEuMDE3di0wLjI3NGMwLTEuNTY0LTEuMjgtMi40MTYtMi44MTEtMi40MTYtMS42NzMgMC0zLjA1MSAwLjkyOS0zLjA1MSAyLjY0NiIgZmlsbD0iIzBmMmI1MyIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg1NTYuODUgNDQuMDg4KSI+PHBhdGggZD0ibTAgMCAwLjk3MyAwLjM3MmMwLjMwNy0wLjg0MiAxLjA3Mi0xLjMyMyAyLjA2Ny0xLjMyMyAwLjk1MiAwIDEuNzUgMC40MzcgMS43NSAxLjI3OSAwIDAuNzQ0LTAuNTAzIDEuMDYxLTEuMTU5IDEuMjU4bC0xLjQyMiAwLjM4MmMtMS4wNzIgMC4yOTYtMS43NzIgMC44MzEtMS43NzIgMi4wMzQgMCAxLjM0NSAxLjEyNyAyLjE3NyAyLjU3IDIuMTc3IDEuMjM2IDAgMi4zMDgtMC40ODIgMi42OS0xLjU0MmwtMC45MjktMC4zNzJjLTAuMzI4IDAuNjY3LTAuOTQgMS4wMDYtMS43ODMgMS4wMDYtMC43NDMgMC0xLjQ5OC0wLjM2MS0xLjQ5OC0xLjE4MSAwLTAuNTkxIDAuNDI3LTAuOTYyIDEuMjQ3LTEuMTkybDEuNDMzLTAuMzk0YzAuOTE4LTAuMjQgMS42NzMtMC43OTggMS42NzMtMi4wODggMC0xLjM2Ny0xLjE2LTIuMzA4LTIuODQ0LTIuMzA4LTEuNDIxIDAtMi42MjQgMC42MzUtMi45OTYgMS44OTIiIGZpbGw9IiMwZjJiNTMiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNTY0LjkzIDQ3LjY3MykiPjxwYXRoIGQ9Im0wIDBjLTAuMTg1IDAtMC4zNTUgMC4wMzMtMC41MSAwLjA5OC0wLjE1NiAwLjA2NS0wLjI5MiAwLjE1Ny0wLjQwOSAwLjI3NHMtMC4yMDkgMC4yNTQtMC4yNzQgMC40MTJjLTAuMDY2IDAuMTU4LTAuMDk4IDAuMzI5LTAuMDk4IDAuNTE0IDAgMC4xOCAwLjAzMiAwLjM0OSAwLjA5OCAwLjUwNyAwLjA2NSAwLjE1OCAwLjE1NyAwLjI5NSAwLjI3NCAwLjQxMyAwLjExNyAwLjExNyAwLjI1MyAwLjIwOCAwLjQwOSAwLjI3NCAwLjE1NSAwLjA2NSAwLjMyNSAwLjA5OCAwLjUxIDAuMDk4czAuMzU2LTAuMDMzIDAuNTE0LTAuMDk4YzAuMTU4LTAuMDY2IDAuMjk0LTAuMTU3IDAuNDA5LTAuMjc0IDAuMTE1LTAuMTE4IDAuMjA1LTAuMjU1IDAuMjctMC40MTMgMC4wNjYtMC4xNTggMC4wOTktMC4zMjcgMC4wOTktMC41MDcgMC0wLjE4NS0wLjAzMy0wLjM1Ni0wLjA5OS0wLjUxNC0wLjA2NS0wLjE1OC0wLjE1NS0wLjI5NS0wLjI3LTAuNDEycy0wLjI1MS0wLjIwOS0wLjQwOS0wLjI3NC0wLjMyOS0wLjA5OC0wLjUxNC0wLjA5OG0wIDAuMjIzYzAuMTUzIDAgMC4yOTQgMC4wMjcgMC40MjMgMC4wODEgMC4xMjggMC4wNTQgMC4yNCAwLjEzIDAuMzM0IDAuMjI3IDAuMDk1IDAuMDk3IDAuMTY5IDAuMjEgMC4yMjMgMC4zNDEgMC4wNTUgMC4xMzEgMC4wODIgMC4yNzMgMC4wODIgMC40MjZzLTAuMDI3IDAuMjk1LTAuMDgyIDAuNDI2Yy0wLjA1NCAwLjEzMS0wLjEyOCAwLjI0My0wLjIyMyAwLjMzOC0wLjA5NCAwLjA5NS0wLjIwNiAwLjE2OS0wLjMzNCAwLjIyMy0wLjEyOSAwLjA1NC0wLjI3IDAuMDgyLTAuNDIzIDAuMDgycy0wLjI5NC0wLjAyOC0wLjQyMi0wLjA4MmMtMC4xMjktMC4wNTQtMC4yNC0wLjEyOC0wLjMzNS0wLjIyM3MtMC4xNjktMC4yMDctMC4yMjMtMC4zMzgtMC4wODEtMC4yNzMtMC4wODEtMC40MjYgMC4wMjctMC4yOTUgMC4wODEtMC40MjYgMC4xMjgtMC4yNDQgMC4yMjMtMC4zNDEgMC4yMDYtMC4xNzMgMC4zMzUtMC4yMjdjMC4xMjgtMC4wNTQgMC4yNjktMC4wODEgMC40MjItMC4wODFtLTAuNDUzIDAuMzY1Yy0wLjAzMiAwLTAuMDQ3IDAuMDE2LTAuMDQ3IDAuMDQ3djEuMzM5YzAgMC4wMzIgMC4wMTUgMC4wNDggMC4wNDcgMC4wNDhoMC41NDFjMC4xNTggMCAwLjI3OS0wLjAzOCAwLjM2NS0wLjExMnMwLjEyOS0wLjE3OSAwLjEyOS0wLjMxNGMwLTAuMS0wLjAyNS0wLjE4My0wLjA3NS0wLjI1LTAuMDQ5LTAuMDY4LTAuMTE5LTAuMTE4LTAuMjA5LTAuMTQ5bDAuMjkxLTAuNTYyYzAuMDEzLTAuMDMxIDRlLTMgLTAuMDQ3LTAuMDI4LTAuMDQ3aC0wLjE4OWMtMC4wMjcgMC0wLjA0NyAwLjAxNi0wLjA2MSAwLjA0N2wtMC4yNyAwLjUyOGgtMC4yNTdjLTAuMDE4IDAtMC4wMjctOWUtMyAtMC4wMjctMC4wMjd2LTAuNTAxYzAtMC4wMzEtMC4wMTYtMC4wNDctMC4wNDgtMC4wNDd6bTAuNTQxIDAuODA1YzAuMTU4IDAgMC4yMzcgMC4wNjggMC4yMzcgMC4yMDMgMCAwLjEzLTAuMDc5IDAuMTk2LTAuMjM3IDAuMTk2aC0wLjMwNGMtMC4wMTggMC0wLjAyNy05ZS0zIC0wLjAyNy0wLjAyN3YtMC4zNDVjMC0wLjAxOCA5ZS0zIC0wLjAyNyAwLjAyNy0wLjAyN3oiIGZpbGw9IiMwZjJiNTMiLz48L2c+PC9nPjwvZz48L3N2Zz4K" alt="10x Genomics"></span><span class="lplaque sm" title="Nextflow"><img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iOTgiIGhlaWdodD0iMTYiIHZpZXdCb3g9IjAgMCA5OCAxNiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGcgY2xpcC1wYXRoPSJ1cmwoI2NsaXAwXzUwNF8xMDUxKSI+CjxwYXRoIGQ9Ik0wIDIuOTQ5MTJDMi41MjQ4IDMuMTE2OCA0LjU0Nzg0IDUuMTQ0OTYgNC43MDY1NiA3LjY3MjMySDcuNjU1MDRDNy40OTEyIDMuNTE0ODggNC4xNTU1MiAwLjE3MjggMCAwVjIuOTQ5MTJaIiBmaWxsPSIjMERDMDlEIi8+CjxwYXRoIGQ9Ik00LjcyMzIgOC4zNDQ5N0M0LjU1NTUyIDEwLjg2OTggMi41MjczNiAxMi44OTI4IDAgMTMuMDUxNVYxNkM0LjE1NzQ0IDE1LjgzNjIgNy40OTk1MiAxMi41MDA1IDcuNjcyMzIgOC4zNDQ5N0g0LjcyMzJaIiBmaWxsPSIjMERDMDlEIi8+CjxwYXRoIGQ9Ik0xMS4yNzY4IDcuNjU1MDRDMTEuNDQ0NSA1LjEzMDI0IDEzLjQ3MjYgMy4xMDcyIDE2IDIuOTQ4NDhWMEMxMS44NDI1IDAuMTYzODQgOC41MDA0NyAzLjQ5OTUyIDguMzI3NjcgNy42NTUwNEgxMS4yNzY4WiIgZmlsbD0iIzBEQzA5RCIvPgo8cGF0aCBkPSJNMTYgMTMuMDUwOUMxMy40NzUyIDEyLjg4MzIgMTEuNDUyMiAxMC44NTUgMTEuMjkzNSA4LjMyNzY3SDguMzQ0OTdDOC41MDg4MSAxMi40ODUxIDExLjg0NDUgMTUuODI3MiAxNiAxNlYxMy4wNTA5WiIgZmlsbD0iIzBEQzA5RCIvPgo8cGF0aCBkPSJNMjEgMTMuMDg5M1YyLjk1MjMzSDIyLjk2NDhWNC41NDc4NUgyMy4yNzU4QzIzLjQ1NzYgNC4xNTg3MyAyMy43ODE0IDMuNzk1ODUgMjQuMjQ4NiAzLjQ1ODU3QzI0LjcxNTggMy4xMjEyOSAyNS40MDk2IDIuOTUyOTcgMjYuMzMwNiAyLjk1Mjk3QzI3LjA1NyAyLjk1Mjk3IDI3LjcwMjEgMy4xMTU1MyAyOC4yNjY2IDMuNDM5MzdDMjguODMxIDMuNzYzODUgMjkuMjc1MiA0LjIyMDgxIDI5LjU5OSA0LjgxMDg5QzI5LjkyMjkgNS40MDA5NyAzMC4wODU0IDYuMTExMzcgMzAuMDg1NCA2Ljk0MTQ1VjEzLjA4OTNIMjguMDgxNlY3LjA5Njk3QzI4LjA4MTYgNi4yNjY4OSAyNy44NzQyIDUuNjU0NDEgMjcuNDU4OSA1LjI1ODI1QzI3LjA0MzUgNC44NjI3MyAyNi40NzMzIDQuNjY0OTcgMjUuNzQ2OSA0LjY2NDk3QzI0LjkxNjggNC42NjQ5NyAyNC4yNTE4IDQuOTM3NjEgMjMuNzUyNiA1LjQ4MjI1QzIzLjI1MzQgNi4wMjY4OSAyMy4wMDM4IDYuODE4NTcgMjMuMDAzOCA3Ljg1NjAxVjEzLjA4OTlIMjFWMTMuMDg5M1oiIGZpbGw9IiMxNjBGMjYiLz4KPHBhdGggZD0iTTY4Ljg5ODMgMTMuMDkzOFYwLjAxODU1NDdINzAuOTAyMVYxMy4wOTM4SDY4Ljg5ODNaIiBmaWxsPSIjMTYwRjI2Ii8+CjxwYXRoIGQ9Ik03Ny43ODM0IDEzLjA5MzdDNzYuODIzNCAxMy4wOTM3IDc1Ljk3MDkgMTIuODk2IDc1LjIyNDYgMTIuNTAwNUM3NC40Nzg0IDEyLjEwNDkgNzMuODkyMiAxMS41MzczIDczLjQ2NCAxMC43OTgxQzczLjAzNTggMTAuMDU4OSA3Mi44MjIxIDkuMTgzMzUgNzIuODIyMSA4LjE3MTUxVjcuODc5NjdDNzIuODIyMSA2Ljg2NzgzIDczLjAzNTggNS45OTU1MSA3My40NjQgNS4yNjI3MUM3My44OTIyIDQuNTI5OTEgNzQuNDc5IDMuOTYyMjMgNzUuMjI0NiAzLjU2MDMxQzc1Ljk3MDIgMy4xNTgzOSA3Ni44MjM0IDIuOTU3NDMgNzcuNzgzNCAyLjk1NzQzQzc4Ljc0MzQgMi45NTc0MyA3OS41OTkgMy4xNTgzOSA4MC4zNTE3IDMuNTYwMzFDODEuMTAzNyAzLjk2MjIzIDgxLjY5NDQgNC41Mjk5MSA4Mi4xMjE5IDUuMjYyNzFDODIuNTUwMSA1Ljk5NTUxIDgyLjc2MzggNi44Njc4MyA4Mi43NjM4IDcuODc5NjdWOC4xNzE1MUM4Mi43NjM4IDkuMTgzMzUgODIuNTUwMSAxMC4wNTg5IDgyLjEyMTkgMTAuNzk4MUM4MS42OTM4IDExLjUzNzMgODEuMTAzNyAxMi4xMDQ5IDgwLjM1MTcgMTIuNTAwNUM3OS41OTkgMTIuODk2IDc4Ljc0MzQgMTMuMDkzNyA3Ny43ODM0IDEzLjA5MzdaTTc3Ljc4MzQgMTEuMzAzN0M3OC42NjUzIDExLjMwMzcgNzkuMzgyMSAxMS4wMjE0IDc5LjkzMzEgMTAuNDU3NkM4MC40ODQyIDkuODkzMTEgODAuNzYgOS4xMTIzMSA4MC43NiA4LjExMzI3VjcuOTM3OTFDODAuNzYgNi45Mzk1MSA4MC40ODc0IDYuMTU3NDMgNzkuOTQyNyA1LjU5MzU5Qzc5LjM5ODEgNS4wMjkxMSA3OC42NzgxIDQuNzQ3NTEgNzcuNzgzNCA0Ljc0NzUxQzc2Ljg4ODYgNC43NDc1MSA3Ni4yMDM4IDUuMDI5NzUgNzUuNjUyOCA1LjU5MzU5Qzc1LjEwMTEgNi4xNTgwNyA3NC44MjU5IDYuOTM5NTEgNzQuODI1OSA3LjkzNzkxVjguMTEzMjdDNzQuODI1OSA5LjExMjMxIDc1LjEwMTEgOS44OTM3NSA3NS42NTI4IDEwLjQ1NzZDNzYuMjAzOCAxMS4wMjIxIDc2LjkxNDIgMTEuMzAzNyA3Ny43ODM0IDExLjMwMzdaIiBmaWxsPSIjMTYwRjI2Ii8+CjxwYXRoIGQ9Ik04NS40NzEgMTEuNDA5OUw4NC4xMDg1IDIuOTU3NDNIODYuMTEyM0w4Ny4zMTg3IDExLjc1MTdIODcuNjI5OEw4OSA0LjU1MTY3Qzg5LjE3NiAzLjYyNjg3IDg5Ljk4NDMgMi45NTc0MyA5MC45MjY0IDIuOTU3NDNDOTEuODY5OCAyLjk1NzQzIDkyLjY3ODcgMy42Mjg3OSA5Mi44NTM0IDQuNTU1NTFMOTQuMjA2NCAxMS43NTFIOTQuNTE3NEw5NS43MjM4IDIuOTU2NzlIOTcuNzI3N0w5Ni4zNjUxIDExLjQwOTNDOTYuMjA5IDEyLjM3OTUgOTUuMzcxMiAxMy4wOTMxIDk0LjM4ODIgMTMuMDkzMUM5My40MjUgMTMuMDkzMSA5Mi41OTg3IDEyLjQwNzcgOTIuNDIwMiAxMS40NjE3TDkxLjA3NDIgNC4zMTg3MUg5MC43NjMyTDg5LjQxNzMgMTEuNDYxN0M4OS4yMzg3IDEyLjQwODMgODguNDEyNSAxMy4wOTMxIDg3LjQ0OTMgMTMuMDkzMUM4Ni40NjYyIDEzLjA5MzEgODUuNjI4NSAxMi4zNzk1IDg1LjQ3MjMgMTEuNDA5M0w4NS40NzEgMTEuNDA5OVoiIGZpbGw9IiMxNjBGMjYiLz4KPHBhdGggZD0iTTYyLjYxMTUgMC41NjEyNjVDNjIuMjY1OSAwLjkxMjYyNSA2Mi4wOTM4IDEuMzgxNzQgNjIuMDkzOCAxLjk2NzM0VjEzLjA5MzdINjQuMTA1M1Y0LjY2MTFINjYuOTc4MlYyLjk2MTlINjUuNTg5NEw2NC40NTY2IDQuMDk0N0g2NC4xMDUzVjIuMjk5NUM2NC4xMDUzIDEuOTA5MTEgNjQuMjkzNCAxLjcxMzkgNjQuNjcxNyAxLjcxMzlINjYuOTcwNlYwLjAzMzkwNUg2NC4wMjcyQzYzLjQyNzUgMC4wMzM5MDUgNjIuOTU1OCAwLjIwOTkwNSA2Mi42MTE1IDAuNTYxMjY1WiIgZmlsbD0iIzE2MEYyNiIvPgo8cGF0aCBkPSJNNTcuMzg5MSAxMC43ODU5VjUuNDU4NTZINTUuMzc3VjExLjEzNzNDNTUuMzc3IDExLjcyMzUgNTUuNTQ5MSAxMi4xOTIgNTUuODk0NyAxMi41NDRDNTYuMjM5NyAxMi44OTU0IDU2LjcwNTYgMTMuMDcxNCA1Ny4yOTE4IDEzLjA3MTRINTkuOTQ4NVYxMS4zNzE1SDU3LjkzNjNDNTcuNTcwOSAxMS4zNzE1IDU3LjM4OTEgMTEuMTc2MyA1Ny4zODkxIDEwLjc4NTNWMTAuNzg1OVoiIGZpbGw9IiMxNjBGMjYiLz4KPHBhdGggZD0iTTQ1LjMyIDEwLjM0MjRDNDQuNzYzMiAxMS4wMDY3IDQzLjk0MTQgMTEuMzMxMiA0My4wNzU1IDExLjMzMTJIMzYuOTcyNUMzNi4xNjQ4IDExLjMzMTIgMzUuNDkwOSAxMS4wODAzIDM0Ljk1MDcgMTAuNTc5MkMzNC45MTc0IDEwLjU0NzkgMzQuODg0MiAxMC41MTY1IDM0Ljg1MjggMTAuNDgzMkMzNC44MjA4IDEwLjQ0OTkgMzQuNzkwMSAxMC40MTY3IDM0Ljc2IDEwLjM4MzRDMzQuNjg3NyAxMC4zMDAyIDM0LjYyMTEgMTAuMjEzMSAzNC41NTk3IDEwLjEyMjNDMzQuMjk2NiA5LjcyNzM4IDM0LjE0NjIgOS4yNTc2MSAzNC4xMDg1IDguNzEzNjFDMzQuMTA0NiA4LjY2MTc3IDM0LjEwMjcgOC42MDkyOSAzNC4xMDA4IDguNTU2MTdINDEuNTA1VjcuNzk0NTdDNDEuNTA1IDYuODE3OTMgNDEuMzA5NyA1Ljk2NDgyIDQwLjkxODcgNS4yMzUyMkM0MC41Mjc3IDQuNTA1NjIgMzkuOTgzNyAzLjkzNjAyIDM5LjI4NzQgMy41MjU3OEMzOC41ODk4IDMuMTE1NTQgMzcuNzc4OSAyLjkxMDEgMzYuODU1NCAyLjkxMDFDMzUuOTMxOCAyLjkxMDEgMzUuMDcxIDMuMTE4MSAzNC4zNTQ5IDMuNTM1MzhDMzMuOTk2NSAzLjc0MzM4IDMzLjY3NzEgMy45OTIzMyAzMy4zOTU1IDQuMjgyODlDMzMuMzYwMyA0LjMxODczIDMzLjMyNTEgNC4zNTU4NiAzMy4yOTEyIDQuMzkzNjJDMzMuMTg4OCA0LjUwNjkgMzMuMDkyOCA0LjYyNTMgMzMuMDAxMyA0Ljc0ODE4QzMyLjg4MDMgNC45MTMzIDMyLjc2NzcgNS4wODkyOSAzMi42NjUzIDUuMjc0ODlDMzIuMjU1IDYuMDE3MjkgMzIuMDQ5NiA2Ljg4OTYxIDMyLjA0OTYgNy44OTI0OVY4LjEyNjc0QzMyLjA0OTYgOS4xMjk2MSAzMi4yNTUgMTAuMDAxOSAzMi42NjUzIDEwLjc0NDNDMzMuMDc1NSAxMS40ODY3IDMzLjY0NTEgMTIuMDYyNyAzNC4zNzQ3IDEyLjQ3M0MzNS4xMDM3IDEyLjg4MzIgMzUuOTU3NCAxMy4wODg3IDM2LjkzNDEgMTMuMDg4N0g0Mi45MTA0QzQzLjQ1NjMgMTMuMDg4NyA0NC41OTgxIDEyLjk5MDEgNDUuMjc1MiAxMi42MTEyQzQ2LjAyNjUgMTIuMTkwMSA0Ni40OTEyIDExLjY4IDQ3LjI1NDEgMTAuNzcwNkw0Ny41NDQgMTAuMzU1OUw0Ni40NDM4IDguNzk0ODlMNDUuMzIwNiAxMC4zNDI0SDQ1LjMyWk0zNC4xMiA3LjAxMzc3QzM0LjEzOTggNi44ODAwMSAzNC4xNjQ4IDYuNzUwNzQgMzQuMTk4MSA2LjYyNzIyQzM0LjIzMDEgNi41MDMwNiAzNC4yNjkxIDYuMzg0NjUgMzQuMzE1MiA2LjI3MTM3QzM0LjQ2NjkgNS44OTQ0MSAzNC42OTIyIDUuNTc1MDUgMzQuOTg5MSA1LjMxMzkzQzM1LjQ2NCA0Ljg5NjY1IDM2LjA3OSA0LjY4ODY2IDM2LjgzNTUgNC42ODg2NkMzNy41OTIgNC42ODg2NiAzOC4yMDMyIDQuODk2NjUgMzguNjcxNyA1LjMxMzkzQzM5LjE0MDggNS43MzEyMSAzOS40MDcgNi4yOTc2MSAzOS40NzMgNy4wMTM3N0gzNS40NDg2TDM0LjQyMDIgOC4wNDIyNUgzNC4wODFDMzQuMDc1OCA3Ljc0NjU3IDM0LjA4MSA3LjM2NTEzIDM0LjEyIDcuMDEzNzdaIiBmaWxsPSIjMTYwRjI2Ii8+CjxwYXRoIGQ9Ik01Ny4zODkxIDIuOTI4NjRWMEg1NS4zNzdWMi45Mjg2NEg1My40ODQ1QzUyLjkzODYgMi45Mjg2NCA1MS43OTY4IDMuMDI3MiA1MS4xMTk3IDMuNDA2MDhDNTAuMzY4MyAzLjgyNzIgNDkuNzU4NCA0LjM2OTI4IDQ4Ljk5NTUgNS4yNzg3Mkw0OC4xNTMzIDYuNDM5MDRDNDcuOCA1LjkyOTYgNDcuNTE1MiA1LjUxOTM2IDQ3LjM4MTQgNS4zMzA1NkM0Ni42OTQ3IDQuMzYyMjQgNDYuMDI2NiAzLjg1OTg0IDQ1LjI3NDYgMy40Mzg3MkM0NC41OTc0IDMuMDU5MiA0My41MTk3IDIuOTYxMjggNDIuOTczOCAyLjk2MTI4SDQyLjU5ODdWNC43MTkzNkg0My4xMzk1QzQ0LjAwNjEgNC43MTkzNiA0NC43NjMyIDUuMDQzODQgNDUuMzIgNS43MDgxNkw0Ni45NjU0IDguMDc0ODhMNDYuOTU4NCA4LjA4NDQ4TDQ3Ljk2NDUgOS41MTIzMkw0OC44MTcgMTAuNzM4NkM0OS41Nzk4IDExLjY0OCA1MC4xODk4IDEyLjE5MDEgNTAuOTQxMSAxMi42MTEyQzUxLjYxODIgMTIuOTkwNyA1Mi43NiAxMy4wODg2IDUzLjMwNTkgMTMuMDg4Nkg1My42ODFWMTEuMzMwNkg1My4xNDAyQzUyLjI3MzYgMTEuMzMwNiA1MS40MzMzIDExLjAyMTQgNTAuODk1NyAxMC4zNDE4QzUwLjY4OSAxMC4wODA2IDQ5Ljk2MTMgOS4wNDE5MiA0OS4yMTM4IDcuOTY3MzZMNTAuODE3NiA1LjY3NDg4QzUxLjM3NDQgNS4wMTA1NiA1Mi40NTIyIDQuNjI3ODQgNTMuMzE4MSA0LjYyNzg0SDYwLjE3MzhWMi45MjhINTcuMzg5MVYyLjkyODY0WiIgZmlsbD0iIzE2MEYyNiIvPgo8L2c+CjxkZWZzPgo8Y2xpcFBhdGggaWQ9ImNsaXAwXzUwNF8xMDUxIj4KPHJlY3Qgd2lkdGg9Ijk4IiBoZWlnaHQ9IjE2IiBmaWxsPSJ3aGl0ZSIvPgo8L2NsaXBQYXRoPgo8L2RlZnM+Cjwvc3ZnPgo=" alt="Nextflow"></span><span class="lplaque sm" title="Python"><img src="./assets/v5_01.svg" alt="Python"></span><span class="lplaque sm" title="R"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB3aWR0aD0iNzI0IiBoZWlnaHQ9IjU2MSI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeDI9IjEiIHkxPSIwIiB5Mj0iMSIgZ3JhZGllbnRVbml0cz0ib2JqZWN0Qm91bmRpbmdCb3giIHNwcmVhZE1ldGhvZD0icGFkIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNjYmNlZDAiIHN0b3Atb3BhY2l0eT0iMSIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzg0ODM4YiIgc3RvcC1vcGFjaXR5PSIxIi8+PC9saW5lYXJHcmFkaWVudD48bGluZWFyR3JhZGllbnQgaWQ9ImIiIHgxPSIwIiB4Mj0iMSIgeTE9IjAiIHkyPSIxIiBncmFkaWVudFVuaXRzPSJvYmplY3RCb3VuZGluZ0JveCIgc3ByZWFkTWV0aG9kPSJwYWQiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzI3NmRjMyIgc3RvcC1vcGFjaXR5PSIxIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMTY1Y2FhIiBzdG9wLW9wYWNpdHk9IjEiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cGF0aCBkPSJNMzYxLjQ1Myw0ODUuOTM3IEMxNjIuMzI5LDQ4NS45MzcgMC45MDYsMzc3LjgyOCAwLjkwNiwyNDQuNDY5IEMwLjkwNiwxMTEuMTA5IDE2Mi4zMjksMy4wMDAgMzYxLjQ1MywzLjAwMCBDNTYwLjU3OCwzLjAwMCA3MjIuMDAwLDExMS4xMDkgNzIyLjAwMCwyNDQuNDY5IEM3MjIuMDAwLDM3Ny44MjggNTYwLjU3OCw0ODUuOTM3IDM2MS40NTMsNDg1LjkzNyBaTTQxNi42NDEsOTcuNDA2IEMyNjUuMjg5LDk3LjQwNiAxNDIuNTk0LDE3MS4zMTQgMTQyLjU5NCwyNjIuNDg0IEMxNDIuNTk0LDM1My42NTQgMjY1LjI4OSw0MjcuNTYyIDQxNi42NDEsNDI3LjU2MiBDNTY3Ljk5Miw0MjcuNTYyIDY3OS42ODcsMzc3LjAzMyA2NzkuNjg3LDI2Mi40ODQgQzY3OS42ODcsMTQ3Ljk3MSA1NjcuOTkyLDk3LjQwNiA0MTYuNjQxLDk3LjQwNiBaIiBmaWxsPSJ1cmwoI2cpIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiLz48cGF0aCBkPSJNNTUwLjAwMCwzNzcuMDAwIEM1NTAuMDAwLDM3Ny4wMDAgNTcxLjgyMiwzODMuNTg1IDU4NC41MDAsMzkwLjAwMCBDNTg4Ljg5OSwzOTIuMjI2IDU5Ni41MTAsMzk2LjY2OCA2MDIuMDAwLDQwMi41MDAgQzYwNy4zNzgsNDA4LjIxMiA2MTAuMDAwLDQxNC4wMDAgNjEwLjAwMCw0MTQuMDAwIEw2OTYuMDAwLDU1OS4wMDAgTDU1Ny4wMDAsNTU5LjA2MiBMNDkyLjAwMCw0MzcuMDAwIEM0OTIuMDAwLDQzNy4wMDAgNDc4LjY5MCw0MTQuMTMxIDQ3MC41MDAsNDA3LjUwMCBDNDYzLjY2OCw0MDEuOTY5IDQ2MC43NTUsNDAwLjAwMCA0NTQuMDAwLDQwMC4wMDAgQzQ0OS4yOTgsNDAwLjAwMCA0MjAuOTc0LDQwMC4wMDAgNDIwLjk3NCw0MDAuMDAwIEw0MjEuMDAwLDU1OC45NzQgTDI5OC4wMDAsNTU5LjAyNiBMMjk4LjAwMCwxNTIuOTM4IEw1NDUuMDAwLDE1Mi45MzggQzU0NS4wMDAsMTUyLjkzOCA2NTcuNTAwLDE1NC45NjcgNjU3LjUwMCwyNjIuMDAwIEM2NTcuNTAwLDM2OS4wMzMgNTUwLjAwMCwzNzcuMDAwIDU1MC4wMDAsMzc3LjAwMCBaTTQ5Ni41MDAsMjQxLjAyNCBMNDIyLjAzNywyNDAuOTc2IEw0MjIuMDAwLDMxMC4wMjYgTDQ5Ni41MDAsMzEwLjAwMiBDNDk2LjUwMCwzMTAuMDAyIDUzMS4wMDAsMzA5Ljg5NSA1MzEuMDAwLDI3NC44NzcgQzUzMS4wMDAsMjM5LjE1NSA0OTYuNTAwLDI0MS4wMjQgNDk2LjUwMCwyNDEuMDI0IFoiIGZpbGw9InVybCgjYiIgZmlsbC1ydWxlPSJldmVub2RkIi8+PC9zdmc+" alt="R"></span></div>
+    <p class="k r">The Bioinformatics Design Engine &middot; How we hunt</p>
+    <blockquote class="open-q r">“It is not down on any map; true places never are.”<cite>&mdash; Herman Melville, <em>Moby-Dick</em> (1851)</cite></blockquote>
+    <h2 class="r">Every dataset ships as a verified, interactive discovery portal.</h2>
+    <p class="sub r">We combine Caltech-led scientific judgment with containerized <span class="hl">R, Python &amp; Nextflow</span> pipelines &mdash; delivering reproducible code, compiled LaTeX reports, and live spatial workbenches in days.</p>
+    <div class="hunt-pills r"><span>3 Parallel Pipelines</span><span>Donor-Aware QC</span><span>Live Spatial Portal</span></div>
     <div class="cta-row r">
       <a class="portal-btn" href="https://logan196.github.io/artemis-spatial-workbench-gbm/" target="_blank" rel="noopener">Open Dr. Young Spatial Portal (All Sections) &#8599;</a>
       <a class="portal-btn ghost" href="https://logan196.github.io/gliabench-portal/" target="_blank" rel="noopener">GliaBench Portal &#8599;</a>
     </div>
     <p class="src r">Live demo: logan196.github.io/artemis-spatial-workbench-gbm/</p>
   </div>
-  <aside class="note">• Original twin-tumor particle trail: we combine a lab's private assay with public NCBI GEO cohorts inside deterministic Nextflow, R, and Python pipelines to verify conserved signals before the next experiment.</aside>
+  <aside class="note">• Melville's Moby-Dick quote ("It is not down on any map; true places never are") anchors why Artemis is built for genuine biological exploration — mapping spatial niches no static core report ever reveals.
+• Click "Open Dr. Young Spatial Portal" live during the pitch to walk investors through all spatial sections in real time.</aside>
 </section>
 
-<section class="scene split" id="s-modalities" data-f="field" data-title="Era of Multi-Omics · 6 Assays" aria-label="7 of 20">
+<section class="scene split" id="s-modalities" data-f="field" data-title="Era of Multi-Omics · 6 Assays" aria-label="8 of 21">
   <div class="copy">
     <p class="k r">The era of multi-omics &middot; New standard in every lab</p>
     <h2 class="r">Multi-omics is the new standard in every lab &mdash; and every run generates terabytes.</h2>
@@ -678,7 +724,7 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
 • Every card links live to the landmark paper or portal and maps directly to clinical diseases investors care about (rare spinal ataxia, Alzheimer's disease, glioblastoma, epilepsy, gene therapies, optogenetics).</aside>
 </section>
 
-<section class="scene split" id="s-igv-cases" data-f="field" data-title="Clinical Impact · GEO & IGV" aria-label="8 of 20">
+<section class="scene split" id="s-igv-cases" data-f="field" data-title="Clinical Impact · GEO & IGV" aria-label="9 of 21">
   <div class="copy">
     <p class="k r">Clinical impact &middot; Live NCBI GEO explosion (Past 12 months)</p>
     <h2 class="r">7,000+ public multi-omic cohorts landed in 12 months &mdash; ready for clinical answers.</h2>
@@ -702,7 +748,7 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
 • The live IGV chromatin browser below illustrates how Artemis interrogates H3K27me3/H3K4me3 peaks (like our Harvard/HHMI Moazed Lab CUT&Tag reanalysis) and turns raw genomic tracks into clinical drug targets. Every button on the left opens a live clinical portal.</aside>
 </section>
 
-<section class="scene split" id="s-gallery" data-f="field" data-title="Figure Book Gallery" aria-label="9 of 20">
+<section class="scene split" id="s-gallery" data-f="field" data-title="Figure Book Gallery" aria-label="10 of 21">
   <div class="copy">
     <p class="k r">Not an AI wrapper &middot; Real shipping engines</p>
     <h2 class="r">Publication-standard comp bio at scale.</h2>
@@ -739,7 +785,7 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
 4. Multi-gene single-cell UMAP atlas — plus pseudobulk rigor catching 29.6% inflated false positives from naive cell-level tests.</aside>
 </section>
 
-<section class="scene side" id="s-oxygen" data-f="tissue" data-b=".45,.03,.53,.9" data-t=".35,.02,.62,.32" data-title="GBM Workspace · UCSF" aria-label="10 of 20">
+<section class="scene side" id="s-oxygen" data-f="tissue" data-b=".45,.03,.53,.9" data-t=".35,.02,.62,.32" data-title="GBM Workspace · UCSF" aria-label="11 of 21">
   <img class="shot" src="./assets/v5_03.jpg" alt="126,738-cell glioblastoma tumor section mapped by oxygen gradient">
   <ul class="key r">
     <li><b style="background:#ff4038"></b>Hypoxic core</li>
@@ -767,7 +813,7 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
 126,738 individual glioblastoma cells rendered interactively so a surgeon or wet-lab PI can inspect the hypoxic core, transition ring, and immune infiltrates directly in the browser. Click "Launch Real GBM Workspace" to open it live.</aside>
 </section>
 
-<section class="scene side" id="s-traction" data-f="traction" data-title="Traction ($30K)" aria-label="11 of 20">
+<section class="scene side" id="s-traction" data-f="traction" data-title="Traction ($30K)" aria-label="12 of 21">
   <div class="copy">
     <p class="k r">Traction &middot; Real academic &amp; clinical demand</p>
     <h2 class="r">$13K month one. $30K month two.</h2>
@@ -788,7 +834,7 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
 • $13K in month 1, $30K in month 2, under $1K month-1 overhead. Labs start with a $3K scoped pilot and convert into recurring $5K/mo comp-bio team retainers.</aside>
 </section>
 
-<section class="scene split" id="s-portals-proof" data-f="field" data-title="Live Portals · Zaky & Burda" aria-label="12 of 20">
+<section class="scene split" id="s-portals-proof" data-f="field" data-title="Live Portals · Zaky & Burda" aria-label="13 of 21">
   <div class="copy">
     <p class="k r">Proof in production &middot; Replacing 6-month static PDFs</p>
     <h2 class="r">From static PDFs that took 6 months to live interactive portals in days.</h2>
@@ -818,7 +864,7 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
 • Dr. Joshua Burda (Cedars-Sinai, $3.4M NIH): Artemis resolved 102,666 spinal-cord sub-spots separating day-3 CCN1 vs day-28 GLIPR2 astrocyte programs; he actively shared his raw single-nucleus bundle and joined GliaBench.</aside>
 </section>
 
-<section class="scene split" id="s-monack" data-f="field" data-title="Land &amp; Expand (Stanford)" aria-label="13 of 20">
+<section class="scene split" id="s-monack" data-f="field" data-title="Land &amp; Expand (Stanford)" aria-label="14 of 21">
   <div class="copy">
     <p class="k r">How we get revenue · Stanford</p>
     <h2 class="r">One public-data hunt unlocks a 5-year R01</h2>
@@ -848,7 +894,7 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
 3. Result: immediate trust -> Year 1 of a 5-year NIH R01 through 2031. And at UCSF, another lab replaced its in-house bioinformatician and stayed with Artemis.</aside>
 </section>
 
-<section class="scene split" id="s-biotech-pis" data-f="field" data-title="PIs Who Built Biotechs" aria-label="14 of 20">
+<section class="scene split" id="s-biotech-pis" data-f="field" data-title="PIs Who Built Biotechs" aria-label="15 of 21">
   <div class="copy">
     <p class="k r">Our academic wedge IS venture-backed biotech</p>
     <h2 class="r">The PIs we meet don’t stay in academia &mdash; they launch biotechs.</h2>
@@ -906,7 +952,7 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
 • Every $3K academic pilot puts Artemis inside the next spinout's $20K+ biotech pipeline.</aside>
 </section>
 
-<section class="scene split" id="s-timing" data-f="field" data-title="Why Now · Bill Gross (42%)" aria-label="15 of 20">
+<section class="scene split" id="s-timing" data-f="field" data-title="Why Now · Bill Gross (42%)" aria-label="16 of 21">
   <div class="copy">
     <p class="k r">Why now &middot; Bill Gross (Idealab, 200+ startups)</p>
     <blockquote class="open-q r">“Timing accounted for 42% of the difference between success and failure.”<cite>&mdash; Bill Gross, Founder of Idealab (TED Study, 200+ Startups)</cite></blockquote>
@@ -923,7 +969,7 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
 • Artemis could not have existed 3 years ago: (1) 10x Xenium/CosMx/long-read runs just became routine, (2) the 2023 NIH DMS Policy opened a massive public cross-cohort dataset on NCBI GEO, and (3) frontier models + deterministic R/Python/Nextflow containers finally make 3x parallel analysis economical in days.</aside>
 </section>
 
-<section class="scene split" id="s-moat" data-f="field" data-title="Why We Win (Team + AI)" aria-label="16 of 20">
+<section class="scene split" id="s-moat" data-f="field" data-title="Why We Win (Team + AI)" aria-label="17 of 21">
   <div class="copy">
     <p class="k r">Why we win &middot; Accelerated comp-bio team</p>
     <h2 class="r">Better AI accelerates our team &mdash; it doesn’t replace us.</h2>
@@ -971,7 +1017,7 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
 3. Beyond academia: biotechs with $150K+ in-house bioinformaticians still buy surge capacity, independent pre-submission audits, and core/metabolomics white-label workflows.</aside>
 </section>
 
-<section class="scene split" id="s-about" data-f="field" data-title="About Me · Chopped → GBM" aria-label="17 of 20">
+<section class="scene split" id="s-about" data-f="field" data-title="About Me · Chopped → GBM" aria-label="18 of 21">
   <div class="copy">
     <p class="k r">About me &middot; Chopped Junior S5 (“Why So Blue?”)</p>
     <h2 class="r">From mystery basket to glioblastoma.</h2>
@@ -991,7 +1037,7 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
 • Watch the animation on the right: every glioblastoma lab faces a multi-omics mystery basket — CosMx, NCBI GEO, 10x, proteomics, lipidomics, WGS — and Artemis organizes all of it into one clinically actionable finding.</aside>
 </section>
 
-<section class="scene split" id="s-founders" data-f="field" data-title="Founders · Thesis & Pedigree" aria-label="18 of 20">
+<section class="scene split" id="s-founders" data-f="field" data-title="Founders · Thesis & Pedigree" aria-label="19 of 21">
   <div class="copy">
     <p class="k r">Founders &middot; Both 23 &middot; Caltech-led</p>
     <h2 class="r">Built by scientists who lived both the wet lab and the code.</h2>
@@ -1029,7 +1075,7 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
   <aside class="note">• Highlight both where Logan and Bella actually trained and worked (Caltech, Columbia, USC Keck, Pfizer, A2 Biotherapeutics, Johns Hopkins, Cedars-Sinai, OHSU) and Logan's Caltech senior thesis bridging the Shapiro Lab (ultrasound gas vesicles) and Zernicka-Goetz Lab (ETiX synthetic embryos — 285,640 cells, live Virtual Embryo Workbench linked directly).</aside>
 </section>
 
-<section class="scene wide" id="s-faces" data-f="field" data-title="Scientists Behind Artemis ($180M+ NIH)" aria-label="19 of 20">
+<section class="scene wide" id="s-faces" data-f="field" data-title="Scientists Behind Artemis ($180M+ NIH)" aria-label="20 of 21">
   <div class="copy">
     <p class="k r">The scientists behind Artemis &middot; $180M+ verified NIH research funding</p>
     <h2 class="r">Trusted by field-defining PIs across premier medical centers.</h2>
@@ -1076,7 +1122,7 @@ a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:.22em;po
   <aside class="note">• Every NIH funding figure was verified live via NIH RePORTER: Dr. Philipp Scherer (discovered adiponectin, $58.4M NIH / 4 active R01s), Dr. Evan Keller (UMich, $56.0M NIH), Dr. Mikhail Shapiro (Caltech/HHMI, $28.6M NIH), Dr. Martin Picard (Columbia, $16.9M NIH / 4 active R01s), Prof. Zernicka-Goetz (Caltech, $11.8M NIH), Dr. Bluma Lesch (Yale, $4.5M NIH), Dr. Joshua Burda (Cedars-Sinai Burda Lab, $3.4M NIH), Dr. Andrew Kelleher (Univ. of Missouri, $2.24M NIH / active R01), and Dr. Jacob Young (UCSF Neurosurgery, GliaBench co-lead).</aside>
 </section>
 
-<section class="scene side" id="s-ask" data-f="ask" data-title="If You Invest Today ($1M)" aria-label="20 of 20">
+<section class="scene side" id="s-ask" data-f="ask" data-title="If You Invest Today ($1M)" aria-label="21 of 21">
   <div class="copy">
     <p class="k r">If you invest today &middot; Raising $1 million</p>
     <h2 class="r">Scale to $100K+/mo &mdash; where data becomes discovery.</h2>
@@ -2310,6 +2356,273 @@ Promise.race([fonts, new Promise(r => setTimeout(r, 2500))]).then(start);
     });
   }
 
+
+  // --- SLIDE 2: ARTEMIS ARROW PIERCING SPINNING 3D DODECAHEDRON (#cv-arrow) ---
+  const arCv = document.getElementById('cv-arrow');
+  const phi = (1 + Math.sqrt(5)) / 2, iphi = 1 / phi;
+  const dodV = [
+    [-1,-1,-1],[-1,-1,1],[-1,1,-1],[-1,1,1],[1,-1,-1],[1,-1,1],[1,1,-1],[1,1,1],
+    [0,-iphi,-phi],[0,-iphi,phi],[0,iphi,-phi],[0,iphi,phi],
+    [-iphi,-phi,0],[-iphi,phi,0],[iphi,-phi,0],[iphi,phi,0],
+    [-phi,0,-iphi],[-phi,0,iphi],[phi,0,-iphi],[phi,0,iphi]
+  ];
+  const dodE = [];
+  for(let i = 0; i < dodV.length; i++){
+    for(let j = i + 1; j < dodV.length; j++){
+      const dx = dodV[i][0]-dodV[j][0], dy = dodV[i][1]-dodV[j][1], dz = dodV[i][2]-dodV[j][2];
+      if(Math.hypot(dx, dy, dz) < 1.32) dodE.push([i, j]);
+    }
+  }
+  function drawArrowDodec(t){
+    if(!arCv || !arCv.closest('.scene.on')) return;
+    const f = fitCanvas(arCv); if(!f) return;
+    const { ctx, W, H } = f;
+    ctx.clearRect(0, 0, W, H);
+    const cy = H * 0.50;
+    const bowX = W * 0.14, dodX = W * 0.72, dodR = Math.min(W * 0.21, H * 0.30);
+    // 4.2s cinematic cycle: 0..0.32 draw back -> 0.32..0.52 flight -> 0.52..1.0 pierce + shockwave ignite!
+    const cyc = (t % 4.2) / 4.2;
+    const hit = cyc >= 0.50;
+    const hitAge = hit ? (cyc - 0.50) / 0.50 : 0;
+
+    // 1. Subtle Artemis bow arc on left
+    const pull = cyc < 0.32 ? (cyc / 0.32) : Math.max(0, 1 - (cyc - 0.32) * 14);
+    ctx.strokeStyle = 'rgba(242,154,99,0.55)'; ctx.lineWidth = 2.2;
+    ctx.beginPath(); ctx.arc(bowX - 18, cy, H * 0.24, -0.78, 0.78); ctx.stroke();
+    // Bowstring
+    const strTopX = (bowX - 18) + Math.cos(-0.78) * H * 0.24, strTopY = cy + Math.sin(-0.78) * H * 0.24;
+    const strBotX = (bowX - 18) + Math.cos(0.78) * H * 0.24,  strBotY = cy + Math.sin(0.78) * H * 0.24;
+    const nockX = strTopX - pull * 34;
+    ctx.strokeStyle = 'rgba(238,242,240,0.35)'; ctx.lineWidth = 1.2;
+    ctx.beginPath(); ctx.moveTo(strTopX, strTopY); ctx.lineTo(nockX, cy); ctx.lineTo(strBotX, strBotY); ctx.stroke();
+
+    // 2. Spinning 3D Dodecahedron on right
+    const rx = t * 0.55, ry = t * 0.82;
+    const cosY = Math.cos(ry), sinY = Math.sin(ry), cosX = Math.cos(rx), sinX = Math.sin(rx);
+    const proj = dodV.map(([x, y, z]) => {
+      const x1 = x * cosY - z * sinY, z1 = x * sinY + z * cosY;
+      const y2 = y * cosX - z1 * sinX, z2 = y * sinX + z1 * cosX;
+      const sc = dodR * 0.58 * (3.6 / (3.6 - z2 * 0.45));
+      return [dodX + x1 * sc, cy + y2 * sc, z2];
+    });
+    // Discovery shockwave ring on impact!
+    if(hit){
+      const glowA = Math.max(0, 1 - hitAge * 1.15);
+      const rg = ctx.createRadialGradient(dodX, cy, 4, dodX, cy, dodR * (0.9 + hitAge * 1.15));
+      rg.addColorStop(0, `rgba(83,214,186,${0.48 * glowA})`);
+      rg.addColorStop(0.55, `rgba(83,214,186,${0.14 * glowA})`);
+      rg.addColorStop(1, 'rgba(83,214,186,0)');
+      ctx.fillStyle = rg; ctx.beginPath(); ctx.arc(dodX, cy, dodR * 2.1, 0, Math.PI * 2); ctx.fill();
+      ctx.strokeStyle = `rgba(83,214,186,${0.85 * glowA})`; ctx.lineWidth = 2;
+      ctx.beginPath(); ctx.arc(dodX, cy, dodR * (0.35 + hitAge * 1.35), 0, Math.PI * 2); ctx.stroke();
+    }
+    // Dodecahedron edges
+    dodE.forEach(([i, j]) => {
+      const p1 = proj[i], p2 = proj[j];
+      const depth = (p1[2] + p2[2]) * 0.25 + 0.55;
+      ctx.strokeStyle = hit ? `rgba(83,214,186,${Math.min(1, 0.35 + depth * 0.65)})` : `rgba(170,210,204,${Math.max(0.14, depth * 0.48)})`;
+      ctx.lineWidth = hit ? 1.65 : 1.15;
+      ctx.beginPath(); ctx.moveTo(p1[0], p1[1]); ctx.lineTo(p2[0], p2[1]); ctx.stroke();
+    });
+    // Glowing A·T·C·G vertices!
+    const bases = ['A','T','C','G'];
+    proj.forEach((p, idx) => {
+      if(p[2] > 0.2){
+        ctx.fillStyle = hit ? TEAL : (idx % 2 === 0 ? TEAL : AMBER);
+        ctx.beginPath(); ctx.arc(p[0], p[1], hit ? 2.8 : 2.0, 0, Math.PI * 2); ctx.fill();
+        if(idx % 5 === 0){
+          ctx.fillStyle = 'rgba(238,242,240,0.75)'; ctx.font = `600 9px ${MONO}`; ctx.textAlign = 'center';
+          ctx.fillText(bases[idx % 4], p[0], p[1] - 6);
+        }
+      }
+    });
+
+    // 3. The Artemis Arrow + glowing A·T·C·G particle trail!
+    let tipX;
+    if(cyc < 0.32) tipX = strTopX + 76 - pull * 34;
+    else if(cyc < 0.50){
+      const u = (cyc - 0.32) / 0.18;
+      tipX = (strTopX + 42) + (dodX - (strTopX + 42)) * (u * u * (3 - 2 * u));
+    } else {
+      tipX = dodX + Math.min(18, hitAge * 36);
+    }
+    const tailX = tipX - 88;
+    // Trail particles during flight & impact
+    if(cyc >= 0.32){
+      const trA = hit ? Math.max(0, 1 - hitAge * 1.4) : 0.85;
+      const g = ctx.createLinearGradient(strTopX, cy, tipX, cy);
+      g.addColorStop(0, 'rgba(83,214,186,0)');
+      g.addColorStop(0.7, `rgba(83,214,186,${0.45 * trA})`);
+      g.addColorStop(1, `rgba(242,154,99,${0.95 * trA})`);
+      ctx.strokeStyle = g; ctx.lineWidth = 2.5;
+      ctx.beginPath(); ctx.moveTo(Math.max(strTopX, tailX - 110), cy); ctx.lineTo(tipX, cy); ctx.stroke();
+    }
+    // Shaft + fletching + glowing arrowhead
+    ctx.strokeStyle = '#eef2f0'; ctx.lineWidth = 2.2;
+    ctx.beginPath(); ctx.moveTo(tailX, cy); ctx.lineTo(tipX, cy); ctx.stroke();
+    // Fletching feathers
+    ctx.strokeStyle = CORAL; ctx.lineWidth = 1.6;
+    for(const off of [0, 7, 14]){
+      ctx.beginPath(); ctx.moveTo(tailX + off, cy); ctx.lineTo(tailX + off - 8, cy - 6);
+      ctx.moveTo(tailX + off, cy); ctx.lineTo(tailX + off - 8, cy + 6); ctx.stroke();
+    }
+    // Arrowhead
+    ctx.fillStyle = hit ? TEAL : AMBER;
+    ctx.beginPath(); ctx.moveTo(tipX + 12, cy); ctx.lineTo(tipX - 4, cy - 6); ctx.lineTo(tipX - 1, cy); ctx.lineTo(tipX - 4, cy + 6); ctx.closePath(); ctx.fill();
+
+    // Clean labels
+    ctx.fillStyle = DIM; ctx.font = `600 9.5px ${MONO}`; ctx.textAlign = 'center';
+    ctx.fillText('THE HUNT', bowX + 12, H - 22);
+    ctx.fillStyle = hit ? TEAL : INK;
+    ctx.fillText(hit ? 'DISCOVERY LOCKED' : 'TERABYTES OF BIOLOGICAL DATA', dodX, H - 22);
+  }
+
+  // --- SLIDE 6: INTERACTIVE 3-LAYER FLYING HUMMINGBIRD (#cv-marr-flight) ---
+  const mfCv = document.getElementById('cv-marr-flight');
+  let marrLvl = 3, marrAuto = true, marrLastClick = 0;
+  const marrBtns = Array.from(document.querySelectorAll('[data-marr-lvl]'));
+  function setMarrUI(lvl){
+    marrLvl = lvl;
+    marrBtns.forEach(b => b.classList.toggle('on', Number(b.dataset.marrLvl) === lvl));
+  }
+  marrBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      marrAuto = false; marrLastClick = performance.now();
+      setMarrUI(Number(btn.dataset.marrLvl));
+    });
+  });
+
+  function drawMarrFlight(t){
+    if(!mfCv || !mfCv.closest('.scene.on')) return;
+    // Auto-cycle 1 (Feathers grounded) -> 2 (+Flapping) -> 3 (ALL 3 LAYERS -> LIFTOFF FLIGHT!) cleanly when user hasn't manually pinned one
+    if(marrAuto || (performance.now() - marrLastClick > 14000)){
+      const autoLvl = (Math.floor(t / 3.4) % 3) + 1;
+      if(autoLvl !== marrLvl) setMarrUI(autoLvl);
+    }
+    const f = fitCanvas(mfCv); if(!f) return;
+    const { ctx, W, H } = f;
+    ctx.clearRect(0, 0, W, H);
+
+    // Perch line at bottom (hummingbird rests here until Layer 1 + 2 + 3 unite!)
+    const perchY = H * 0.74;
+    ctx.strokeStyle = 'rgba(255,255,255,0.12)'; ctx.lineWidth = 1.4;
+    ctx.beginPath(); ctx.moveTo(W * 0.14, perchY); ctx.lineTo(W * 0.86, perchY); ctx.stroke();
+
+    const flying = (marrLvl === 3);
+    const flapping = (marrLvl >= 2);
+    // Position: grounded on perch for Lvl 1 & 2; hovering & soaring in figure-8 flight ONLY at Lvl 3!
+    const bx = W * 0.50 + (flying ? Math.sin(t * 1.4) * (W * 0.10) : 0);
+    const by = flying ? (H * 0.42 + Math.sin(t * 2.8) * 14) : (perchY - 26);
+
+    // Aerodynamic figure-8 lift streamlines (ONLY when all 3 layers are active!)
+    if(flying){
+      ctx.save();
+      ctx.strokeStyle = 'rgba(83,214,186,0.34)'; ctx.lineWidth = 1.5;
+      ctx.beginPath();
+      for(let a = 0; a <= Math.PI * 2 + 0.05; a += 0.08){
+        const sx = bx - 8 + Math.sin(a) * 105;
+        const sy = by - 22 + Math.sin(a * 2) * 34;
+        if(a === 0) ctx.moveTo(sx, sy); else ctx.lineTo(sx, sy);
+      }
+      ctx.stroke();
+      // Downwash lift vectors
+      for(let k = -2; k <= 2; k++){
+        const lx = bx + k * 24, ly = by + 34 + ((t * 48 + Math.abs(k) * 14) % 44);
+        ctx.strokeStyle = `rgba(226,88,78,${Math.max(0.08, 0.55 - (ly - by - 34) / 80)})`;
+        ctx.lineWidth = 1.5;
+        ctx.beginPath(); ctx.moveTo(lx, ly); ctx.lineTo(lx - 4, ly + 14); ctx.stroke();
+      }
+      ctx.restore();
+    }
+
+    // Draw crisp anatomical Swiss-design Hummingbird!
+    ctx.save();
+    ctx.translate(bx, by);
+    ctx.rotate(flying ? (-0.08 + Math.sin(t * 2.8) * 0.05) : 0.06);
+
+    const wingBeat = flapping ? Math.sin(t * (flying ? 26 : 16)) : -0.55;
+
+    // Back Wing (sapphire blue / gold algorithm glow)
+    ctx.save();
+    ctx.translate(-6, -12);
+    ctx.rotate(-0.65 + wingBeat * (flying ? 0.95 : 0.65));
+    ctx.fillStyle = flapping ? 'rgba(240,188,88,0.42)' : 'rgba(84,176,238,0.28)';
+    ctx.strokeStyle = flapping ? '#f0bc58' : '#54b0ee'; ctx.lineWidth = 1.2;
+    ctx.beginPath(); ctx.moveTo(0, 0); ctx.bezierCurveTo(-24, -46, -68, -68, -76, -34); ctx.bezierCurveTo(-60, -14, -22, -2, 0, 0); ctx.fill(); ctx.stroke();
+    ctx.restore();
+
+    // Tail feathers (Level 3: sapphire blue)
+    ctx.fillStyle = 'rgba(84,176,238,0.72)';
+    ctx.beginPath(); ctx.moveTo(-26, 8); ctx.lineTo(-68, 28); ctx.lineTo(-60, 14); ctx.lineTo(-72, 16); ctx.lineTo(-28, -2); ctx.closePath(); ctx.fill();
+
+    // Torso (iridescent emerald-teal + blue feathers)
+    const bodyG = ctx.createLinearGradient(-32, -16, 26, 18);
+    bodyG.addColorStop(0, '#54b0ee'); bodyG.addColorStop(0.55, '#53d6ba'); bodyG.addColorStop(1, '#1b4744');
+    ctx.fillStyle = bodyG;
+    ctx.beginPath(); ctx.ellipse(-4, 2, 32, 15, -0.22, 0, Math.PI * 2); ctx.fill();
+
+    // Ruby-coral gorget throat (Level 1 highlight when flying!)
+    ctx.fillStyle = flying ? '#ff6f69' : '#d96b63';
+    ctx.beginPath(); ctx.ellipse(22, -6, 11, 8, -0.2, 0, Math.PI * 2); ctx.fill();
+
+    // Head + needle beak + eye
+    ctx.fillStyle = '#53d6ba';
+    ctx.beginPath(); ctx.arc(28, -14, 12, 0, Math.PI * 2); ctx.fill();
+    ctx.fillStyle = '#040707'; ctx.beginPath(); ctx.arc(32, -16, 2.3, 0, Math.PI * 2); ctx.fill();
+    ctx.fillStyle = '#fff';    ctx.beginPath(); ctx.arc(32.7, -16.7, 0.8, 0, Math.PI * 2); ctx.fill();
+    ctx.strokeStyle = '#eef2f0'; ctx.lineWidth = 2.2; ctx.lineCap = 'round';
+    ctx.beginPath(); ctx.moveTo(39, -14); ctx.lineTo(84, -18); ctx.stroke();
+
+    // Front Wing (beats fast with amber-teal feather strokes when Level 2+ active!)
+    ctx.save();
+    ctx.translate(-2, -10);
+    ctx.rotate(-0.45 - wingBeat * (flying ? 1.05 : 0.72));
+    const wg = ctx.createLinearGradient(0, 0, -78, -52);
+    wg.addColorStop(0, flapping ? 'rgba(240,188,88,0.88)' : 'rgba(84,176,238,0.65)');
+    wg.addColorStop(1, 'rgba(83,214,186,0.22)');
+    ctx.fillStyle = wg;
+    ctx.strokeStyle = flapping ? '#f6c76b' : '#7cc7f8'; ctx.lineWidth = 1.4;
+    ctx.beginPath(); ctx.moveTo(0, 0); ctx.bezierCurveTo(-18, -52, -66, -74, -84, -36); ctx.bezierCurveTo(-62, -12, -24, 2, 0, 0); ctx.fill(); ctx.stroke();
+    // Individual feather ribs
+    ctx.strokeStyle = 'rgba(255,255,255,0.28)'; ctx.lineWidth = 0.8;
+    for(let r = 1; r <= 4; r++){
+      ctx.beginPath(); ctx.moveTo(-r*4, -r*2); ctx.lineTo(-42 - r*9, -46 + r*6); ctx.stroke();
+    }
+    ctx.restore();
+    ctx.restore();
+
+    // Live Layer Status HUD Banner at top & bottom of canvas!
+    const badges = [
+      { on: true,     col: '#7cc7f8', txt: 'L3 · FEATHERS (PARTS)' },
+      { on: flapping, col: '#f6c76b', txt: 'L2 · FLAPPING (ALGORITHM)' },
+      { on: flying,   col: '#ff847c', txt: 'L1 · AERODYNAMICS (FLIGHT)' },
+    ];
+    const bw = (W - 40) / 3;
+    badges.forEach((b, i) => {
+      const x = 14 + i * (bw + 6), y = 16;
+      ctx.strokeStyle = b.on ? b.col : 'rgba(255,255,255,0.12)'; ctx.lineWidth = b.on ? 1.5 : 1;
+      ctx.fillStyle = b.on ? 'rgba(255,255,255,0.06)' : 'rgba(255,255,255,0.01)';
+      ctx.beginPath(); ctx.roundRect(x, y, bw, 26, 6); ctx.fill(); ctx.stroke();
+      ctx.fillStyle = b.on ? b.col : 'rgba(255,255,255,0.28)';
+      ctx.font = `700 ${W < 450 ? 7.5 : 9}px ${MONO}`; ctx.textAlign = 'center';
+      ctx.fillText((b.on ? '● ' : '○ ') + b.txt, x + bw * 0.5, y + 16);
+    });
+
+    // Bottom story status line!
+    ctx.textAlign = 'center';
+    ctx.font = `600 11px ${MONO}`;
+    if(marrLvl === 1){
+      ctx.fillStyle = '#7cc7f8';
+      ctx.fillText('GROUNDED — Feathers alone never explain flight (or single genes alone).', W * 0.5, H - 22);
+    } else if(marrLvl === 2){
+      ctx.fillStyle = '#f6c76b';
+      ctx.fillText('FLAPPING IN PLACE — Wing stroke + feathers still need aerodynamics (purpose).', W * 0.5, H - 22);
+    } else {
+      ctx.fillStyle = TEAL;
+      ctx.fillText('LIFTOFF — All 3 Marr layers unite: Parts + Spatial Rules + Clinical Function.', W * 0.5, H - 22);
+    }
+  }
+
   function tick(now){
     const t = now * 0.001;
     drawBottleneck(t);
@@ -2322,6 +2635,8 @@ Promise.race([fonts, new Promise(r => setTimeout(r, 2500))]).then(start);
     drawLoopRing(t);
     drawModCards(t);
     drawIgv(t);
+    drawArrowDodec(t);
+    drawMarrFlight(t);
     requestAnimationFrame(tick);
   }
   requestAnimationFrame(tick);
